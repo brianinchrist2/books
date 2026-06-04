@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.whl
+
+# Large binary files - source docs (too large for GitHub, keep only markdown)
+*.pdf
+*.epub
+*.mobi
+*.azw3
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Temp images
+*.jpg
+*.png
+*.jpeg
+*.bmp
+*.tiff
+
+# Temp / generated files
+temp_*
+node_modules/
+
+# Local config
+.claude/
+.superpowers/
+
+# Font submodule (git repo removed; font tracked directly if needed)
+fusion-pixel-font/.gitignore

@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第七章 动态的策略 — 家教会的本体论革命</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/sacred-papyrus.css">
+</head>
+<body>
+
+<!-- Progress bar -->
+<div id="progress-bar"></div>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay" onclick="closeSidebar()"></div>
+
+<!-- Sidebar -->
+<nav class="sidebar" id="sidebar" aria-label="目录">
+  <div class="sidebar-header">
+    <a href="index.html" class="book-title-link">家教会的本体论革命</a>
+    <button class="close-btn" onclick="closeSidebar()" aria-label="关闭目录">✕</button>
+  </div>
+  <div class="toc-tree">
+<div class="toc-part">前言 / 导论</div>
+<a href="preface.html" class="toc-item">前言：教会论本体的回归</a>
+<a href="keywords.html" class="toc-item">关键术语简释</a>
+<a href="introduction.html" class="toc-item">导言：从形式的困境到国度的呼唤</a>
+<div class="toc-part">第一部 解构与危机</div>
+<a href="part1.html" class="toc-item">第一章 身份的迷失</a>
+<div class="toc-part">第二部 本体与根基</div>
+<a href="chapter02.html" class="toc-item">第二章 寻找蓝图</a>
+<a href="chapter03.html" class="toc-item">第三章 上帝的计划与使命</a>
+<a href="chapter04.html" class="toc-item">第四章 神圣的原型：Oikos</a>
+<a href="chapter05.html" class="toc-item">第五章 国度社群：Koinonia</a>
+<div class="toc-part">第三部 国度的动态扩张</div>
+<a href="chapter06.html" class="toc-item">第六章 救赎史的轨迹</a>
+<a href="chapter07.html" class="toc-item active">第七章 动态的策略</a>
+<div class="toc-part">第四部 治理与秩序：Oikonomia</div>
+<a href="chapter08.html" class="toc-item">第八章 Oikonomia（上）</a>
+<a href="chapter09.html" class="toc-item">第九章 Oikonomia（下）</a>
+<a href="chapter10.html" class="toc-item">第十章 国度的权能</a>
+<div class="toc-part">第五部 实践与生活</div>
+<a href="chapter11.html" class="toc-item">第十一章 祭坛的转移</a>
+<a href="chapter12.html" class="toc-item">第十二章 神圣爱宴</a>
+<a href="chapter13.html" class="toc-item">第十三章 互动式聚会</a>
+<a href="chapter14.html" class="toc-item">第十四章 从孤立到联结</a>
+<a href="chapter15.html" class="toc-item">第十五章 功能的分化与协作</a>
+<div class="toc-part">结语 / 附录</div>
+<a href="conclusion.html" class="toc-item">结语：回归唯独圣经的彻底性</a>
+<a href="appendix.html" class="toc-item">附录：家教会启动路线图</a>
+<a href="guide.html" class="toc-item">学习讨论手册</a>
+
+  </div>
+</nav>
+
+<!-- Main layout -->
+<div class="layout">
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <button class="hamburger" onclick="toggleSidebar()" aria-label="打开目录">&#9776;</button>
+    <span class="topbar-title">家教会的本体论革命</span>
+    <div class="chapter-nav">
+      <a href="chapter06.html" class="nav-btn prev-btn">&#8592; 上一章</a>
+      <a href="chapter08.html" class="nav-btn next-btn">下一章 &#8594;</a>
+    </div>
+  </header>
+
+  <!-- Content -->
+  <main class="content" id="main-content">
+    <div class="chapter-header">
+      <div class="chapter-label">第七章</div>
+      <h1 class="chapter-title">动态的策略</h1>
+      <p class="chapter-subtitle">第三部 国度的动态扩张</p>
+    </div>
+
+    <article class="body-text" lang="zh-CN">
+
+
+
+
+<h3 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left: 0cm;line-height:19.5pt'><a name="_Toc229063643"><span style='font-size:15.0pt'>导言</span></a><span style='font-size:15.0pt'>:</span><span style='font-size:15.0pt'>从</span><span style='font-size:15.0pt'>&quot;</span><span style='font-size:15.0pt'>加法积累</span><span style='font-size:15.0pt'>&quot;</span><span style='font-size:15.0pt'>到</span><span style='font-size:15.0pt'>&quot;</span><span style='font-size:15.0pt'>乘法倍增</span><span style='font-size:15.0pt'>&quot;</span></h3>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>第六章我们顺着上帝同在的轨迹一路看到了第六个阶段</span><span>:</span><span>活石之家。我们看见整本圣经的方向不是把上帝的同在锁在某座建筑里</span><span>,</span><span>而是把祂的同在分散到无数个被圣灵充满的群体里。但仅仅看见这条轨迹还不够。一个自然的、几乎是迫切的问题马上就来了</span><span>:</span><b><span>如果新约教会真的是无墙垣、可移动、能繁殖的活石之家</span></b><b><span>,</span></b><b><span>那么这种</span></b><b><span>&quot;</span></b><b><span>能繁殖</span></b><b><span>&quot;</span></b><b><span>在历史里究竟是怎么发生的</span></b><b><span>?</span></b><span>它是一种自动的扩散吗</span><span>?</span><span>还是一种有意识的策略</span><span>?</span><span>如果是策略</span><span>,</span><span>那策略的核心是什么</span><span>?</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者写作本章的目的</span><span>,</span><span>就是要回答这一连串的问题。本章要论证的核心命题可以用一句话来概括</span><span>:</span><b><span>新约教会的扩张不是依靠</span></b><b><span>&quot;</span></b><b><span>加法积累</span></b><b><span>&quot;,</span></b><b><span>而是依靠</span></b><b><span>&quot;</span></b><b><span>乘法倍增</span></b><b><span>&quot;;</span></b><b><span>而乘法倍增的关键不在于发明更聪明的方法</span></b><b><span>,</span></b><b><span>而在于回归一种被使徒保罗实践过、被罗兰</span></b><b><span>&middot;</span></b><b><span>艾伦重新发现过、却被现代教会大面积遗忘了的古老路径</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>让笔者先把</span><span>&quot;</span><span>加法</span><span>&quot;</span><span>与</span><span>&quot;</span><span>乘法</span><span>&quot;</span><span>的差别说清楚</span><span>,</span><span>因为这是整章的方向标。<b>加法</b>是当代机构化教会几乎全部的增长策略</span><span>——</span><span>通过改善节目、扩大场地、增加事工、雇用更多专职同工</span><span>,</span><span>把更多的人吸引到现有的单体教会里来。它的逻辑是单体扩张</span><span>,</span><span>它的极限是物理空间、资金预算和牧者管理恩赐的天花板。即便是最成功的</span><span>&quot;</span><span>巨型教会</span><span>&quot;(megachurch),</span><span>也不过是把这条加法的极限推到了一个略远的地方而已</span><span>——</span><span>它的本质仍然是加法。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>乘法</span></b><span>则完全不同。乘法的逻辑是细胞分裂</span><span>——</span><span>一个</span><span> Oikos </span><span>生出两个</span><span>,</span><span>两个生出四个</span><span>,</span><span>四个生出八个</span><span>;</span><span>每一个新生的</span><span> Oikos </span><span>又拥有完整的繁殖能力</span><span>,</span><span>可以再生出新的</span><span> Oikos</span><span>。在加法的世界里</span><span>,</span><span>要让一千个人聚集需要一座可以容纳一千人的建筑</span><span>;</span><span>而在乘法的世界里</span><span>,</span><span>要让一千个人聚集只需要让一颗种子生长到第十代分裂</span><span>(2 </span><span>的</span><span> 10 </span><span>次方等于</span><span> 1024)</span><span>。<b>这两种逻辑在表面上看起来都是</b></span><b><span>&quot;</span></b><b><span>增长</span></b><b><span>&quot;,</span></b><b><span>但它们的内在机制是根本不同的</span></b><b><span>——</span></b><b><span>一个是堆砌</span></b><b><span>,</span></b><b><span>一个是生命</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者在正式进入论证之前要先向一类读者说一句话。如果你是一位长期投身于</span><span>&quot;</span><span>教会增长学</span><span>&quot;(Church Growth
+
+Movement)</span><span>的牧者</span><span>,</span><span>如果你曾经为如何把会众从两百人带到两千人付出过不眠的夜晚和巨大的努力</span><span>,</span><span>请不要把本章误解为对你那些努力的否定。本章所要批判的</span><span>,</span><span>不是任何具体的牧者</span><span>,</span><span>也不是</span><span>&quot;</span><span>增长</span><span>&quot;</span><span>这个动机本身</span><span>——</span><span>增长的渴望来自于上帝赐给祂仆人的圣洁热心。本章所要诊断的</span><span>,</span><span>是<b>那种把增长的全部希望寄托在加法逻辑上的范式</b></span><span>——</span><span>那种永远在寻找</span><span>&quot;</span><span>下一个最大型的活动</span><span>&quot;</span><span>、</span><span>&quot;</span><span>下一座更大的堂会建筑</span><span>&quot;</span><span>、</span><span>&quot;</span><span>下一位更有恩赐的明星讲员</span><span>&quot;</span><span>的思维方式。本章是要请读者与笔者一同重新看一看保罗</span><span>——</span><span>那位在不到十五年的时间里就让福音从耶路撒冷扩展到罗马的使徒</span><span>——</span><span>他究竟用的是什么策略。</span></p>
+
+
+
+<h3 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left: 0cm;line-height:19.5pt'><a name="_Toc229063644"><span style='font-size:15.0pt'>一、罗兰</span></a><span style='font-size:15.0pt'>&middot;</span><span style='font-size:15.0pt'>艾伦的拷问</span><span style='font-size:15.0pt'>:</span><span style='font-size:15.0pt'>被遗忘的</span><span style='font-size:15.0pt'>&quot;</span><span style='font-size:15.0pt'>耶稣与使徒的道路</span><span style='font-size:15.0pt'>&quot;</span></h3>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>要回答</span><span>&quot;</span><span>保罗如何做</span><span>&quot;</span><span>这个问题</span><span>,</span><span>笔者要请读者先与一位英国人见面。他的名字叫罗兰</span><span>&middot;</span><span>艾伦</span><span>(Roland Allen,
+
+1868-1947)</span><span>。他是一位英国国教的圣公会牧师</span><span>,</span><span>曾在二十世纪初被差派到中国华北地区作宣教士。他在中国的经历彻底重塑了他对宣教方法的理解</span><span>,</span><span>以至于他在</span><span> 1912 </span><span>年出版了一本几乎在当时被宣教学界视为</span><span>&quot;</span><span>异端</span><span>&quot;</span><span>的小书</span><span>——</span><span>《宣教方法</span><span>:</span><span>是圣保罗的还是我们的</span><span>?</span><span>》</span><span>(<i>Missionary
+
+Methods: St. Paul's or Ours?<span style='font-style:normal'>)<span style='font-style:normal'><span>。这本书出版之后被同时代的宣教机构广泛地忽视了大约半个世纪</span></span><span style='font-style:normal'>,</span><span style='font-style:normal'><span>直到二十世纪六十年代之后才被重新发现</span></span></span></i>,</span><span>并被许多后来的宣教学家奉为该领域最具洞见的著作之一。</span><a href="#_ftn47" name="_ftnref47" title=""><span></span></a></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>艾伦在书中提出了一个尖锐到几乎令人坐立不安的拷问。他这样问</span><span>:</span><b><span>为什么使徒保罗能在不到十五年的时间里</span></b><b><span>,</span></b><b><span>在加拉太、马其顿、亚该亚和亚细亚四个广阔的省份建立起充满活力的教会</span></b><b><span>,</span></b><b><span>并能够在写给罗马教会的信里坦然地说</span></b><b><span>&quot;</span></b><b><span>如今在这里再没有可传的地方</span></b><b><span>&quot;(</span></b><b><span>罗</span></b><b><span> 15:23)?</span></b><b><span>而我们这些现代的宣教士</span></b><b><span>,</span></b><b><span>在同一个地方耕耘了三十年、五十年、甚至一百年</span></b><b><span>,</span></b><b><span>所建立起来的教会却依然离不开外部的资金供应、外籍牧者的长期监护</span></b><b><span>,</span></b><b><span>以及来自母国机构的持续输血</span></b><b><span>?</span></b></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>请读者把这个问题放在心里反复咀嚼一下。这不是一个修辞性的发问</span><span>,</span><span>这是一个真实的、令人难堪的历史观察。十五年对三十年、五十年、一百年</span><span>——</span><span>这不是一倍的差距</span><span>,</span><span>这是一个数量级的差距。十五年里覆盖四个省份对一百年里离不开外部资助</span><span>——</span><span>这两组对比所揭示的</span><span>,</span><span>绝不是</span><span>&quot;</span><span>保罗比我们更聪明</span><span>&quot;</span><span>那么简单</span><span>,</span><span>而是<b>两种根本不同的范式在起作用</b>。艾伦用一个简单的名字来称呼保罗所走的那条路</span><span>:</span><span>他称之为</span><span>&quot;</span><span>耶稣与使徒的道路</span><span>&quot;(The Way of Jesus
+
+and the Apostles,</span><span>以下简称</span><span> TWJA)</span><span>。他论证说</span><span>,</span><span>这条道路不是保罗独创的发明</span><span>,</span><span>而是耶稣亲自在三年半的事工中向门徒们演示出来</span><span>,</span><span>然后又被使徒们集体地、忠实地走出来的一条路。而现代宣教学放弃了这条路</span><span>,</span><span>转而走上了一条艾伦称之为</span><span>&quot;</span><span>现代家长制</span><span>&quot;(Modern
+
+Paternalism)</span><span>的歧路</span><span>——</span><span>一条永远无法实现</span><span>&quot;</span><span>自发倍增</span><span>&quot;</span><span>的歧路。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者下面要把艾伦所发现的</span><span> TWJA </span><span>的三个核心基因依次展开。这三个基因不是三种</span><span>&quot;</span><span>技巧</span><span>&quot;,</span><span>它们是三种在神学上根本对立于现代家长制的内在态度。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>1. </span><span style='font-size:13.0pt; font-style:normal'>圣灵论的依托</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>对内住圣灵的</span><span style='font-size:13.0pt; font-style:normal'>&quot;</span><span style='font-size:13.0pt; font-style:normal'>震耳欲聋的信任</span><span style='font-size:13.0pt; font-style:normal'>&quot;</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>艾伦诊断现代宣教最深的病根</span><span>,</span><span>既不是预算不足</span><span>,</span><span>也不是人手不够</span><span>,</span><span>更不是策略不当。他认为最根本的病根是<b>一种对内住圣灵的实质性不信任</b>。这种不信任不会被任何宣教士口头承认</span><span>——</span><span>任何一位被良好神学训练过的宣教士都会在教义上承认</span><span>&quot;</span><span>圣灵住在每一位重生信徒的里面</span><span>&quot;——</span><span>但它在实践中却以一种几乎无处不在的方式表现出来。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>它表现为漫长的</span><span>&quot;</span><span>考察期</span><span>&quot;——</span><span>新归信者需要经过数年的观察和培训</span><span>,</span><span>才被允许参与最基本的教会事奉。它表现为复杂的</span><span>&quot;</span><span>层级监督</span><span>&quot;——</span><span>本地教会的每一个决定都需要经过母会或差会的审批。它表现为详尽的</span><span>&quot;</span><span>标准化教材</span><span>&quot;——</span><span>本地传道人不被信任能够自己读经、自己解经、自己向群羊传讲。它表现为</span><span>&quot;</span><span>专业资质</span><span>&quot;</span><span>的要求</span><span>——</span><span>只有受过神学院训练的人才能施洗、擘饼、按立长老。这些做法的潜台词都是同一个</span><span>:</span><b><span>新归信者里面的圣灵不够</span></b><b><span>;</span></b><b><span>本地传道人里面的圣灵不够</span></b><b><span>;</span></b><b><span>非专业人员里面的圣灵不够</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>但保罗的实践与这种态度形成了刺眼的反差。艾伦反复指出一个让现代读者瞠目结舌的事实</span><span>:</span><span>保罗在每一个新建立的教会里通常只停留几个月</span><span>——</span><span>最长不超过两年</span><span>(</span><span>以弗所是个例外</span><span>)——</span><span>然后他就<b>走了</b>。而且他走的时候</span><span>,</span><span>留下的不是一支由母会派来的</span><span>&quot;</span><span>长期驻堂团队</span><span>&quot;,</span><span>而是一群刚信主没几个月的本地信徒</span><span>,</span><span>以及他刚刚按立的几位本地长老。请读者想一想这件事的胆量</span><span>:</span><b><span>一个刚信主六个月的人</span></b><b><span>,</span></b><b><span>被立为长老</span></b><b><span>,</span></b><b><span>负责教导和牧养整个会众</span></b><span>——</span><span>这在今天任何一个机构化教会的眼里几乎都是不可思议的</span><span>&quot;</span><span>鲁莽</span><span>&quot;</span><span>。但保罗就是这样做的</span><span>(</span><span>参徒</span><span> 14:23)</span><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>为什么保罗敢这样做</span><span>?</span><span>艾伦的回答只有一句话</span><span>:</span><b><span>因为保罗对赐给新信徒的圣灵抱着震耳欲聋的信任</span></b><span>。这位</span><span>&quot;</span><span>赐给他们的圣灵</span><span>&quot;(</span><span>罗</span><span> 5:5)</span><span>在保罗的神学里不是一个抽象的教义</span><span>,</span><span>而是一位真实的、有能力的、足以引导新信徒进入一切真理的位格</span><span>(</span><span>约</span><span> 16:13)</span><span>。保罗不需要去</span><span>&quot;</span><span>代替</span><span>&quot;</span><span>圣灵的工作</span><span>,</span><span>他只需要</span><span>&quot;</span><span>信任</span><span>&quot;</span><span>圣灵会在新信徒里面继续工作。这种信任不是天真</span><span>,</span><span>它是建立在对圣灵位格之真实性的清醒认识上的。</span><a href="#_ftn48" name="_ftnref48" title=""><span></span></a></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>需要在这里做一次方法论回扣。</span><span>&quot;</span><span>对内住圣灵的信任</span><span>&quot;</span><span>这一规范性主张</span><span>,</span><span>在显式教导层面有约翰福音</span><span> 14 </span><span>章</span><span> 16 </span><span>至</span><span> 17 </span><span>节、</span><span>16
+
+</span><span>章</span><span> 13 </span><span>节</span><span>,</span><span>罗马书</span><span>
+
+8 </span><span>章</span><span> 9 </span><span>至</span><span> 16 </span><span>节</span><span>,</span><span>哥林多前书</span><span> 2 </span><span>章</span><span> 12 </span><span>节、</span><span>3 </span><span>章</span><span> 16 </span><span>节</span><span>,</span><span>以及约翰一书</span><span> 2 </span><span>章</span><span> 27 </span><span>节</span><span>(&quot;</span><span>你们从主所受的恩膏常存在你们心里</span><span>,</span><span>并不用人教训你们</span><span>&quot;)</span><span>等多处直接而明确的教训作支撑</span><span>;</span><span>在反复性层面</span><span>,</span><span>从五旬节那天圣灵浇灌在所有信徒身上</span><span>(</span><span>包括</span><span>&quot;</span><span>少年人</span><span>&quot;</span><span>和</span><span>&quot;</span><span>婢女</span><span>&quot;),</span><span>到使徒行传里被圣灵充满的非专业信徒</span><span>(</span><span>司提反、腓利</span><span>)</span><span>所行的奇事</span><span>,</span><span>这一主题在整本新约里反复出现</span><span>;</span><span>在救赎历史轨迹层面</span><span>,</span><span>从旧约里圣灵只浇灌在少数被拣选的领袖身上</span><span>(</span><span>如摩西、扫罗、以利亚</span><span>),</span><span>到新约里圣灵浇灌</span><span>&quot;</span><span>凡有血气的</span><span>&quot;(</span><span>徒</span><span> 2:17),</span><span>这一方向所揭示的正是从</span><span>&quot;</span><span>中介性的属灵权柄</span><span>&quot;</span><span>走向</span><span>&quot;</span><span>直接性的圣灵同在</span><span>&quot;</span><span>。三层标准在这一节里完全收敛到同一个结论</span><span>:</span><b><span>对内住圣灵的信任不是宣教学的一个可选项</span></b><b><span>,</span></b><b><span>它是新约神学的一个必然推论</span></b><span>。任何一种实质上不信任圣灵会在新信徒里面工作的宣教模式</span><span>,</span><span>都已经在神学根基上偏离了新约的方向。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>2. </span><span style='font-size:13.0pt; font-style:normal'>基督论的策略</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>神圣的缺席</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>TWJA </span><span>的第二个基因更加反直觉</span><span>——</span><span>它叫做<b>神圣的缺席</b></span><span>(Divine Absence)</span><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这个概念的根源在耶稣自己的话里。在约翰福音</span><span> 16 </span><span>章</span><span> 7 </span><span>节</span><span>,</span><span>耶稣对门徒说出了一句让他们一时间无法理解的话</span><span>:&quot;</span><span>我去是与你们有益的</span><span>;</span><span>我若不去</span><span>,</span><span>保惠师就不到你们这里来。</span><span>&quot;</span><span>请读者细细品味这句话的反常。门徒跟随耶稣三年半</span><span>,</span><span>他们刚刚开始享受这位老师的同在</span><span>,</span><span>刚刚开始品尝祂教导的甘甜</span><span>,</span><span>而耶稣却告诉他们</span><span>:</span><b><span>我离开你们对你们更好</span></b><span>。这句话从人的常理看是说不通的</span><span>——</span><span>一位老师怎么可能</span><span>&quot;</span><span>离开学生</span><span>&quot;</span><span>对学生更好</span><span>?</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>但耶稣的逻辑是清晰的</span><span>:</span><b><span>只要老师还在</span></b><b><span>,</span></b><b><span>学生永远是学生</span></b><span>。只有当老师离开之后</span><span>,</span><span>学生才会被迫从</span><span>&quot;</span><span>跟随者</span><span>&quot;</span><span>转变为</span><span>&quot;</span><span>行动者</span><span>&quot;,</span><span>才会从</span><span>&quot;</span><span>被教导的人</span><span>&quot;</span><span>转变为</span><span>&quot;</span><span>教导别人的人</span><span>&quot;</span><span>。耶稣三年半的事工不是为了让门徒一辈子追随祂</span><span>,</span><span>而是为了在某一刻把他们差遣出去</span><span>——</span><span>而这个差遣的前提</span><span>,</span><span>恰恰是祂的离开。如果耶稣不升天</span><span>,</span><span>门徒永远无法成为使徒</span><span>;</span><span>如果耶稣继续留在地上</span><span>,</span><span>五旬节就不会发生</span><span>,</span><span>圣灵也不会以</span><span>&quot;</span><span>另一位保惠师</span><span>&quot;</span><span>的身份降临。<b>离开本身就是事工的一部分</b></span><b><span>,</span></b><b><span>而且是最关键的一部分</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>保罗忠实地继承了这个范式。艾伦敏锐地观察到</span><span>,</span><span>保罗在每一座城市建立教会之后<b>主动地、有意识地、果断地离开</b></span><span>——</span><span>这种离开不是因为他不爱那里的弟兄</span><span>,</span><span>也不是因为他对那里的教会没有牵挂</span><span>(</span><span>他后来写了大量书信回去关心他们</span><span>),</span><span>而是因为他知道</span><span>:</span><b><span>只要他自己继续留在那里</span></b><b><span>,</span></b><b><span>本地的长老就永远无法真正地担起责任</span></b><b><span>,</span></b><b><span>本地的会众就永远无法真正地学会自己面对上帝</span></b><span>。保罗的离开是一次</span><span>&quot;</span><span>断奶</span><span>&quot;</span><span>。一个永远不被断奶的婴儿</span><span>,</span><span>永远长不成大人。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这个概念笔者要请读者特别留意</span><span>,</span><span>因为它在当代教会的实践里几乎被完全反转了。<b>今天的牧者通常被训练成</b></span><b><span>&quot;</span></b><b><span>永远在场</span></b><b><span>&quot;——</span></b><b><span>主日讲道在场</span></b><b><span>,</span></b><b><span>小组带领在场</span></b><b><span>,</span></b><b><span>婚礼丧礼在场</span></b><b><span>,</span></b><b><span>危机辅导在场</span></b><b><span>,</span></b><b><span>甚至会众的家庭决定也常常需要</span></b><b><span>&quot;</span></b><b><span>先问问牧师</span></b><b><span>&quot;</span></b><span>。这种</span><span>&quot;</span><span>全方位在场</span><span>&quot;</span><span>在表面上看起来是负责任的</span><span>,</span><span>在情感上看起来是有爱的</span><span>,</span><span>但它在结构上所制造的恰恰是艾伦所诊断的那种</span><span>&quot;</span><span>永久依赖</span><span>&quot;——</span><span>会众永远是属灵婴儿</span><span>,</span><span>因为牧师从来不肯离场。<b>保罗不是这样做的</b>。保罗的爱是一种有出口的爱</span><span>——</span><span>它知道何时该陪伴</span><span>,</span><span>也知道何时该放手</span><span>;</span><span>它知道断奶的痛苦</span><span>,</span><span>也知道断奶的必要。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者要诚实地承认</span><span>,</span><span>这种</span><span>&quot;</span><span>神圣缺席</span><span>&quot;</span><span>的范式对今天的牧者来说是极其困难的</span><span>,</span><span>因为它在情感上违背了一种深层的</span><span>&quot;</span><span>被需要</span><span>&quot;</span><span>的渴望。但艾伦的拷问就在这里</span><span>:</span><b><span>我们爱的究竟是会众的成长</span></b><b><span>,</span></b><b><span>还是会众对我们的依赖</span></b><b><span>?</span></b><b><span>我们渴望的究竟是看见基督在他们里面成形</span></b><b><span>,</span></b><b><span>还是渴望成为他们一切属灵生活的中心</span></b><b><span>?</span></b><span>这两种渴望在实践中常常被混在一起</span><span>,</span><span>但它们在神学上是截然不同的。一个真正的属灵父亲</span><span>,</span><span>必然像保罗一样</span><span>,</span><span>知道何时该说</span><span>&quot;</span><span>我把你们交托给主</span><span>,</span><span>和祂恩惠的道</span><span>&quot;(</span><span>徒</span><span> 20:32),</span><span>然后转身离开。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>3. </span><span style='font-size:13.0pt; font-style:normal'>教会论的本质</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>即时的完整性</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>TWJA </span><span>的第三个基因可能是对现代教会最具颠覆性的一个</span><span>——</span><span>它叫做<b>即时的完整性</b></span><span>(Immediate
+
+Completeness)</span><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>现代观念里</span><span>,&quot;</span><span>教会</span><span>&quot;</span><span>几乎总被理解为一种需要漫长建造的</span><span>&quot;</span><span>工程</span><span>&quot;</span><span>。先有几次聚会</span><span>,</span><span>然后变成一个</span><span>&quot;</span><span>团契</span><span>&quot;;</span><span>团契发展几年</span><span>,</span><span>变成一个</span><span>&quot;</span><span>植堂点</span><span>&quot;;</span><span>植堂点继续成长</span><span>,</span><span>变成一个</span><span>&quot;</span><span>分堂</span><span>&quot;;</span><span>分堂积累足够资源、足够人数、足够组织成熟度之后</span><span>,</span><span>才被正式宣告为</span><span>&quot;</span><span>独立教会</span><span>&quot;</span><span>。在这个漫长的过程中</span><span>,</span><span>这个群体所拥有的</span><span>&quot;</span><span>教会权柄</span><span>&quot;</span><span>是分阶段被赋予的</span><span>——</span><span>一开始它没有施洗的权柄</span><span>,</span><span>后来才被允许施洗</span><span>;</span><span>一开始它没有按立长老的权柄</span><span>,</span><span>后来才被允许按立。整个过程像是一种</span><span>&quot;</span><span>逐步的成人礼</span><span>&quot;,</span><span>由上面的母会一级一级地</span><span>&quot;</span><span>加冕</span><span>&quot;</span><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>但艾伦指出</span><span>,</span><b><span>保罗的实践与这种理解完全相反</span></b><span>。保罗所建立的教会</span><span>,</span><span>从第一天起在本质上就已经是完整的教会。它们在第一天就拥有完整的权柄</span><span>——</span><span>施洗、擘饼、治理、管教、按立。它们不需要等待任何外部机构的</span><span>&quot;</span><span>承认</span><span>&quot;,</span><span>因为它们的权柄不是来自外部的赋予</span><span>,</span><span>而是来自圣灵的内在同在。只要有</span><span>&quot;</span><span>两三个人奉主名聚集</span><span>&quot;,</span><span>基督就在他们中间</span><span>(</span><span>太</span><span> 18:20),</span><span>而既然基督在他们中间</span><span>,</span><span>他们就拥有了基督所拥有的一切权柄。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者想用一个比喻来帮助读者理解这一点。<b>一个新生的婴儿虽然不成熟</b></span><b><span>,</span></b><b><span>但他在本体上已经是一个完整的人</span></b><span>——</span><span>他有完整的人类基因</span><span>,</span><span>完整的器官系统</span><span>,</span><span>完整的人格尊严</span><span>,</span><span>完整的</span><span>&quot;</span><span>作为人</span><span>&quot;</span><span>的本质。我们不会说</span><span>&quot;</span><span>这个婴儿要等到三岁才算是真正的人</span><span>&quot;——</span><span>这是荒谬的。同样地</span><span>,</span><span>一个新生的</span><span> Oikos </span><span>虽然不成熟</span><span>,</span><span>但它在本体上已经是一个完整的教会</span><span>——</span><span>它有完整的教会基因</span><span>(</span><span>基督的同在、圣灵的恩赐、上帝的话语、肢体的相交</span><span>),</span><span>完整的教会权柄</span><span>,</span><span>完整的</span><span>&quot;</span><span>作为教会</span><span>&quot;</span><span>的本质。<b>它需要成长</b></span><b><span>,</span></b><b><span>但它不需要</span></b><b><span>&quot;</span></b><b><span>被加冕</span></b><b><span>&quot;</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这种</span><span>&quot;</span><span>即时完整性</span><span>&quot;</span><span>的神学含义是巨大的。它意味着乘法倍增不需要等待</span><span>&quot;</span><span>母会的批准</span><span>&quot;,</span><span>不需要等待</span><span>&quot;</span><span>成熟度的认证</span><span>&quot;,</span><span>不需要等待</span><span>&quot;</span><span>标准化课程的完成</span><span>&quot;</span><span>。一个</span><span> Oikos </span><span>在它建立的第一天就可以开始繁殖</span><span>——</span><span>只要它里面有圣灵的同在</span><span>,</span><span>有能识别为父之人的属灵父老</span><span>,</span><span>有对圣经的基本敬畏</span><span>,</span><span>它就已经具备了一切繁殖所需要的本质。这正是保罗的教会能在十五年里覆盖四个省份的根本原因</span><span>——</span><span>他不是在建造一座座需要几十年才能</span><span>&quot;</span><span>成熟</span><span>&quot;</span><span>的庞大机构</span><span>,</span><span>他是在播撒一颗颗从第一天起就已经完整的种子。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>把这三个基因合起来看</span><span>,</span><span>我们就能明白</span><span> TWJA </span><span>究竟是什么。<b>它不是一套技巧</b></span><b><span>,</span></b><b><span>而是一种姿态</span></b><span>——</span><span>对圣灵的姿态</span><span>(</span><span>信任而非控制</span><span>)</span><span>、对自己的姿态</span><span>(</span><span>主动离场而非永久在场</span><span>)</span><span>、对新生教会的姿态</span><span>(</span><span>承认其完整性而非把它当作未成年人</span><span>)</span><span>。这三种姿态在神学上是相互锁合的</span><span>:</span><span>你不可能信任圣灵而不主动离场</span><span>,</span><span>因为你的</span><span>&quot;</span><span>在场</span><span>&quot;</span><span>本身就在挤占圣灵的工作空间</span><span>;</span><span>你不可能主动离场而不承认新生教会的完整性</span><span>,</span><span>因为如果你认为它不完整</span><span>,</span><span>你就不可能放心地走</span><span>;</span><span>你不可能承认新生教会的完整性而不信任圣灵</span><span>,</span><span>因为这种</span><span>&quot;</span><span>完整性</span><span>&quot;</span><span>的根据就在于圣灵的内在同在。三种基因互相支撑</span><span>,</span><span>缺一不可。这就是</span><span> TWJA </span><span>的神学骨架。</span></p>
+
+
+
+<h3 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left: 0cm;line-height:19.5pt'><a name="_Toc229063645"><span style='font-size:15.0pt'>二、保罗循环</span></a><span style='font-size:15.0pt'>:</span><span style='font-size:15.0pt'>有机倍增的四个阶段</span></h3>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>TWJA </span><span>是一种姿态</span><span>,</span><span>但姿态是要在具体的步骤里被活出来的。当我们仔细阅读使徒行传</span><span> 13 </span><span>至</span><span> 20 </span><span>章里关于保罗三次宣教旅程的记载时</span><span>,</span><span>我们会发现保罗在每一座新城市的工作都呈现出一个相似的节奏。这个节奏不是一套僵化的标准操作流程</span><span>,</span><span>但它的内在逻辑是清晰可辨的。笔者愿意把这个节奏称作</span><span>&quot;</span><span>保罗循环</span><span>&quot;(The Pauline
+
+Cycle),</span><span>它包含四个相互衔接的阶段。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size: 13.0pt;font-style:normal'>阶段一</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>播种与生养</span><span style='font-size:13.0pt; font-style:normal'>——</span><span style='font-size:13.0pt; font-style:normal'>建立</span><span style='font-size:13.0pt; font-style:normal'> Oikos </span><span style='font-size:13.0pt; font-style:normal'>容器</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>保罗进入一座未得之地的时候</span><span>,</span><span>他从来不先做的是这几件事</span><span>:</span><b><span>他不先寻找场地</span></b><b><span>,</span></b><b><span>不先购买地产</span></b><b><span>,</span></b><b><span>不先注册机构</span></b><b><span>,</span></b><b><span>不先建立</span></b><b><span>&quot;</span></b><b><span>植堂委员会</span></b><b><span>&quot;</span></b><span>。他做的第一件事永远是直接进入这座城市的关系网络</span><span>,</span><span>在会堂里、在市集上、在哲学家的论坛上、在朋友的家里</span><span>,</span><span>直接传讲基督。在腓立比</span><span>,</span><span>他遇见了卖紫色布匹的吕底亚</span><span>,</span><span>在她家中建立了第一个</span><span> Oikos(</span><span>徒</span><span> 16:14-15);</span><span>在哥林多</span><span>,</span><span>他借住在亚居拉与百基拉的家中</span><span>,</span><span>以这个家为基地展开事工</span><span>(</span><span>徒</span><span> 18:1-3);</span><span>在以弗所</span><span>,</span><span>他在推喇奴学房辩论</span><span>,</span><span>但教会的核心仍然是分散在各家各户的</span><span> Oikos(</span><span>徒</span><span> 19:9, 20:20)</span><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>请读者注意</span><span>,</span><span>保罗所</span><span>&quot;</span><span>播下</span><span>&quot;</span><span>的不是一套教义体系</span><span>,</span><span>而是基督这颗生命的种子。<b>教义体系是死的</b></span><b><span>,</span></b><b><span>需要被反复维持</span></b><b><span>;</span></b><b><span>生命的种子是活的</span></b><b><span>,</span></b><b><span>落地之后会自己生长</span></b><span>。这是一个看似细微却极其关键的区别。当宣教士所传的核心是</span><span>&quot;</span><span>一套教义</span><span>&quot;</span><span>时</span><span>,</span><span>本地教会的延续就必须依靠这套教义被反复地、准确地传授下去</span><span>——</span><span>而这就需要专业的神学教师、标准化的教材、持续的培训系统。但当宣教士所传的核心是</span><span>&quot;</span><span>基督这位活的主</span><span>&quot;</span><span>时</span><span>,</span><span>本地教会的延续就由这位活的主自己负责</span><span>——</span><span>只要圣灵继续在信徒里面工作</span><span>,</span><span>基督就会继续被认识、被爱、被跟随。这两种</span><span>&quot;</span><span>播种</span><span>&quot;</span><span>在表面上看起来差别不大</span><span>(</span><span>都是讲道、教导、解经</span><span>),</span><span>但它们的内在生命力是完全不同的。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size: 13.0pt;font-style:normal'>阶段二</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>成全与建造</span><span style='font-size:13.0pt; font-style:normal'>——</span><span style='font-size:13.0pt; font-style:normal'>植入治理基因</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>播种之后</span><span>,</span><span>保罗会停留一段时间</span><span>——</span><span>但这段停留的目的不是建立行政架构</span><span>,</span><span>而是植入一种笔者愿意称之为</span><span>&quot;</span><span>治理基因</span><span>&quot;(Oikonomia Gene)</span><span>的东西。这是保罗循环里最为关键、也最容易被现代植堂者误解的一个阶段。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>请读者注意一个对比。现代的植堂者在</span><span>&quot;</span><span>扎根期</span><span>&quot;</span><span>通常做这几件事</span><span>:</span><span>制定章程、设立组织架构、建立财务系统、规划事工分工、起草信仰告白、设立委员会。这些事情看起来都是</span><span>&quot;</span><span>建造教会</span><span>&quot;</span><span>所必需的</span><span>,</span><span>但它们的本质都是<b>外部架构的搭建</b>。而保罗在这个阶段所做的事情完全不同</span><span>——</span><span>他做的是<b>内在基因的植入</b>。他要植入的不是组织架构</span><span>,</span><span>而是一种让这个</span><span> Oikos </span><span>能够自我治理、自我繁殖的内在能力。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这种基因的植入有两个核心动作。<b>第一是全功能授权</b>。从第一天起</span><span>,</span><span>这个</span><span> Oikos </span><span>就拥有完整的教会权柄</span><span>——</span><span>它可以施洗</span><span>,</span><span>可以擘饼</span><span>,</span><span>可以治理</span><span>,</span><span>可以管教</span><span>,</span><span>可以按立。它不需要任何外部的</span><span>&quot;</span><span>许可证</span><span>&quot;</span><span>。<b>第二是本地父老的识别</b>。保罗在每一座城市都按立了长老</span><span>(</span><span>徒</span><span> 14:23),</span><span>但请读者注意他用的动词</span><span>:</span><b><span>他是</span></b><b><span>&quot;</span></b><b><span>识别</span></b><b><span>&quot;(identify)</span></b><b><span>那些已经在群体生活中显出为父心肠的人</span></b><b><span>,</span></b><b><span>而不是</span></b><b><span>&quot;</span></b><b><span>培训</span></b><b><span>&quot;</span></b><b><span>或</span></b><b><span>&quot;</span></b><b><span>制造</span></b><b><span>&quot;</span></b><b><span>那些原本不具备父老气质的人</span></b><span>。这个区别极其重要。</span><span>&quot;</span><span>制造</span><span>&quot;</span><span>一个领袖需要漫长的课程、考核、按立程序</span><span>;&quot;</span><span>识别</span><span>&quot;</span><span>一个已经存在的领袖只需要属灵的辨别力和一份按立的祷告。前者是工业化生产</span><span>,</span><span>后者是园艺式发现。</span><a href="#_ftn49" name="_ftnref49" title=""><span></span></a></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者要承认</span><span>,&quot;</span><span>识别</span><span> vs </span><span>制造</span><span>&quot;</span><span>这个对比在实践中比它在理论上更难。它要求使徒性工人具备一种敏锐的属灵眼光</span><span>——</span><span>能够在一群刚信主几个月的人中间</span><span>,</span><span>看出谁是上帝已经预备好作为父老的人。这种眼光不是任何神学院课程能够教出来的</span><span>,</span><span>它本身就是圣灵的恩赐</span><span>(</span><span>林前</span><span> 12:10 </span><span>的</span><span>&quot;</span><span>辨别诸灵</span><span>&quot;)</span><span>的一种应用。但这种眼光是真实存在的</span><span>,</span><span>而且在保罗身上反复地被展示出来</span><span>——</span><span>他在每一座城市都能在很短的时间里找到那些可以被按立的人。这不是因为保罗有超人的洞察力</span><span>,</span><span>而是因为他真的相信圣灵已经在这些人里面预备好了一切所需要的。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size: 13.0pt;font-style:normal'>阶段三</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>放手与离场</span><span style='font-size:13.0pt; font-style:normal'>——</span><span style='font-size:13.0pt; font-style:normal'>验证有机生命力</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>当治理基因被植入之后</span><span>,</span><span>保罗会做一件最让现代教会无法理解的事</span><span>:</span><b><span>他会果断地离开</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者要再次强调</span><span>,</span><span>这种离开不是保罗的工作风格的偶然偏好</span><span>,</span><span>而是他整个事工策略的核心逻辑。保罗在使徒行传</span><span> 20 </span><span>章</span><span> 32 </span><span>节所说的那句话</span><span>,</span><span>是</span><span> TWJA </span><span>在实践中最完美的浓缩</span><span>:&quot;</span><span>如今我把你们交托给上帝和祂恩惠的道</span><span>;</span><span>这道能建立你们</span><span>,</span><span>叫你们和一切成圣的人同得基业。</span><span>&quot;</span><span>请读者细细品味这句话里的两个动词。</span><b><span>&quot;</span></b><b><span>交托</span></b><b><span>&quot;——</span></b><b><span>保罗把以弗所的长老们从自己的手里</span></b><b><span>&quot;</span></b><b><span>交</span></b><b><span>&quot;</span></b><b><span>出去</span></b><b><span>,</span></b><b><span>放进上帝的手里。</span></b><b><span>&quot;</span></b><b><span>建立</span></b><b><span>&quot;——</span></b><b><span>这一动词的主语不是保罗</span></b><b><span>,</span></b><b><span>而是</span></b><b><span>&quot;</span></b><b><span>上帝和祂恩惠的道</span></b><b><span>&quot;</span></b><span>。保罗清楚地知道</span><span>:</span><span>能够真正建立这群长老的不是他自己</span><span>,</span><span>而是上帝</span><span>;</span><span>能够让他们在他离开之后继续成长的不是他持续的监护</span><span>,</span><span>而是上帝的话语在他们里面的工作。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>而这一步</span><span>——</span><span>离开</span><span>——</span><span>同时也成了对前两步的</span><span>&quot;</span><span>试金石</span><span>&quot;</span><span>。<b>如果保罗一离开</b></span><b><span>,</span></b><b><span>这个</span></b><b><span> Oikos </span></b><b><span>就立刻散架</span></b><b><span>,</span></b><b><span>那只能说明前面所</span></b><b><span>&quot;</span></b><b><span>植入</span></b><b><span>&quot;</span></b><b><span>的东西其实是稻草而不是金子</span></b><b><span>;</span></b><b><span>如果保罗一离开</span></b><b><span>,</span></b><b><span>这个</span></b><b><span> Oikos </span></b><b><span>反而能在压力中生存、在危机中成长、甚至在没有保罗的情况下开始繁殖</span></b><b><span>,</span></b><b><span>那就证明前面所植入的东西真的是</span></b><b><span>&quot;</span></b><b><span>金银宝石</span></b><b><span>&quot;</span></b><b><span>的生命</span></b><span>(</span><span>参林前</span><span>
+
+3:12)</span><span>。保罗不害怕这个测试</span><span>,</span><span>因为他对前两步的工作有足够的把握</span><span>——</span><span>他知道他播下的是基督的生命</span><span>,</span><span>他知道他植入的是圣灵主导的治理基因</span><span>,</span><span>他也知道这两样东西在本质上是经得起任何离场的考验的。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>读者可以把这一点与上一节所谈到的</span><span>&quot;</span><span>神圣缺席</span><span>&quot;</span><span>基因联系起来。<b>离场不是策略上的可选动作</b></span><b><span>,</span></b><b><span>它是</span></b><b><span> TWJA </span></b><b><span>的内在必然</span></b><span>。一个真正信任圣灵的人必然敢于离场</span><span>;</span><span>一个不敢离场的人</span><span>,</span><span>无论他口头上怎样宣告自己信任圣灵</span><span>,</span><span>他的行动已经背叛了他的宣告。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size: 13.0pt;font-style:normal'>阶段四</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>网络与再生产</span><span style='font-size:13.0pt; font-style:normal'>——</span><span style='font-size:13.0pt; font-style:normal'>启动倍增机制</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>保罗离开之后</span><span>,</span><span>他并没有</span><span>&quot;</span><span>消失</span><span>&quot;</span><span>。他通过两种方式继续与所建立的教会保持联结。<b>第一是书信</b></span><span>——</span><span>他用书信来回应这些教会在他离开之后所遇到的具体问题</span><span>(</span><span>教义偏差、道德挑战、内部冲突</span><span>),</span><span>用书信来鼓励、纠正、教导。请读者注意一个重要的细节</span><span>:</span><b><span>保罗的书信几乎从来没有取代本地长老的权柄</span></b><span>——</span><span>他不是说</span><span>&quot;</span><span>长老们</span><span>,</span><span>这件事你们听我的</span><span>&quot;;</span><span>他通常是说</span><span>&quot;</span><span>长老们</span><span>,</span><span>这件事你们要这样作判断</span><span>&quot;</span><span>。他在书信里所做的是赋能</span><span>,</span><span>而不是越权。<b>第二是差派同工</b></span><span>——</span><span>他派提摩太、提多、推基古等人作为流动的</span><span>&quot;</span><span>使徒性工人</span><span>&quot;</span><span>去探望这些教会</span><span>,</span><span>带去他的问安和指导</span><span>,</span><span>但这些同工的任务也是赋能而不是接管。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>而在保罗这一边维持网络的同时</span><span>,</span><span>被建立的成熟</span><span> Oikos </span><span>开始做一件令人惊讶的事</span><span>:</span><b><span>它们自己开始向周边辐射</span></b><b><span>,</span></b><b><span>差派出新的工人</span></b><b><span>,</span></b><b><span>启动新一轮的播种、建造、放手、再生产的循环</span></b><span>。帖撒罗尼迦的信徒在保罗离开之后没有多久</span><span>,</span><span>就成了</span><span>&quot;</span><span>主的道从你们那里已经传扬出来</span><span>&quot;</span><span>的中心</span><span>,</span><span>以至于</span><span>&quot;</span><span>在马其顿、亚该亚</span><span>……</span><span>不用我们说什么话</span><span>&quot;(</span><span>帖前</span><span> 1:8)</span><span>。这正是乘法倍增的真实形态</span><span>——</span><span>种子结出种子</span><span>,</span><span>孩子生出孩子</span><span>,Oikos </span><span>繁殖出</span><span> Oikos,</span><span>而每一代新生的</span><span> Oikos </span><span>都拥有完整的繁殖能力。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>把这四个阶段合在一起</span><span>,&quot;</span><span>保罗循环</span><span>&quot;</span><span>的本质可以浓缩为一句话</span><span>:</span><b><span>它是一种基于信任圣灵的非控制性授权</span></b><span>。它的核心逻辑既不是</span><span>&quot;</span><span>远程控制</span><span>&quot;,</span><span>也不是</span><span>&quot;</span><span>卫星连锁</span><span>&quot;,</span><span>而是把教会的本体从人的管理控制中解放出来</span><span>,</span><span>使其直接由圣灵引导和本地父老治理。<b>这种彻底的放手</b></span><b><span>,</span></b><b><span>正是福音得以从一个中心向四面八方进行指数级传播的唯一通道</span></b><span>。任何不愿意放手的策略</span><span>,</span><span>无论它在短期内看起来多么</span><span>&quot;</span><span>高效</span><span>&quot;,</span><span>最终都会被困在加法的天花板下面。</span></p>
+
+
+
+<h3 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left: 0cm;line-height:19.5pt'><a name="_Toc229063646"><span style='font-size:15.0pt'>三、现代迷思的批判</span></a><span style='font-size:15.0pt'>:</span><span style='font-size:15.0pt'>卫星模式</span><span style='font-size:15.0pt'> vs. </span><span style='font-size:15.0pt'>蒲公英模式</span></h3>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>为了更深刻地理解保罗模式的优越性，将它与一种在当代教会增长学里极为流行的模式作对比</span><span>——</span><span>这种模式叫做</span><span>&quot;</span><span>多站点教会</span><span>&quot;(Multi-Site Church)<span
+
+class=SpellE><span>或</span></span>&quot;<span>卫星堂会模式</span>&quot;(Satellite
+
+Church Model)<span>。</span></span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>1. </span><span class=GramE><span style='font-size:13.0pt; font-style:normal'>卫星模式<span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>延长的脐带</span></span></span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span class=GramE><span>卫星模式的运作逻辑大致是这样的<span>:</span><span>在某座大城市里有一间</span></span><span>&quot;</span><span>中央堂会</span></span><span>&quot;(Mother Campus),<span
+
+class=SpellE><span>这间堂会通常拥有一位极具魅力和讲道恩赐的</span></span>&quot;<span>明星牧师</span>&quot;</span><span>。</span><span>在城市的不同社区<span>,</span><span>这间中央堂会建立若干个</span></span><span>&quot;</span><span>卫星堂</span><span>&quot;(Campus),<span><span>每个卫星堂都有自己的物业</span></span></span><span>、自己的运营团队、自己的会众<span>,但<b>核心讲道是通过视频直播从中央堂会同步传送过来的</b></span>。卫星堂的本地团队负责音乐敬拜、儿童事工、行政管理<span>,但讲道和神学方向始终掌握在中央堂会的明星牧师手里</span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这种模式在过去二十年间在北美迅速扩展</span><span>,</span><span>被许多教会增长学的倡导者誉为</span><span>&quot;</span><span>加速国度扩张的革命性模式</span><span>&quot;</span><span>。它的支持者会列举一系列优势</span><span>:</span><span>它能让明星讲员的恩赐被最大化利用</span><span>;</span><span>它能让卫星堂享受中央堂会的品牌优势</span><span>;</span><span>它能让多个堂会共享同一套行政、财务、媒体资源</span><span>;</span><span>它能在短时间内迅速</span><span>&quot;</span><span>植堂</span><span>&quot;——</span><span>一座新的卫星堂从规划到开堂可能只需要几个月。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>但笔者要诚实地指出</span><span>,</span><span>这种模式从</span><span> TWJA </span><span>的角度看是有深刻问题的。它看起来像是一种</span><span>&quot;</span><span>乘法</span><span>&quot;,</span><span>但它的实质仍然是一种</span><span>&quot;</span><span>加法</span><span>&quot;——</span><span>只不过是一种被更精巧地包装过的加法。它的几个根本问题如下。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第一</span></b><b><span>,</span></b><b><span>它制造了永久的依赖</span></b><span>。卫星堂的会众和本地领袖永远是</span><span>&quot;</span><span>未成年人</span><span>&quot;,</span><span>因为核心的讲道权和神学决策权始终掌握在中央堂会手中。本地堂会无论存在多少年</span><span>,</span><span>它都不会</span><span>&quot;</span><span>长大成人</span><span>&quot;,</span><span>因为它的</span><span>&quot;</span><span>心脏</span><span>&quot;</span><span>始终在别人的胸腔里跳动。这正是艾伦所诊断的</span><span>&quot;</span><span>现代家长制</span><span>&quot;</span><span>的最新版本。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第二</span></b><b><span>,</span></b><b><span>它高度依赖一位明星个人</span></b><span>。卫星模式的整个结构是围绕</span><span>&quot;</span><span>中央讲员</span><span>&quot;</span><span>的恩赐建造的。一旦这位讲员退休、出意外、陷入道德丑闻、或者神学立场发生偏移</span><span>,</span><span>整个网络就会面临系统性危机。这种</span><span>&quot;</span><span>单点依赖</span><span>&quot;</span><span>的脆弱性</span><span>,</span><span>与保罗模式所追求的</span><span>&quot;</span><span>去中心化坚韧性</span><span>&quot;</span><span>完全相反。北美在过去十年里已经反复出现卫星教会的中央讲员陷入丑闻</span><span>,</span><span>然后整个网络在短时间内崩塌的案例</span><span>——</span><span>这不是偶然事件</span><span>,</span><span>这是结构本身的内在脆弱性的必然显现。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第三</span></b><b><span>,</span></b><b><span>它把权力与财富集中到中央</span></b><span>。卫星模式的财务流通常是从分堂流向中央母堂</span><span>——</span><span>大量的奉献被用于维护中央堂会的品牌、技术、媒体团队</span><span>,</span><span>以及那位明星讲员的高额薪酬。地方宣教、社区服务、本土传道人的供养反而经常被边缘化。这是一种新形态的</span><span>&quot;</span><span>殿宇情结</span><span>&quot;——</span><span>只不过这一次的</span><span>&quot;</span><span>殿</span><span>&quot;</span><span>不是砖石的建筑</span><span>,</span><span>而是<b>中央牧师的个人品牌和媒体帝国</b>。资源的流向已经清楚地告诉我们</span><span>,</span><span>这个模式的真实中心在哪里。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>2. </span><span style='font-size:13.0pt; font-style:normal'>蒲公英模式</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>每一颗种子都是完整的生命</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>与卫星模式形成鲜明对比的</span><span>,</span><span>是笔者所说的</span><span>&quot;</span><span>蒲公英模式</span><span>&quot;</span><span>。这个比喻笔者要请读者记住</span><span>,</span><span>因为它会在本书后面的章节里反复出现。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>蒲公英是一种最不起眼的植物</span></b><b><span>,</span></b><b><span>但它在繁殖策略上却展现出一种令人惊叹的智慧</span></b><span>。它没有华丽的花朵</span><span>,</span><span>没有引人注目的高度</span><span>,</span><span>没有名贵的根茎。它的整个生命战略只是一件事</span><span>:</span><span>在花期结束的时候</span><span>,</span><span>把成百上千颗轻盈的种子托付给风。每一颗种子都带着一把小小的</span><span>&quot;</span><span>降落伞</span><span>&quot;,</span><span>可以飞到风所要带它去的任何地方。而当种子落地之后</span><span>,</span><b><span>它在第一天就携带着一颗完整的蒲公英所需要的全部基因</span></b><span>——</span><span>它不需要从母体那里继续接收任何东西</span><span>,</span><span>它本身就是一颗完整的蒲公英。它会在落地的地方扎根、生长、开花、结子</span><span>,</span><span>然后再次把成百上千颗种子托付给风。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这就是</span><span> Oikos </span><span>模式的最贴切的图像。<b>每一个被建立起来的</b></span><b><span>
+
+Oikos </span></b><b><span>都是一颗蒲公英的种子</span></b><b><span>——</span></b><b><span>它携带着完整的教会</span></b><b><span>
+
+DNA(</span></b><b><span>基督的同在、圣灵的能力、上帝的话语、肢体的相交</span></b><b><span>),</span></b><b><span>它不需要依赖任何中央机构</span></b><b><span>,</span></b><b><span>它落到哪里就在哪里成为一座完整的灵宫</span></b><b><span>,</span></b><b><span>然后从那里继续繁殖</span></b><span>。这种模式与卫星模式形成了几乎完全相反的对比。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>第一</span><span>,</span><span>它没有</span><span>&quot;</span><span>中央死穴</span><span>&quot;</span><span>。每一个</span><span> Oikos </span><span>都是独立的作战单元</span><span>,</span><span>任何一个</span><span> Oikos </span><span>的覆灭都不会动摇整个网络。第二</span><span>,</span><span>它能迅速本地化。因为拥有完全的治理权</span><span>,</span><span>它能够根据本地文化的具体特点作出灵活的调整</span><span>,</span><span>从一种</span><span>&quot;</span><span>外来宗教</span><span>&quot;</span><span>迅速转化为一种</span><span>&quot;</span><span>本土信仰</span><span>&quot;</span><span>。第三</span><span>,</span><span>它的扩张不需要预算。卫星模式的每一次</span><span>&quot;</span><span>植堂</span><span>&quot;</span><span>都需要大笔资金投入</span><span>(</span><span>物业、媒体、薪酬</span><span>),</span><span>而</span><span> Oikos </span><span>模式的每一次</span><span>&quot;</span><span>繁殖</span><span>&quot;</span><span>几乎是零成本的</span><span>——</span><span>它只需要一个家庭打开自己的客厅。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>在这里再做一次方法论回扣。</span><span>&quot;</span><span>卫星模式属于变形的加法</span><span>,</span><span>而</span><span> Oikos </span><span>模式才是真正的乘法</span><span>&quot;</span><span>这一规范性判断</span><span>,</span><span>在显式教导层面有彼得前书</span><span> 5 </span><span>章</span><span> 1 </span><span>至</span><span> 4 </span><span>节</span><span>(</span><span>长老不可</span><span>&quot;</span><span>辖制所托付你们的</span><span>&quot;)</span><span>、彼得前书</span><span> 2 </span><span>章</span><span> 9 </span><span>节</span><span>(</span><span>全体信徒皆是</span><span>&quot;</span><span>君尊的祭司</span><span>&quot;)</span><span>、以弗所书</span><span> 4 </span><span>章</span><span> 11 </span><span>至</span><span> 12 </span><span>节</span><span>(</span><span>领袖的职责是</span><span>&quot;</span><span>成全圣徒</span><span>&quot;)</span><span>等多处直接而清晰的教训作支撑</span><span>;</span><span>在反复性层面</span><span>,</span><span>从耶路撒冷的母会到安提阿的差遣中心</span><span>,</span><span>再到保罗所建立的各处地方教会</span><span>,</span><span>新约里所有可被验证的教会模式都呈现出</span><span>&quot;</span><span>本地完整、平等联结</span><span>&quot;</span><span>而非</span><span>&quot;</span><span>中央控制、卫星依附</span><span>&quot;</span><span>的特征</span><span>;</span><span>在救赎历史轨迹层面</span><span>,</span><span>从中央化的圣殿到去中心化的活石之家</span><span>,</span><span>这一方向已经在第六章被充分论证过</span><span>——</span><span>任何把权柄重新集中到一个</span><span>&quot;</span><span>中心</span><span>&quot;</span><span>的模式</span><span>,</span><span>都是在逆着整本圣经的方向走。三层标准在这里再一次完全收敛。</span></p>
+
+
+
+<h3 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left: 0cm;line-height:19.5pt'><a name="_Toc229063647"><span style='font-size:15.0pt'>四、平信徒运动的结构性载体</span></a></h3>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>下面将视角稍微转一转</span><span>,</span><span>从</span><span>&quot;</span><span>宣教扩张策略</span><span>&quot;</span><span>转到</span><span>&quot;</span><span>教会内部结构</span><span>&quot;</span><span>。保罗循环之所以能够奏效</span><span>,</span><span>最根本的原因不只是策略的精妙</span><span>,</span><span>而是它找到了实现</span><span>&quot;</span><span>全员参与的国度生活</span><span>&quot;</span><span>的唯一结构性载体</span><span>——Oikos</span><span>。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>1. </span><span style='font-size:13.0pt; font-style:normal'>神学修正</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>不存在</span><span style='font-size:13.0pt; font-style:normal'>&quot;</span><span style='font-size:13.0pt; font-style:normal'>平信徒</span><span style='font-size:13.0pt; font-style:normal'>&quot;</span><span style='font-size:13.0pt; font-style:normal'>这个词</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>让笔者从一个常常被忽略的语言事实开始</span><span>:</span><b><span>新约圣经里根本没有</span></b><b><span>&quot;</span></b><b><span>平信徒</span></b><b><span>&quot;</span></b><b><span>这个词</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这一观察并非笔者的独创。福音派学者</span><span> R. Paul Stevens </span><span>在他的《平信徒的废除》</span><span>(<i>The Other Six Days</i> </span><span>与</span><span>
+
+<i><span>The Abolition of the
+
+Laity</span></i><span>)</span></span><span>一书中作了相当系统的论证。</span><a href="#_ftn50" name="_ftnref50" title=""><span></span></a><span>他指出</span><span>,&quot;</span><span>圣职人员</span><span>&quot;(clergy)</span><span>与</span><span>&quot;</span><span>平信徒</span><span>&quot;(laity)</span><span>的二元划分完全是后使徒时代的发明</span><span>,</span><span>它在新约圣经里没有任何根据。新约里所用的</span><span>λαός</span><span>(laos,</span><span>意为</span><span>&quot;</span><span>百姓</span><span>&quot;)</span><span>这个词</span><span>,</span><span>从来都指上帝的全体百姓</span><span>,</span><span>而不是用来与</span><span>&quot;</span><span>圣职人员</span><span>&quot;</span><span>作区分的</span><span>&quot;</span><span>二等公民</span><span>&quot;</span><span>。彼得前书</span><span> 2 </span><span>章</span><span> 9 </span><span>节用最响亮的语言宣告了这一点</span><span>:&quot;</span><span>惟有你们是被拣选的族类</span><span>,</span><span>是有君尊的祭司</span><span>,</span><span>是圣洁的国度</span><span>,</span><span>是属上帝的子民。</span><span>&quot;</span><span>请读者注意这一节经文里的</span><span>&quot;</span><span>你们</span><span>&quot;</span><span>是复数</span><span>,</span><span>是指<b>所有的信徒</b></span><span>——</span><span>所有信徒都是</span><span>&quot;</span><span>君尊的祭司</span><span>&quot;,</span><span>所有信徒都是</span><span>&quot;</span><span>圣洁的国度</span><span>&quot;,</span><span>所有信徒都是</span><span>&quot;</span><span>属上帝的子民</span><span>&quot;</span><span>。这里没有任何</span><span>&quot;</span><span>圣职人员</span><span> vs </span><span>平信徒</span><span>&quot;</span><span>的二元划分</span><span>,</span><span>只有一个被分别为圣的整体。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>需要在这里诚实地说</span><span>,&quot;</span><span>圣职</span><span> vs </span><span>平信徒</span><span>&quot;</span><span>这个二元划分在教会历史里是极其晚出的</span><span>,</span><span>它的形成与后来逐渐发展起来的圣礼神学、圣品阶级、罗马帝国宗教官僚化等多种历史因素密切相关。这一发展的细节笔者在这里不能展开</span><span>(</span><span>那是教会历史的专门课题</span><span>),</span><span>但笔者要指出的是</span><span>:</span><b><span>这一发展从一开始就不符合新约的本意</span></b><b><span>,</span></b><b><span>它是教会历史中一次结构性的偏离</span></b><b><span>,</span></b><b><span>而不是新约启示的自然延伸</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>那么这一偏离的实际后果是什么呢</span><span>?</span><span>后果是事奉的权柄被少数受薪的</span><span>&quot;</span><span>专业人员</span><span>&quot;</span><span>垄断</span><span>,</span><span>而大多数信徒被结构性地降级为</span><span>&quot;</span><span>宗教消费者</span><span>&quot;</span><span>。讲道是牧师的事</span><span>,</span><span>辅导是辅导员的事</span><span>,</span><span>圣礼是神职人员的事</span><span>,</span><span>宣教是宣教士的事</span><span>,</span><span>神学是神学家的事</span><span>——</span><span>而</span><span>&quot;</span><span>普通信徒</span><span>&quot;</span><span>的角色被压缩为每周来听一次讲道、奉献几张钞票、偶尔参与一次义工事奉。这种结构在表面上看起来是</span><span>&quot;</span><span>分工</span><span>&quot;,</span><span>但它在神学上是对彼得前书</span><span> 2 </span><span>章</span><span> 9 </span><span>节的实质性否定。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>而</span><span> Oikos </span><span>模式从根基上拆除了这种垄断。在一个十几个人的</span><span> Oikos </span><span>里</span><span>,</span><b><span>没有讲台可以躲藏</span></b><span>。每一个肢体都被结构性地要求参与</span><span>——</span><span>参与教导、参与祷告、参与彼此牧养、参与决策。没有人能够仅仅作</span><span>&quot;</span><span>观众</span><span>&quot;,</span><span>因为在这种小型亲密的群体里</span><span>,&quot;</span><span>观众</span><span>&quot;</span><span>的位置根本不存在。这种结构本身就在执行以弗所书</span><span> 4 </span><span>章</span><span> 11 </span><span>至</span><span> 12 </span><span>节里所说的</span><span>&quot;</span><span>成全圣徒</span><span>,</span><span>各尽其职</span><span>&quot;——</span><span>领袖的角色不是</span><span>&quot;</span><span>代替</span><span>&quot;</span><span>会众事奉</span><span>,</span><span>而是</span><span>&quot;</span><span>装备</span><span>&quot;</span><span>会众自己事奉。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>2. </span><span style='font-size:13.0pt; font-style:normal'>结构性强制</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>激活全员的恩赐</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>需要特别强调的是一个常常被忽略的真理</span><span>:<b>Oikos </b></span><b><span>的微型结构本身就在激活恩赐</span></b><b><span>,</span></b><b><span>而大型礼拜堂的结构本身就在抑制恩赐</span></b><span>。这不是一个关于</span><span>&quot;</span><span>心态</span><span>&quot;</span><span>或</span><span>&quot;</span><span>动机</span><span>&quot;</span><span>的问题</span><span>,</span><span>这是一个关于</span><span>&quot;</span><span>结构</span><span>&quot;</span><span>的问题。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>请读者想象这样一个场景</span><span>:</span><span>在一个能容纳一千人的礼拜堂里</span><span>,</span><span>会众的座位面向讲台呈整齐的排列</span><span>,</span><span>讲台上有一位受过专业训练的讲员。在这种结构里</span><span>,</span><span>即便每一个会众都极其热心、极其想要服事</span><span>,</span><span>他们能做的事也是被结构本身所限定的</span><span>——</span><span>他们最多只能起立唱诗、在指定时刻奉献、在散会时握手寒暄。<b>这种结构的物理几何已经决定了</b></span><b><span>&quot;</span></b><b><span>全员参与</span></b><b><span>&quot;</span></b><b><span>是不可能的</span></b><span>。一个一千人的会众根本不可能在一次聚会里让每个人都有机会发言、教导、祷告、彼此校准</span><span>——</span><span>这在物理上和时间上都是不可行的。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>但在一个十二到十五人的</span><span> Oikos </span><span>里</span><span>,</span><span>情况完全反转。<b>这种规模的群体在物理上和时间上都允许每一个人在每一次聚会中都有发言、教导、祷告、彼此校准的机会</b>。哥林多前书</span><span> 14 </span><span>章</span><span> 26 </span><span>节所说的那种聚会场景</span><span>——&quot;</span><span>各人或有诗歌、或有教训、或有启示、或有方言、或有翻出来的话</span><span>&quot;——</span><span>这种</span><span>&quot;</span><span>各人或有</span><span>&quot;</span><span>的模式只有在小型亲密的群体里才有可能实现。在一千人的礼拜堂里</span><span>,&quot;</span><span>各人或有</span><span>&quot;</span><span>是物理上不可能的</span><span>;</span><span>而在十几个人的客厅里</span><span>,&quot;</span><span>各人或有</span><span>&quot;</span><span>是结构上自然发生的。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这种结构性激活的另一个效果</span><span>,</span><span>是它为新的领袖提供了一种独特的</span><span>&quot;</span><span>孵化器</span><span>&quot;</span><span>。在大型机构化教会里</span><span>,</span><span>一个潜在的领袖通常需要走完一条漫长的</span><span>&quot;</span><span>专业化路径</span><span>&quot;——</span><span>神学院学位、按立程序、全职薪水。这条路径不仅成本高昂</span><span>,</span><span>而且筛选标准本身就是扭曲的</span><span>——</span><span>它筛选的是</span><span>&quot;</span><span>能完成神学院课程</span><span>&quot;</span><span>的人</span><span>,</span><span>而不是</span><span>&quot;</span><span>能在生命中显出为父心肠</span><span>&quot;</span><span>的人。但在</span><span> Oikos </span><span>的结构里</span><span>,</span><b><span>领袖的考核被自然地从</span></b><b><span>&quot;</span></b><b><span>学历</span></b><b><span>&quot;</span></b><b><span>转移到</span></b><b><span>&quot;</span></b><b><span>生命验证</span></b><b><span>&quot;</span></b><span>——</span><span>你能在</span><span> Oikos </span><span>里牧养几个人</span><span>?</span><span>你能在压力下显出怎样的属灵成熟</span><span>?</span><span>你能否被属灵的弟兄姐妹自发地认出来作为父老</span><span>?</span><span>这些考核都是无法靠学历伪装的</span><span>,</span><span>它们要求的是真实的生命。这种结构所培养出来的领袖不是</span><span>&quot;</span><span>行政管理者</span><span>&quot;,</span><span>而是</span><span>&quot;</span><span>为父者</span><span>&quot;(Pateras)——</span><span>而这正是新约教会真正需要的那种领袖。</span><a href="#_ftn51" name="_ftnref51" title=""><span></span></a></p>
+
+
+
+<h3 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left: 0cm;line-height:19.5pt'><a name="_Toc229063648"><span style='font-size:15.0pt'>五、风险与护栏</span></a><span style='font-size:15.0pt'>:</span><span style='font-size:15.0pt'>对去中心化模式的诚实评估</span></h3>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>需要在这里停下来</span><span>,</span><span>作一次诚实的自我反思。任何一种神学立场如果不愿意直面自己的潜在风险</span><span>,</span><span>就无法真正建立读者的信任。</span><span>Oikos </span><span>模式所代表的去中心化路径</span><span>,</span><span>在带来活力和乘法倍增的同时</span><span>,</span><span>也带来了真实的属灵和治理风险。<b>绝不能把这些风险粉饰过去</b></span><b><span>,</span></b><b><span>反而要把它们摆在读者面前</span></b><b><span>,</span></b><b><span>然后说明这些风险如何能被结构性地化解</span></b><span>。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>1. </span><span style='font-size:13.0pt; font-style:normal'>三种核心风险</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第一是教义漂移的风险</span></b><span>。小型、亲密、相对孤立的</span><span> Oikos </span><span>缺乏横向校准的机制。如果这个</span><span> Oikos </span><span>的领袖是一位有影响力的人</span><span>,</span><span>但他个人在某个教义议题上有偏差</span><span>,</span><span>这种偏差很容易被整个</span><span> Oikos </span><span>集体接受为</span><span>&quot;</span><span>我们的立场</span><span>&quot;,</span><span>然后逐渐固化为一种</span><span>&quot;</span><span>近亲繁殖式</span><span>&quot;</span><span>的小神学</span><span>,</span><span>甚至滑向异端。教会历史里太多的异端运动都是从一个看似无害的小群体开始的</span><span>——</span><span>这是必须正视的事实。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第二是内环排他性的风险</span></b><span>。</span><span>Oikos </span><span>的亲密性是它最大的优点之一</span><span>,</span><span>但这种亲密性一旦失去节制</span><span>,</span><span>就会变成排外性。一群已经彼此熟悉了好几年的弟兄姐妹很容易在不知不觉中形成一种</span><span>&quot;</span><span>内圈文化</span><span>&quot;,</span><span>对新加入的人产生隐形的距离感</span><span>,</span><span>最终把</span><span> Oikos </span><span>变成一个属灵的小圈子</span><span>(clique),</span><span>而不是一个面向万民敞开的家。这种内环化一旦发生</span><span>,Oikos </span><span>就丧失了它最重要的宣教功能。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第三是治理混乱的风险</span></b><span>。</span><span>&quot;</span><span>全员参与</span><span>&quot;</span><span>听起来很美</span><span>,</span><span>但在实践中很容易变成</span><span>&quot;</span><span>人人发言、无人决策</span><span>&quot;</span><span>的混乱状态。哥林多前书</span><span> 14 </span><span>章里所记录的哥林多教会的情况就是这种混乱的真实样本</span><span>——</span><span>大家都热心地说预言、说方言、传讲启示</span><span>,</span><span>但聚会里充满了无序和争竞。保罗对这种情况的回应不是取消</span><span>&quot;</span><span>全员参与</span><span>&quot;,</span><span>而是为它加上</span><span>&quot;</span><span>凡事都要规规矩矩地按着次序行</span><span>&quot;(</span><span>林前</span><span> 14:40)</span><span>的护栏。这是一个值得特别留意的细节</span><span>——</span><span>保罗并没有因为混乱而放弃全员参与的模式</span><span>,</span><span>他是在保留这个模式的前提下设立秩序。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>2. </span><span style='font-size:13.0pt; font-style:normal'>双重护栏</span><span style='font-size:13.0pt; font-style:normal'>:</span><span style='font-size:13.0pt; font-style:normal'>使徒性网络</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>需要在这里指出</span><span>,Oikos </span><span>模式从一开始就不是设计成</span><span>&quot;</span><span>孤立运作</span><span>&quot;</span><span>的。它在新约里始终是镶嵌在一个更大的</span><span>&quot;</span><span>使徒性网络</span><span>&quot;(apostolic
+
+network)</span><span>里的。这个网络在第十四章会被详细展开</span><span>,</span><span>这里只需要先指出它对上述三种风险所提供的两层护栏。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第一层是纵向护栏</span></b><b><span>:</span></b><b><span>教义校准</span></b><span>。这个网络里的</span><span>&quot;</span><span>跨区父老</span><span>&quot;——</span><span>也就是那些被使徒按立、被多个</span><span> Oikos </span><span>共同认可的资深属灵父亲</span><span>——</span><span>承担着把使徒的教训稳定地传递给地方</span><span> Oikos </span><span>的责任。当某个地方</span><span> Oikos </span><span>出现教义偏差的苗头时</span><span>,</span><span>跨区父老的探访、教导、必要时的纠正</span><span>,</span><span>就是防止这种偏差固化的关键机制。这一护栏的真实样本就在使徒行传</span><span> 15 </span><span>章</span><span>——</span><span>耶路撒冷会议正是当一个地方教会</span><span>(</span><span>安提阿</span><span>)</span><span>出现教义争议时</span><span>,</span><span>整个使徒性网络聚集起来作出共同判断的范例。这不是中央集权</span><span>,</span><span>因为耶路撒冷的决定是经过整个网络的讨论才做出的</span><span>,</span><span>而且这个决定不是</span><span>&quot;</span><span>命令</span><span>&quot;</span><span>而是</span><span>&quot;</span><span>共识</span><span>&quot;;</span><span>但这也不是分散主义</span><span>,</span><span>因为这个共识对所有地方教会都具有约束力。这是一种笔者愿意称之为</span><span>&quot;</span><span>共同体性的权柄</span><span>&quot;——</span><span>它既保留了地方教会的完整性</span><span>,</span><span>又防止了地方教会的孤立化。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第二层是横向护栏</span></b><b><span>:</span></b><b><span>相互问责</span></b><span>。地方</span><span> Oikos </span><span>的父老必须参与与其他</span><span> Oikos </span><span>父老的联席会议</span><span>,</span><span>接受彼此的问责</span><span>,</span><span>打破一切形式的孤立主义。这种问责不是外部强加的监督</span><span>,</span><span>而是父老群体之间自愿建立的</span><span>&quot;</span><span>我把自己摆在你的眼光下</span><span>&quot;</span><span>的属灵契约。这种契约有效地防止了任何一位父老把自己当成</span><span>&quot;</span><span>自己</span><span> Oikos </span><span>的小教皇</span><span>&quot;,</span><span>也防止了任何一个</span><span> Oikos </span><span>滑入排他性的小圈子。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>3. </span><span style='font-size:13.0pt; font-style:normal'>关于聚会秩序与性别角色的释经护栏</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>需要在这里特别处理一个常常被提出的问题。</span><span>Oikos </span><span>模式所主张的</span><span>&quot;</span><span>全员参与</span><span>&quot;</span><span>是否意味着任何人都可以在任何时刻发言</span><span>?</span><span>是否意味着取消所有形式的属灵秩序</span><span>?</span><span>是否意味着男女在聚会中的角色是完全可以互换的</span><span>?</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者要诚实地回答</span><span>:</span><b><span>不</span></b><span>。</span><span>&quot;</span><span>全员参与</span><span>&quot;</span><span>不等于</span><span>&quot;</span><span>无序参与</span><span>&quot;,&quot;</span><span>平等的尊严</span><span>&quot;</span><span>不等于</span><span>&quot;</span><span>互换的角色</span><span>&quot;</span><span>。让笔者依次说明。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>关于聚会秩序的挑战</span></b><span>,</span><span>保罗在哥林多前书</span><span> 14 </span><span>章已经给出了清晰的答案。他的核心命令不是</span><span>&quot;</span><span>取消秩序</span><span>&quot;,</span><span>也不是</span><span>&quot;</span><span>压制圣灵</span><span>&quot;,</span><span>而是</span><span>&quot;</span><span>凡事都要规规矩矩地按着次序行</span><span>&quot;(</span><span>林前</span><span> 14:40)</span><span>。秩序在保罗的神学里不是与圣灵对立的</span><span>——</span><span>恰恰相反</span><span>,</span><b><span>真正的秩序就是圣灵的工作的一部分</span></b><span>,</span><span>因为</span><span>&quot;</span><span>上帝不是叫人混乱</span><span>,</span><span>乃是叫人安静</span><span>&quot;(</span><span>林前</span><span> 14:33)</span><span>。</span><span>Oikos </span><span>的</span><span>&quot;</span><span>全员参与</span><span>&quot;</span><span>必须在秩序的护栏里运作</span><span>,</span><span>而秩序的具体形式可以由本地父老在圣灵的引导下灵活把握</span><span>——</span><span>它不需要复制大型礼拜堂的</span><span>&quot;</span><span>程序单</span><span>&quot;,</span><span>但它也不能堕落为人人争相发言的混乱。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>关于性别角色的挑战</span></b><span>,</span><span>笔者要采取一个保守的、忠于第二章所建立的</span><span>&quot;</span><span>三层判断标准</span><span>&quot;</span><span>的立场。从描述性层面看</span><span>,</span><span>初代教会确实有女性参与聚会、说预言、提供家中作为聚会场所的事例</span><span>(</span><span>吕底亚、百基拉、宁法等</span><span>),</span><span>她们在新约的教会生活中扮演了不可或缺的角色。从显式教导层面看</span><span>,</span><span>林前</span><span> 11 </span><span>章</span><span> 5 </span><span>节承认女性在适当遮盖下的祷告与说预言的合法性</span><span>;</span><span>林前</span><span> 14 </span><span>章</span><span> 34 </span><span>节针对特定聚会场景中的秩序问题作出了规定</span><span>;</span><span>提前</span><span> 2 </span><span>章</span><span> 12 </span><span>节则在治理层面禁止女性辖管男人</span><span>——</span><span>这几处经文需要被合在一起理解</span><span>,</span><span>而不能彼此割裂。从救赎历史轨迹看</span><span>,</span><span>从创造秩序中的</span><span>&quot;</span><span>帮助者</span><span>&quot;(</span><span>创</span><span> 2:18),</span><span>到加拉太书</span><span> 3 </span><span>章</span><span> 28 </span><span>节中的</span><span>&quot;</span><span>在基督里都成为一了</span><span>&quot;,</span><span>再到提前书所确认的功用区分</span><span>——</span><span>这一轨迹所显示的是</span><span>:</span><b><span>救恩的地位上男女完全平等</span></b><b><span>,</span></b><b><span>而创造秩序中所设定的功用区分并没有被救赎所废除</span></b><b><span>,</span></b><b><span>反而被救赎所更新</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者的综合判断是</span><span>:</span><span>女性在</span><span> Oikos </span><span>的聚会中可以并应当贡献她们的恩赐</span><span>——</span><span>祷告、教导</span><span>(</span><span>在合宜的场景下</span><span>)</span><span>、款待、辅导、辨别</span><span>——</span><span>而男性父老承担教导和治理的首要责任</span><span>,</span><span>女性以不可或缺的同工与帮助者的身份参与教会生命的所有维度。这两个维度不是彼此矛盾的</span><span>,</span><span>而是相辅相成的</span><span>;</span><span>它们共同反映了上帝在创造与救赎中的一致心意。这一议题在第十三章关于互动式聚会的讨论里会被进一步展开</span><span>,</span><span>这里只需要指出</span><span>:<b>Oikos </b></span><b><span>模式不是性别秩序的解构者</span></b><b><span>,</span></b><b><span>它是性别秩序的更恰当的承载者</span></b><span>——</span><span>因为相比于大型礼拜堂里那种</span><span>&quot;</span><span>少数男性专业人员独占讲台</span><span>&quot;</span><span>的模式</span><span>,Oikos </span><span>模式实际上为女性的恩赐提供了更广阔、更自然、更符合圣经的发挥空间。</span></p>
+
+
+
+<h3 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left: 0cm;line-height:19.5pt'><a name="_Toc229063649"><span style='font-size:15.0pt'>六、倍增的见证</span></a><span style='font-size:15.0pt'>:</span><span style='font-size:15.0pt'>从理论到事实</span></h3>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>写到这里</span><span>,</span><span>需要回应一个读者完全有权提出的质疑</span><span>:</span><b><span>所有这些关于</span></b><b><span>&quot;</span></b><b><span>自发倍增</span></b><b><span>&quot;</span></b><b><span>、</span></b><b><span>&quot;</span></b><b><span>乘法繁殖</span></b><b><span>&quot;</span></b><b><span>、</span></b><b><span>&quot;</span></b><b><span>蒲公英模式</span></b><b><span>&quot;</span></b><b><span>的论述</span></b><b><span>,</span></b><b><span>听起来都很美</span></b><b><span>——</span></b><b><span>但它们是否只是理论</span></b><b><span>?</span></b><b><span>在真实的人类历史里是否真的发生过</span></b><b><span>?</span></b><span>这是一个极其公正的质疑。一个不能在历史中被验证的策略</span><span>,</span><span>无论它在神学上看起来多么吸引人</span><span>,</span><span>都只是纸上谈兵。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>本节将以两道平行的证据回应这个质疑。<b>第一道证据是初代教会前三百年的指数级扩张</b></span><span>——</span><span>这是基督教历史里最朴素、却也最具说服力的实证。在没有大教堂、没有圣品阶级、没有差会预算、没有罗马帝国背书的全部条件下</span><span>,</span><span>基督徒人数从耶稣升天后的几百人</span><span>,</span><span>扩张到公元</span><span> 350 </span><span>年时已占罗马帝国总人口的过半数。这个曲线的形状不是</span><span>&quot;</span><span>缓慢的线性扩散</span><span>&quot;,</span><span>而是教科书式的指数级增长</span><span>——</span><span>它的形态恰恰契合本章前几节所论证的</span><span> TWJA </span><span>与保罗循环的内在结构。<b>第二道证据是过去三十年里几位严肃的宣教学研究者在全球范围内所做的实地考察的成果</b></span><span>——</span><span>它们提供了一种在神学论证之外的</span><span>&quot;</span><span>经验性证据</span><span>&quot;,</span><span>告诉我们</span><span>:</span><b><span>保罗循环不是一个被供奉在博物馆里的古代标本</span></b><b><span>,</span></b><b><span>它在二十一世纪的真实世界里仍然在发生</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者将先回到初代三百年的历史正面证据</span><span>,</span><span>然后再以</span><span> Garrison</span><span>、</span><span>Addison </span><span>与中国家庭教会三组当代案例反复印证。两道证据合起来构成一条在历史时间轴上首尾呼应的论证链</span><span>——TWJA </span><span>的范式在初代释放出指数级繁殖的能力</span><span>,</span><span>这一能力在机构化的世纪里被压制</span><span>,</span><span>而在当代的压力环境下又被重新激活。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>1. </span><span style='font-size:13.0pt; font-style:normal'>初代三百年</span><span style='font-size:13.0pt; font-style:normal'>——</span><span style='font-size:13.0pt; font-style:normal'>历史的最强证据</span></h4>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>A. </span><span style='font-size:13.0pt; font-style:normal'>一条被人口学验证过的指数曲线</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>让笔者先把数字本身呈现出来。社会学家罗德尼</span><span>&middot;</span><span>斯塔克</span><span>(Rodney Stark)</span><span>在《基督教的兴起》一书中</span><span>,</span><span>用人口学模型对初代基督徒的增长曲线作了至今最被广泛接受的重建。</span><a href="#_ftn52" name="_ftnref52" title=""><span></span></a><span>他的核心数据大致是这样的</span><span>:</span><b><span>公元</span></b><b><span> 30 </span></b><b><span>年</span></b><b><span>,</span></b><b><span>信徒约</span></b><b><span> 1,000 </span></b><b><span>人</span></b><b><span>;</span></b><b><span>公元</span></b><b><span> 100 </span></b><b><span>年</span></b><b><span>,</span></b><b><span>约</span></b><b><span> 7,500 </span></b><b><span>人</span></b><b><span>;</span></b><b><span>公元</span></b><b><span> 200 </span></b><b><span>年</span></b><b><span>,</span></b><b><span>约</span></b><b><span> 218,000 </span></b><b><span>人</span></b><b><span>;</span></b><b><span>公元</span></b><b><span> 300 </span></b><b><span>年</span></b><b><span>,</span></b><b><span>约</span></b><b><span> 6,300,000 </span></b><b><span>人</span></b><b><span>;</span></b><b><span>公元</span></b><b><span> 350 </span></b><b><span>年</span></b><b><span>,</span></b><b><span>约</span></b><b><span> 33,800,000 </span></b><b><span>人</span></b><b><span>——</span></b><b><span>按照当时罗马帝国总人口约</span></b><b><span>
+
+6,000 </span></b><b><span>万计</span></b><b><span>,</span></b><b><span>基督徒已占帝国人口的过半数</span></b><span>。换算成数学语言</span><span>,</span><span>这是一条平均年复合增长率约</span><span> 3.4% </span><span>的曲线</span><span>——</span><span>在人口学意义上</span><span>,</span><span>这正是教科书所定义的</span><span>&quot;</span><span>指数级增长</span><span>&quot;</span><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这一曲线不是单凭统计学的推演</span><span>,</span><span>它有一手史料的对照。在公元</span><span> 197 </span><span>年</span><span>——</span><span>恰好是斯塔克曲线上</span><span> 200 </span><span>年节点的前后</span><span>——</span><span>北非教父特土良</span><span>(Tertullian)</span><span>在《护教篇》第</span><span> 37 </span><span>章里向罗马当局发出那段著名的自述</span><span>:&quot;</span><span>我们昨日才存在</span><span>,</span><span>今日已遍及你们的城市、岛屿、要塞、议事广场、营地、部落、宫廷、元老院、市集</span><span>……</span><span>我们留给你们的只有你们的庙宇。</span><span>&quot;</span><a href="#_ftn53" name="_ftnref53" title=""><span></span></a><span>这位身处现场的当事人所感受到的扩张速度</span><span>,</span><span>与一千八百年后斯塔克的人口学模型所重建的二十一万八千人这一数字</span><span>,</span><span>形成了惊人的相互印证。再加上稍早一些的优西比乌</span><span>(Eusebius)</span><span>《教会史》对各地教会</span><span>&quot;</span><span>如野火般蔓延</span><span>&quot;</span><span>的反复见证</span><a href="#_ftn54" name="_ftnref54" title=""><span></span></a><span>,</span><span>我们手里的史料就构成了一组多方独立来源的交叉验证。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>读者必须把这条曲线的形态本身看清楚。它不是一条缓慢上升的直线</span><span>,</span><span>也不是依靠某一两位明星布道家在一两个世代内造成的尖峰</span><span>;</span><b><span>它是三百年里始终保持指数节奏的稳定繁殖</span></b><b><span>——</span></b><b><span>也就是说</span></b><b><span>,</span></b><b><span>这一增长机制不是一时的复兴现象</span></b><b><span>,</span></b><b><span>而是一种被嵌入在教会内部结构里的常态</span></b><span>。任何一种增长机制</span><span>,</span><span>如果它能在跨越十代人的时间尺度上保持指数节奏</span><span>,</span><span>那它必然不是依赖某些偶然条件</span><span>,</span><span>而是植根于这个机制的本体结构本身。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>B. </span><span style='font-size:13.0pt; font-style:normal'>增长机制</span><span style='font-size:13.0pt; font-style:normal'>——</span><span style='font-size:13.0pt; font-style:normal'>不是</span><span style='font-size:13.0pt; font-style:normal'>&quot;</span><span style='font-size:13.0pt; font-style:normal'>做什么</span><span style='font-size:13.0pt; font-style:normal'>&quot;,<span style='font-size:13.0pt; font-style:normal'>而是</span></span><span style='font-size:13.0pt; font-style:normal'>&quot;</span><span style='font-size:13.0pt; font-style:normal'>是什么</span><span style='font-size:13.0pt; font-style:normal'>&quot;</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>那么这种内嵌的增长机制究竟是什么</span><span>?</span><span>过去半个世纪里几位最严肃的初代教会研究者所给出的回答</span><span>,</span><span>几乎是同一个答案</span><span>——</span><span>只是从不同侧面切入而已。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>历史学家阿兰</span><span>&middot;</span><span>克莱德</span><span>(Alan Kreider)</span><span>在《初代教会的耐心发酵》一书中提出</span><span>&quot;</span><span>耐心的发酵</span><span>&quot;(patient ferment)</span><span>这一核心范畴。</span><a href="#_ftn55" name="_ftnref55" title=""><span></span></a><span>他通过对教理培育</span><span>(catechumenate)</span><span>、敬拜实践、共同生活习性</span><span>(habitus)</span><span>的细致考察发现</span><span>,</span><span>初代教会的扩张几乎完全没有依赖现代意义上的</span><span>&quot;</span><span>传教运动</span><span>&quot;——</span><span>没有大型布道会</span><span>,</span><span>没有宣教差会</span><span>,</span><span>没有福音战略部署。相反</span><span>,</span><span>它的扩张机制是</span><span>&quot;</span><span>发酵式</span><span>&quot;</span><span>的</span><span>:</span><span>基督徒群体作为一种新型的盟约家庭</span><span>,</span><span>在罗马社会的内部以一种安静却持续的速度向外渗透</span><span>;</span><span>新归信者通过长达数年的家庭式教理培育被塑造成与基督相称的生命</span><span>,</span><span>然后这些生命在他们各自的关系网络里继续发酵。增长不是一项</span><span>&quot;</span><span>事工</span><span>&quot;,</span><span>增长是教会</span><span>&quot;</span><span>存在方式</span><span>&quot;</span><span>本身的副产品。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>新约学者迈克尔</span><span>&middot;</span><span>格林</span><span>(Michael Green)</span><span>在《初代教会的福音事工》一书中</span><span>,</span><span>从另一个角度提供了对应的证据。</span><a href="#_ftn56" name="_ftnref56" title=""><span></span></a><span>他通过对新约文献和初期教父著作的系统梳理指出</span><span>:</span><span>初代教会的福音扩张几乎全部是通过</span><span>&quot;</span><span>非正式宣教</span><span>&quot;(informal
+
+evangelism)</span><span>发生的</span><span>——</span><span>也就是说</span><span>,</span><span>普通信徒在自然的关系网络里、在家庭内部、在职业接触中、在邻里关系中传福音。<b>初代教会没有</b></span><b><span>&quot;</span></b><b><span>专业宣教士</span></b><b><span>&quot;</span></b><b><span>与</span></b><b><span>&quot;</span></b><b><span>普通信徒</span></b><b><span>&quot;</span></b><b><span>的二分</span></b><b><span>;</span></b><b><span>每一个基督徒都是宣教士</span></b><span>。这一观察与本书第二章所建立的</span><span>&quot;</span><span>全员皆祭司</span><span>&quot;</span><span>的圣经原则</span><span>,</span><span>在历史现场得到了最具体的兑现。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>再加上本章前几节已经引用过的两位学者</span><span>——</span><span>魏恩</span><span>&middot;</span><span>米克斯</span><span>(Wayne Meeks)</span><span>关于</span><span> Oikos </span><span>作为基督徒群体核心单元的细致考察</span><span>,</span><span>以及格雷登</span><span>&middot;</span><span>斯奈德</span><span>(Graydon Snyder)</span><span>关于公元</span><span> 300 </span><span>年之前考古学上找不到任何专门作为教堂的建筑的明确结论</span><span>——</span><span>一幅完整的图画就清晰地浮现出来</span><span>:</span><b><span>初代教会的扩张不是任何</span></b><b><span>&quot;</span></b><b><span>宏大事工</span></b><b><span>&quot;</span></b><b><span>的产物</span></b><b><span>,</span></b><b><span>而是一种以家为节点、以普通信徒为承载者、以圣灵为驱动力的去中心化网络的自然繁殖</span></b><span>。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>C. </span><span style='font-size:13.0pt; font-style:normal'>范式与历史的必然链条</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者要在这里把全章迄今为止所走过的论证收紧到一个必然的结论上。这一结论可以从三个层面被显性地论证。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第一</span></b><b><span>,</span></b><b><span>从数学上看</span></b><span>,</span><span>这一增长机制是完全可解的。如果一个</span><span> Oikos </span><span>大约</span><span> 12 </span><span>至</span><span> 20 </span><span>人</span><span>,</span><span>每若干年通过裂变方式生出一个新的</span><span> Oikos——</span><span>也就是本章第三节所讲的</span><span>&quot;</span><span>细胞分裂</span><span>&quot;——</span><span>那么从耶稣升天时的十二使徒群体出发</span><span>,</span><span>在三百年里完成几十次倍增</span><span>,</span><span>就足以达到斯塔克所重建的三千多万的规模。在</span><span> 3.4% </span><span>的年复合增长率下</span><span>,</span><span>这个数学模型与历史现实完美契合。<b>指数级增长不需要任何</b></span><b><span>&quot;</span></b><b><span>宏大事工</span></b><b><span>&quot;,</span></b><b><span>它只需要每一个</span></b><b><span>
+
+Oikos </span></b><b><span>在合理的时间内能够繁殖一次</span></b><span>——</span><span>而这正是保罗循环阶段四</span><span>&quot;</span><span>网络与再生产</span><span>&quot;</span><span>所要求的最基本动作。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第二</span></b><b><span>,</span></b><b><span>从神学上看</span></b><span>,</span><span>这一增长机制必然来自</span><span> TWJA </span><span>的三个基因。让笔者一一回扣本章第二节所建立的论证。<b>因为耶稣对内住圣灵的</b></span><b><span>&quot;</span></b><b><span>震耳欲聋的信任</span></b><b><span>&quot;</span></b><span>,</span><span>所以每一个新归信者从他受洗的那一天起就被视为一个被圣灵充满的、具有完整福音承载能力的主动器皿</span><span>,</span><span>而不是一个需要被组织化教导多年才能</span><span>&quot;</span><span>上岗</span><span>&quot;</span><span>的被动会众</span><span>;</span><span>克莱德所记录的</span><span>&quot;</span><span>耐心发酵</span><span>&quot;</span><span>和格林所记录的</span><span>&quot;</span><span>非正式宣教</span><span>&quot;,</span><span>其神学根基正是这种对内住圣灵的彻底信任。<b>因为耶稣使徒所示范的</b></span><b><span>&quot;</span></b><b><span>神圣的缺席</span></b><b><span>&quot;</span></b><span>,</span><span>所以教会从一开始就不必依赖</span><span>&quot;</span><span>明星人物</span><span>&quot;</span><span>的持续在场</span><span>——</span><span>这一点在公元一世纪末使徒们一一离世之后被以最极端的方式验证</span><span>:</span><span>那时教会非但没有萎缩</span><span>,</span><span>反而进入了它历史上最猛烈的繁殖期。<b>因为新建教会被赋予了</b></span><b><span>&quot;</span></b><b><span>即时的完整性</span></b><b><span>&quot;</span></b><span>,</span><span>所以每一个</span><span> Oikos </span><span>从它诞生的第一天起就是一间完整的教会</span><span>,</span><span>具备繁殖下一代教会的全部要素</span><span>;</span><span>这就是为什么保罗在每个城市只停留几个月、离开之后那里的教会能够独立生长</span><span>——</span><span>三百年间这种繁殖机制成倍叠加</span><span>,</span><span>便构成了斯塔克曲线的真实曲线形态。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><b><span>第三</span></b><b><span>,</span></b><b><span>从历史结论上看</span></b><span>,</span><span>所有这些数据与机制汇成一句最朴素的判断</span><span>:</span><b><span>初代教会三百年的指数级增长不是历史的偶然</span></b><b><span>,</span></b><b><span>而是耶稣使徒范式的必然兑现</span></b><span>。这一增长机制既不依赖大型礼拜堂</span><span>,</span><span>也不依赖专业神职人员</span><span>,</span><span>更不依赖组织化的差会预算</span><span>——</span><span>所以才能在罗马帝国从尼禄到戴克里先的十次大规模逼迫中不被摧毁、反而加速繁衍。换句话说</span><span>,</span><b><span>逼迫之所以成了</span></b><b><span>&quot;</span></b><b><span>福音的种子</span></b><b><span>&quot;(</span></b><b><span>特土良</span></b><b><span>),</span></b><b><span>不是因为殉道神奇地吸引了人归信</span></b><b><span>,</span></b><b><span>而是因为机构化的脆弱外壳在压力下被碾碎之后</span></b><b><span>,</span></b><b><span>那个真正坚不可摧的属灵</span></b><b><span>
+
+DNA——TWJA </span></b><b><span>加保罗循环</span></b><b><span>——</span></b><b><span>反而被释放出来繁殖</span></b><span>。压力没有消灭教会</span><span>,</span><span>它只是消灭了教会身上</span><span>&quot;</span><span>非教会</span><span>&quot;</span><span>的部分。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>D. </span><span style='font-size:13.0pt; font-style:normal'>君士坦丁的转折与今日的呼唤</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>但这条美丽的曲线并没有一直延续下去。公元</span><span> 313 </span><span>年的米兰敕令</span><span>(Edict of Milan)</span><span>成为整个基督教史的分水岭。从那一刻起</span><span>,</span><span>基督教从</span><span>&quot;</span><span>被逼迫的家庭网络</span><span>&quot;</span><span>开始转变为</span><span>&quot;</span><span>被罗马帝国接纳的公共宗教</span><span>&quot;,</span><span>随之而来的是国教化的全面推进、圣品阶级的逐步形成、以及巴西利卡</span><span>(Basilica)</span><span>式礼拜堂建筑的大规模兴建</span><span>——</span><span>这些都是机构化教会的初步形态。属灵的重心从家中的盟约群体悄然迁移到城市的公共宗教建筑</span><span>;Oikos </span><span>的核心地位被礼拜堂的核心地位所取代</span><span>;&quot;</span><span>普通信徒的发酵</span><span>&quot;</span><span>被</span><span>&quot;</span><span>圣品人员的事工</span><span>&quot;</span><span>所取代</span><span>;</span><b><span>保罗循环的繁殖机制因此逐渐失效</span></b><b><span>,</span></b><b><span>教会增长曲线从指数级转为线性、再转为停滞、最终在某些区域转为长达数百年的衰退</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这一历史转折不是</span><span>&quot;</span><span>福音的失败</span><span>&quot;,</span><span>而是</span><span>&quot;</span><span>范式的偏离</span><span>&quot;</span><span>。教会没有失去她的元首</span><span>,</span><span>她也没有失去她的圣经</span><span>,</span><span>但她确实失去了她最初的</span><span>&quot;</span><span>存在方式</span><span>&quot;</span><span>。今天普世教会所面对的本体论危机</span><span>——</span><span>无论是西方主流宗派的萎缩</span><span>,</span><span>还是东方机构化教会的疲乏</span><span>,</span><span>还是中国城市教会在三十年扩张之后所感到的某种内在停滞</span><span>——</span><span>归根结底都是与耶稣使徒范式的疏离。这不是某一个文化、某一个国家、某一个宗派的问题</span><span>;</span><span>这是整个基督教被</span><span>&quot;</span><span>罗马化</span><span>&quot;</span><span>了一千七百年之后所共同承受的历史代价。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>所以当代的呼唤不是怀古</span><span>,</span><span>也不是浪漫主义地</span><span>&quot;</span><span>回到初代教会</span><span>&quot;</span><span>。当代的呼唤是回归</span><span>——</span><span>回归到那</span><span>&quot;</span><span>山上指示的样式</span><span>&quot;</span><span>那里去</span><span>,</span><span>回归到</span><span> TWJA </span><span>的三个基因那里去</span><span>,</span><span>回归到保罗循环的繁殖机制那里去。这一回归不是对历史的复制</span><span>,</span><span>而是对范式的重新对齐</span><span>;</span><span>它不要求今天的教会去模仿初代教会的衣着、语言或聚会形式</span><span>,</span><span>它只要求今天的教会重新承认那个让初代三百年成为可能的属灵真实。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>而这一回归并非只在历史的过去式中存在。<b>接下来的三个子节将要呈现的事实是</b></span><b><span>:</span></b><b><span>当</span></b><b><span> TWJA </span></b><b><span>的范式在压力之下被重新激活时</span></b><b><span>,</span></b><b><span>它在二十一世纪的真实世界里所产生的增长曲线</span></b><b><span>,</span></b><b><span>其形态与初代三百年高度同构</span></b><span>。</span><span>Garrison </span><span>在印度村庄里所记录的、</span><span>Addison </span><span>在全球范围内所提炼的、以及中国家庭教会过去七十年里所走过的</span><span>——</span><span>这些都不是孤立的</span><span>&quot;</span><span>宣教学新现象</span><span>&quot;,</span><span>它们是初代三百年的当代回响。本节后面的论证将依次说明这一点。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>2. David Garrison </span><span style='font-size:13.0pt; font-style:normal'>的实地研究</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>David Garrison </span><span>是美南浸信会国际宣教委员会</span><span>(International Mission
+
+Board)</span><span>的前研究主任</span><span>,</span><span>他在过去二十多年里对全球范围内的</span><span>&quot;</span><span>教会倍增运动</span><span>&quot;(Church Planting
+
+Movements,</span><span>以下简称</span><span> CPM)</span><span>作了系统的实地考察。他在</span><span> 2004 </span><span>年出版的《教会倍增运动</span><span>:</span><span>上帝如何在我们这个时代救赎一个失丧的世界》一书</span><span>,</span><span>是这一领域最具代表性的实证研究之一。</span><a href="#_ftn57" name="_ftnref57" title=""><span></span></a></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>Garrison </span><span>对</span><span> CPM </span><span>的定义极其严格。他不把任何缓慢的、依赖外部资助的、依赖外籍宣教士长期驻场的植堂工作算作</span><span> CPM</span><span>。他所定义的</span><span> CPM </span><span>必须满足几个硬性标准</span><span>:</span><b><span>第一</span></b><b><span>,</span></b><b><span>它是本地推动的</span></b><span>——</span><span>新教会是由本地信徒建立的</span><span>,</span><span>而不是由外籍宣教士直接建立的。<b>第二</b></span><b><span>,</span></b><b><span>它是快速倍增的</span></b><span>——</span><span>新教会在很短的时间内能够生出第二代、第三代、第四代教会。<b>第三</b></span><b><span>,</span></b><b><span>它是自我维持的</span></b><span>——</span><span>它不依靠任何持续的外部资金。<b>第四</b></span><b><span>,</span></b><b><span>它的规模是显著的</span></b><span>——</span><span>它涉及的信徒人数足以引起整个区域的注意。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>按照这些严格的标准</span><span>,Garrison </span><span>在全球范围内识别出了几十个真实发生的</span><span> CPM</span><span>。这些运动分布在印度的几个邦、中国的某些省份、伊朗的地下教会网络、北非的一些地区、东南亚的若干国家。这些运动有几个令人震撼的共同特征。<b>第一</b></span><b><span>,</span></b><b><span>它们几乎全部是以家庭为基本单位的</span></b><span>——</span><span>也就是说</span><span>,</span><span>它们的细胞结构都是</span><span> Oikos</span><span>。<b>第二</b></span><b><span>,</span></b><b><span>它们几乎全部是由非专业的</span></b><b><span>&quot;</span></b><b><span>普通信徒</span></b><b><span>&quot;</span></b><b><span>推动的</span></b><span>——</span><span>参与建立和带领新教会的人绝大多数是没有受过神学院训练的农民、工人、家庭主妇、医生、商人。<b>第三</b></span><b><span>,</span></b><b><span>它们几乎全部是在某种</span></b><b><span>&quot;</span></b><b><span>压力环境</span></b><b><span>&quot;</span></b><b><span>下兴起的</span></b><span>——</span><span>要么是政治压力</span><span>,</span><span>要么是宗教逼迫</span><span>,</span><span>要么是文化敌视。这种压力反而成了</span><span>&quot;</span><span>机构化模式无法生存</span><span>&quot;</span><span>的天然过滤器</span><span>,</span><span>迫使福音必须以最朴素的</span><span> Oikos </span><span>形态扩散。<b>第四</b></span><b><span>,</span></b><b><span>它们的倍增速度是数量级地超过传统宣教模式</span></b><span>——</span><span>在某些案例里</span><span>,</span><span>从第一代到第十代的繁殖只用了几年的时间。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>请读者把这些观察与本章前几节所讲的</span><span> TWJA </span><span>的三个基因对照一下。<b>这些</b></span><b><span>
+
+CPM </span></b><b><span>的运作方式几乎逐字符合</span></b><b><span>
+
+TWJA</span></b><span>——</span><span>对内住圣灵的信任</span><span>(</span><span>因为没有外籍宣教士长期监护</span><span>)</span><span>、神圣的缺席</span><span>(</span><span>因为外部宣教士被迫退场</span><span>)</span><span>、即时的完整性</span><span>(</span><span>因为新教会在第一天就必须完整地承担所有教会功能</span><span>)</span><span>。</span><span>Garrison </span><span>在书中不断地表达他自己的震惊</span><span>:</span><b><span>他作为一位接受过完整宣教学训练的研究者</span></b><b><span>,</span></b><b><span>在面对这些</span></b><b><span>
+
+CPM </span></b><b><span>时常常感到</span></b><b><span>&quot;</span></b><b><span>我们过去所学的一切宣教方法都需要被重新检视</span></b><b><span>&quot;</span></b><span>。这种震惊本身就是有力的证据</span><span>——</span><span>它告诉我们</span><span>,TWJA </span><span>不是被尘封在使徒行传里的古董</span><span>,</span><span>它在二十一世纪的真实世界里仍然在以惊人的能力运作。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>3. Steve Addison </span><span style='font-size:13.0pt; font-style:normal'>的系统观察</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>如果说</span><span> Garrison </span><span
+
+class=GramE><span>是在田野里收集案例的人<span>,</span><span>那么</span></span></span><span> Steve Addison </span><span>就是在分析这些案例的内在规律的人。<span>Addison</span></span><span class=GramE><span>是一位澳大利亚的宣教学者<span>,</span><span>他在</span></span></span><span> <i>Movements
+
+That Change the World</i> </span><span>与</span><span> <i>What Jesus
+
+Started</i> </span><span class=GramE><span>两本书里<span>,</span><span>对全球范围内的教会倍增运动作了系统的结构性分析</span></span></span><span>。</span><a href="#_ftn58"
+
+name="_ftnref58" title=""><span></span></a></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>Addison </span><span>提炼出了五个在所有真实发生的倍增运动中都反复出现的</span><span>&quot;</span><span>运动学规律</span><span>&quot;</span><span>。<b>第一</b></span><b><span>,</span></b><b><span>白热化的对耶稣基督的委身</span></b><span>——</span><span>这些运动的核心从来不是某种</span><span>&quot;</span><span>教会论的新理论</span><span>&quot;,</span><span>而是参与者对基督本人的炽热委身。<b>第二</b></span><b><span>,</span></b><b><span>对圣灵能力的具体仰赖</span></b><span>——</span><span>这些运动里的人不是把圣灵当作一个抽象的教义</span><span>,</span><span>而是真的在每一天的实践中仰赖圣灵作具体的事</span><span>(</span><span>医治、引导、能力</span><span>)</span><span>。<b>第三</b></span><b><span>,</span></b><b><span>对失丧者的具体怜悯</span></b><span>——</span><span>这些运动从来不是</span><span>&quot;</span><span>内向的属灵培育</span><span>&quot;,</span><span>它们的全部能量都向外指向那些尚未认识基督的人。<b>第四</b></span><b><span>,</span></b><b><span>迅速地把新归信者训练成新工人</span></b><span>——</span><span>这正是保罗循环阶段二的具体形态</span><span>:</span><span>不是漫长的考察期</span><span>,</span><span>而是迅速的赋能和差派。<b>第五</b></span><b><span>,</span></b><b><span>对压力和逼迫的接纳</span></b><span>——</span><span>这些运动里的人不把压力视为</span><span>&quot;</span><span>神学反常</span><span>&quot;,</span><span>反而把压力视为</span><span>&quot;</span><span>基督的呼召</span><span>&quot;</span><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>Addison </span><span>在他的研究里特别指出一件令现代教会感到震撼的事</span><span>:</span><b><span>所有真实发生的倍增运动</span></b><b><span>,</span></b><b><span>几乎都不是从已经存在的大型机构化教会内部发起的</span></b><span>。它们的发起者通常是边缘的、非主流的、不被现有体系接纳的小群体。这一观察的含义是深远的</span><span>——</span><span>它说明</span><span>,</span><b><span>机构化教会的内在结构几乎天然地排斥真正的乘法倍增</span></b><span>。这不是因为机构化教会里的牧者不爱主</span><span>,</span><span>也不是因为他们不渴望增长</span><span>;</span><span>而是因为他们所运作的整个系统在结构上就是设计来</span><span>&quot;</span><span>加法积累</span><span>&quot;</span><span>的。要让一个加法系统去做乘法</span><span>,</span><span>几乎是不可能的</span><span>——</span><span>除非这个系统从根基上被重新设计。</span></p>
+
+
+
+<h4 style='margin-top:9.0pt;margin-right:0cm;margin-bottom:9.0pt;margin-left: 0cm;line-height:16.9pt'><span style='font-size:13.0pt; font-style:normal'>4. </span><span style='font-size:13.0pt; font-style:normal'>中国教会的隐藏证据</span></h4>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>值得在这里特别提到中国教会过去七十年里所发生的事</span><span>——</span><span>这是整本宣教史里最具说服力的</span><span>&quot;</span><span>自发倍增</span><span>&quot;</span><span>实证案例之一</span><span>,</span><span>但因为政治原因</span><span>,</span><span>它的细节常常无法被完整地学术化记录。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>请读者考虑这样一组数据。</span><span>1949 </span><span>年之前</span><span>,</span><span>中国基督徒的总数</span><span>(</span><span>各宗派合计</span><span>)</span><span>大约是七十万到一百万人。</span><span>1949 </span><span>年之后</span><span>,</span><span>在西方宣教士被全部驱逐、教会建筑被大量没收、神职人员被系统性地压制、神学院被关闭、圣经被严格管控的情况下</span><span>——</span><span>按照所有现代宣教学的</span><span>&quot;</span><span>标准模型</span><span>&quot;</span><span>来看</span><span>,</span><span>中国基督教都应当在几十年内消失。然而事实恰恰相反。<b>到二十一世纪初的各种保守估计</b></span><b><span>,</span></b><b><span>中国家庭教会的信徒人数已经达到五千万到一亿之间</span></b><b><span>——</span></b><b><span>也就是说</span></b><b><span>,</span></b><b><span>在最不利的环境里</span></b><b><span>,</span></b><b><span>基督徒的人数增长了五十到一百倍</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>这个增长是如何发生的</span><span>?</span><span>它绝不是通过宏伟的礼拜堂建筑发生的</span><span>(</span><span>那些建筑大量被没收</span><span>);</span><span>它绝不是通过专业的神职人员发生的</span><span>(</span><span>他们大量被压制</span><span>);</span><span>它绝不是通过外部资金发生的</span><span>(</span><span>那些资金渠道大量被切断</span><span>);</span><span>它绝不是通过标准化神学教育发生的</span><span>(</span><span>神学院大量被关闭</span><span>)</span><span>。<b>它是通过最朴素的</b></span><b><span>
+
+Oikos——</span></b><b><span>农民的堂屋、工人的宿舍、城市信徒的客厅</span></b><b><span>——</span></b><b><span>以一种几乎完全符合</span></b><b><span>
+
+Garrison </span></b><b><span>所定义的</span></b><b><span>
+
+CPM </span></b><b><span>模式发生的</span></b><span>。它的核心结构是家庭聚会</span><span>;</span><span>它的核心带领者是非专业的本地信徒</span><span>;</span><span>它的核心扩张机制是从一个家庭传到另一个家庭、从一个村庄传到另一个村庄</span><span>;</span><span>它的核心驱动力是对基督的炽热委身和对圣灵的具体仰赖。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者必须坦诚地说</span><span>,</span><span>这一案例的所有细节由于种种原因无法在本书中完整地展开</span><span>——</span><span>许多本来可以作为</span><span>&quot;</span><span>经典案例</span><span>&quot;</span><span>的运动</span><span>,</span><span>出于安全的考虑只能保持匿名。但即便只是这几组宏观数据本身</span><span>,</span><span>它们就已经构成了对</span><span> TWJA </span><span>范式的最有力的实证支持。<b>当上帝把一个机构化的宣教体系彻底拆掉之后</b></span><b><span>,</span></b><b><span>祂的国度不仅没有死去</span></b><b><span>,</span></b><b><span>反而以前所未有的速度倍增。这正是保罗循环的当代版本</span></b><b><span>——</span></b><b><span>只不过这一次它发生在一个十几亿人的国家里</span></b><b><span>,</span></b><b><span>而且发生在最严峻的压力环境下</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者把这一节的实证证据作一次总结。<b>保罗循环不是一个理论</b></span><b><span>;</span></b><b><span>它是一个跨越将近两千年、在两端都被实证反复验证过的事实</span></b><span>。它在初代教会前三百年从一千人扩张到三千多万人的曲线里发生</span><span>;</span><span>它在公元</span><span> 197 </span><span>年特土良笔下</span><span>&quot;</span><span>我们已遍及你们的城市、岛屿、要塞</span><span>……&quot;</span><span>的当事人见证里发生</span><span>;</span><span>它在印度的村庄里发生</span><span>,</span><span>在伊朗的地下教会里发生</span><span>,</span><span>在北非的穆斯林背景信徒中发生</span><span>,</span><span>在中国家庭教会的客厅里发生。它发生的形态各不相同</span><span>——</span><span>一世纪的小亚细亚港口、四世纪的北非乡村、二十一世纪的中国客厅</span><span>——</span><span>但它的内在结构惊人地一致</span><span>:</span><span>以家为单元、以普通信徒为承载者、以圣灵为驱动力、以非控制性授权为传递机制。<b>这种跨越文化、跨越世纪、跨越政治环境的结构一致性</b></span><b><span>,</span></b><b><span>正是</span></b><b><span> TWJA </span></b><b><span>之神学真实性的最有力的见证</span></b><span>。任何一位仍然怀疑</span><span>&quot;</span><span>乘法倍增是否真的可能</span><span>&quot;</span><span>的读者</span><span>,</span><span>都应当先去读一读</span><span> Stark</span><span>、</span><span>Kreider</span><span>、</span><span>Garrison </span><span>和</span><span>
+
+Addison </span><span>的这些研究</span><span>,</span><span>然后再回来评估本章前几节的论证。</span></p>
+
+
+
+<h3 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left: 0cm;line-height:19.5pt'><a name="_Toc229063650"><span style='font-size:15.0pt'>本章小结</span></a></h3>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>让我们把整章所走过的路再串联一次。我们从一个简单但深刻的对比出发</span><span>:</span><b><span>加法</span></b><b><span> vs </span></b><b><span>乘法</span></b><span>。加法是堆砌</span><span>,</span><span>乘法是生命</span><span>;</span><span>加法的极限是有限资源的天花板</span><span>,</span><span>乘法的潜力是细胞分裂式的指数增长。新约教会的扩张本质上是乘法的</span><span>,</span><span>但当代机构化教会几乎全部陷在加法的逻辑里。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>我们顺着罗兰</span><span>&middot;</span><span>艾伦的拷问</span><span>,</span><span>重新发现了</span><span>&quot;</span><span>耶稣与使徒的道路</span><span>&quot;(TWJA)</span><span>的三个基因</span><span>:</span><b><span>对内住圣灵的震耳欲聋的信任、神圣的缺席作为事工策略的核心、以及对新生教会即时完整性的承认</span></b><span>。这三个基因是相互锁合的</span><span>——</span><span>你不可能拥有其中一个而不拥有另外两个</span><span>,</span><span>你也不可能放弃其中一个而保留另外两个。它们共同构成了一种姿态</span><span>,</span><span>而不是一套技巧。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>我们看到</span><span>,TWJA </span><span>在保罗的实践中以</span><span>&quot;</span><span>保罗循环</span><span>&quot;</span><span>的四个阶段被展开</span><span>:</span><b><span>播种与生养、成全与建造、放手与离场、网络与再生产</span></b><span>。这个循环的核心不是控制</span><span>,</span><span>而是非控制性授权</span><span>;</span><span>它的核心不是建造大机构</span><span>,</span><span>而是植入完整的生命。我们也看到</span><span>,</span><span>这一循环与当代流行的</span><span>&quot;</span><span>卫星教会模式</span><span>&quot;</span><span>形成了根本的对立</span><span>——</span><span>卫星模式是延长的脐带</span><span>,</span><span>蒲公英模式才是真正的乘法。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>我们看到</span><span>,Oikos </span><span>的微型结构本身就是激活全员恩赐、终结圣职垄断、培养</span><span>&quot;</span><span>为父者</span><span>&quot;</span><span>领袖的最好载体。我们也诚实地直面了去中心化模式所带来的真实风险</span><span>——</span><span>教义漂移、内环排他、治理混乱</span><span>——</span><span>并指出这些风险可以通过使徒性网络的纵向与横向护栏被结构性地化解。我们没有为</span><span> Oikos </span><span>模式作任何粉饰</span><span>,</span><span>而是把它的优点与挑战都摆在读者面前。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>最后</span><span>,</span><span>我们以两道首尾呼应的实证为整章的论证提供了支撑。<b>第一道是初代教会前三百年的指数级扩张</b></span><span>——</span><span>基督徒人数从耶稣升天时的几百人扩张到公元</span><span> 350 </span><span>年时占罗马帝国人口的过半数</span><span>,</span><span>平均年复合增长率约</span><span> 3.4%</span><span>。这条曲线的形态本身就是</span><span> TWJA </span><span>三基因加保罗循环的必然兑现</span><span>:</span><span>没有大教堂</span><span>,</span><span>没有圣品阶级</span><span>,</span><span>没有差会预算</span><span>,</span><span>只有一个个</span><span> Oikos </span><span>在普通信徒之间稳定繁殖</span><span>,</span><span>跨越十代人的时间尺度始终保持指数节奏。<b>第二道是过去三十年里</b></span><b><span>
+
+Garrison </span></b><b><span>与</span></b><b><span>
+
+Addison </span></b><b><span>的全球性实地研究</span></b><span>——</span><span>它们在印度、伊朗、北非、东南亚的真实田野中观察到了与初代结构高度同构的当代倍增运动。中国家庭教会过去七十年里从七十万到亿万的增长</span><span>,</span><span>正是当代版本的保罗循环</span><span>——</span><span>它没有靠机构</span><span>,</span><span>没有靠预算</span><span>,</span><span>没有靠明星讲员</span><span>,</span><span>它只靠最朴素的</span><span> Oikos</span><span>、最炽热的对基督的委身、和最具体的对圣灵的仰赖。<b>初代三百年与当代三十年</b></span><b><span>,</span></b><b><span>在跨越将近两千年的时间轴上首尾呼应</span></b><b><span>——</span></b><b><span>这种跨时代的结构一致性</span></b><b><span>,</span></b><b><span>本身就是对</span></b><b><span>
+
+TWJA </span></b><b><span>范式的最有力的实证</span></b><span>。</span></p>
+
+
+
+<p class=MsoBodyText style='text-align:justify;text-justify:inter-ideograph; text-indent:36.0pt;line-height:20.9pt'><span>笔者要把最后一段留给那些此刻心里正在挣扎的牧者读者。如果你读到这里感到困难</span><span>,</span><span>那种困难可能来自一种很真实的张力</span><span>:</span><b><span>你既被</span></b><b><span> TWJA </span></b><b><span>所吸引</span></b><b><span>,</span></b><b><span>又对自己是否敢于</span></b><b><span>&quot;</span></b><b><span>放手</span></b><b><span>&quot;</span></b><b><span>感到深深的恐惧</span></b><span>。这种恐惧是可以理解的</span><span>——</span><span>放手不是一个技巧问题</span><span>,</span><span>它是一个信任问题。<b>真正的问题不是</b></span><b><span>&quot;</span></b><b><span>我能否放手</span></b><b><span>&quot;,</span></b><b><span>而是</span></b><b><span>&quot;</span></b><b><span>我是否真的相信圣灵会在我离开之后继续工作</span></b><b><span>&quot;</span></b><span>。如果这个相信是真实的</span><span>,</span><span>放手就会自然地发生</span><span>;</span><span>如果这个相信是动摇的</span><span>,</span><span>无论我们再怎么努力地</span><span>&quot;</span><span>学习放手</span><span>&quot;,</span><span>我们的手都会在最后一刻紧紧地抓住。所以本章给读者的最终邀请</span><span>,</span><span>不是去学一套新的策略</span><span>,</span><span>而是去重新思想一件最根本的事</span><span>:</span><b><span>那位住在你的弟兄姐妹里面的圣灵</span></b><b><span>,</span></b><b><span>究竟是不是真实的、有能力的、足以承担一切的</span></b><b><span>?</span></b><span>如果答案是肯定的</span><span>,</span><span>那么蒲公英的种子就可以飞了。</span></p>
+
+
+
+<span style='font-size:11.0pt;line-height:115%'></article>
+
+    <footer class="chapter-footer">
+      <div class="chapter-nav-footer">
+        <a href="chapter06.html">&#8592; 第六章 救赎史的轨迹</a>
+        <a href="index.html">&#8801; 目录</a>
+        <a href="chapter08.html">第八章 Oikonomia（上） &#8594;</a>
+      </div>
+    </footer>
+  </main>
+
+</div>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="回到顶部">&#8679;</button>
+
+<script>
+
+// Progress bar
+function updateProgress() {
+  var scrollTop = window.scrollY || document.documentElement.scrollTop;
+  var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+  document.getElementById('progress-bar').style.width = pct + '%';
+}
+
+// Back to top
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function updateBackToTop() {
+  var btn = document.getElementById('backToTop');
+  if (!btn) return;
+  if (window.scrollY > 300) {
+    btn.classList.add('visible');
+  } else {
+    btn.classList.remove('visible');
+  }
+}
+
+// Sidebar
+function toggleSidebar() {
+  var sidebar = document.getElementById('sidebar');
+  var overlay = document.getElementById('overlay');
+  sidebar.classList.toggle('open');
+  overlay.classList.toggle('active');
+}
+
+function closeSidebar() {
+  var sidebar = document.getElementById('sidebar');
+  var overlay = document.getElementById('overlay');
+  sidebar.classList.remove('open');
+  overlay.classList.remove('active');
+}
+
+// localStorage reading position
+function saveScrollPosition() {
+  try {
+    var key = 'book_pos_' + window.location.pathname.split('/').pop();
+    localStorage.setItem(key, window.scrollY);
+  } catch(e) {}
+}
+
+function restoreScrollPosition() {
+  try {
+    var key = 'book_pos_' + window.location.pathname.split('/').pop();
+    var pos = localStorage.getItem(key);
+    if (pos) {
+      window.scrollTo(0, parseInt(pos, 10));
+    }
+  } catch(e) {}
+}
+
+window.addEventListener('scroll', function() {
+  updateProgress();
+  updateBackToTop();
+  saveScrollPosition();
+}, { passive: true });
+
+window.addEventListener('load', function() {
+  updateProgress();
+  restoreScrollPosition();
+});
+
+// Close sidebar on resize to desktop
+window.addEventListener('resize', function() {
+  if (window.innerWidth > 1024) {
+    document.getElementById('sidebar').classList.remove('open');
+    document.getElementById('overlay').classList.remove('active');
+  }
+});
+
+</script>
+
+</body>
+</html>

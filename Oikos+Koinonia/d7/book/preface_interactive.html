@@ -1,0 +1,1734 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>前言：教会论本体的回归 — 家教会的本体论革命（沉浸版）</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Noto+Serif+SC:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <style>
+/* ============================================================
+   ILLUMINATED CODEX — Immersive Preface
+   ============================================================ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* Parchment palette */
+  --parchment-light: #F7F0DC;
+  --parchment:       #F0E4C4;
+  --parchment-dark:  #E4D0A0;
+  --parchment-deep:  #D8C088;
+  --vellum:          #FDFAF2;
+
+  /* Ink palette */
+  --ink:             #1C1208;
+  --ink-soft:        #3A2E1E;
+  --ink-faded:       #6B5840;
+  --ink-ghost:       #9A8670;
+
+  /* Accent — brick red (vermilion) */
+  --vermilion:       #8B3A1B;
+  --vermilion-light: #B04E28;
+  --vermilion-pale:  #F5E6DF;
+
+  /* Gold */
+  --gold:            #B8860B;
+  --gold-light:      #D4A820;
+  --gold-pale:       #F5EDD5;
+
+  /* Forest */
+  --forest:          #4A6741;
+  --forest-light:    #5D8053;
+
+  /* Layout */
+  --nav-w:           56px;
+  --content-w:       720px;
+  --topbar-h:        44px;
+
+  /* Typography */
+  --font-display:    'Playfair Display', 'Noto Serif SC', Georgia, serif;
+  --font-body:       'Noto Serif SC', 'Songti SC', Georgia, serif;
+  --font-latin:      'Crimson Text', Georgia, serif;
+}
+
+/* ---- Noise texture via SVG data URI ---- */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9998;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: linear-gradient(170deg, var(--parchment-light) 0%, var(--parchment) 50%, var(--parchment-dark) 100%);
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.95;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* ============================================================
+   READING PROGRESS BAR
+   ============================================================ */
+#progress-wrap {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: rgba(184,134,11,0.15);
+  z-index: 9999;
+}
+#progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--gold) 0%, var(--vermilion) 100%);
+  transition: width 0.15s linear;
+  box-shadow: 0 0 6px rgba(184,134,11,0.5);
+}
+
+/* Reading time pill */
+#reading-info {
+  position: fixed;
+  top: 8px;
+  right: 16px;
+  font-family: var(--font-latin);
+  font-size: 11px;
+  color: var(--ink-ghost);
+  letter-spacing: 0.05em;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#reading-info span { white-space: nowrap; }
+#reading-pct { color: var(--gold); font-weight: 600; }
+
+/* ============================================================
+   VERTICAL SECTION NAVIGATOR
+   ============================================================ */
+.section-nav {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: var(--nav-w);
+  z-index: 500;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 20px 0;
+}
+
+.section-nav::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom,
+    transparent 0%,
+    var(--parchment-deep) 20%,
+    var(--parchment-deep) 80%,
+    transparent 100%);
+  transform: translateX(-50%);
+}
+
+.nav-marker {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  padding: 8px 0;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.nav-marker-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--parchment-deep);
+  border: 1px solid var(--ink-ghost);
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+.nav-marker-numeral {
+  font-family: var(--font-latin);
+  font-size: 9px;
+  color: var(--ink-ghost);
+  letter-spacing: 0.08em;
+  margin-top: 3px;
+  transition: all 0.3s ease;
+  line-height: 1;
+}
+
+.nav-marker:hover .nav-marker-dot,
+.nav-marker.active .nav-marker-dot {
+  width: 12px;
+  height: 12px;
+  background: var(--vermilion);
+  border-color: var(--vermilion);
+  box-shadow: 0 0 0 3px rgba(139,58,27,0.15), 0 0 0 6px rgba(139,58,27,0.05);
+}
+
+.nav-marker:hover .nav-marker-numeral,
+.nav-marker.active .nav-marker-numeral {
+  color: var(--vermilion);
+  font-weight: 600;
+}
+
+/* Ink bleed tooltip on hover */
+.nav-marker-label {
+  position: absolute;
+  left: calc(var(--nav-w) / 2 + 10px);
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--ink);
+  color: var(--parchment-light);
+  font-family: var(--font-body);
+  font-size: 11px;
+  padding: 5px 10px;
+  border-radius: 3px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  max-width: 200px;
+  white-space: normal;
+  line-height: 1.4;
+}
+.nav-marker-label::before {
+  content: '';
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 5px solid transparent;
+  border-right-color: var(--ink);
+}
+.nav-marker:hover .nav-marker-label { opacity: 1; }
+
+/* ============================================================
+   BACK TO INDEX BUTTON
+   ============================================================ */
+#back-btn {
+  position: fixed;
+  top: 12px;
+  left: 70px;
+  font-family: var(--font-latin);
+  font-size: 12px;
+  color: var(--ink-faded);
+  text-decoration: none;
+  letter-spacing: 0.06em;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.2s;
+  z-index: 9999;
+}
+#back-btn:hover { color: var(--vermilion); }
+#back-btn::before {
+  content: '←';
+  font-size: 14px;
+}
+
+/* ============================================================
+   MAIN CONTENT LAYOUT
+   ============================================================ */
+.codex-wrap {
+  margin-left: var(--nav-w);
+  padding-top: 20px;
+  min-height: 100vh;
+}
+
+.codex-content {
+  max-width: var(--content-w);
+  margin: 0 auto;
+  padding: 60px 48px 120px;
+}
+
+/* ============================================================
+   CHAPTER OPENING — Title with brush-stroke animation
+   ============================================================ */
+.preface-header {
+  text-align: center;
+  margin-bottom: 72px;
+  padding-bottom: 48px;
+  position: relative;
+}
+
+.book-label {
+  font-family: var(--font-latin);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: var(--ink-ghost);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  display: block;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.3s forwards;
+}
+
+.preface-eyebrow {
+  font-family: var(--font-latin);
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  color: var(--vermilion);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  display: block;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.5s forwards;
+}
+
+.preface-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 900;
+  color: var(--ink);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin-bottom: 24px;
+  opacity: 0;
+  animation: fadeUp 0.9s ease 0.7s forwards;
+}
+
+/* Brush-stroke underline animation */
+.brush-line {
+  display: block;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--vermilion) 0%, var(--gold) 60%, transparent 100%);
+  margin: 0 auto 32px;
+  animation: brushDraw 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 1.4s forwards;
+  border-radius: 1px;
+}
+
+@keyframes brushDraw {
+  0%   { width: 0%; opacity: 0.6; }
+  60%  { width: 80%; opacity: 1; }
+  100% { width: 64%; opacity: 1; }
+}
+
+.preface-ornament {
+  font-family: var(--font-latin);
+  color: var(--gold);
+  font-size: 1.2rem;
+  letter-spacing: 0.5em;
+  opacity: 0;
+  animation: fadeUp 0.6s ease 1.8s forwards;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ============================================================
+   OPENING PARAGRAPH — Special first-letter dropcap
+   ============================================================ */
+.opening-para {
+  position: relative;
+  margin-bottom: 2em;
+}
+
+.opening-para::first-letter {
+  font-family: var(--font-display);
+  font-size: 4.5em;
+  font-weight: 900;
+  color: var(--vermilion);
+  float: left;
+  line-height: 0.8;
+  margin-right: 8px;
+  margin-top: 6px;
+  text-shadow: 2px 2px 0 rgba(139,58,27,0.1);
+}
+
+/* ============================================================
+   SCROLL-REVEAL: paragraphs fade/slide in
+   ============================================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal.reveal-delay-3 { transition-delay: 0.3s; }
+
+/* ============================================================
+   SECTION HEADINGS
+   ============================================================ */
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+  font-weight: 700;
+  color: var(--ink);
+  margin: 3.5em 0 1.2em;
+  padding-bottom: 12px;
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.section-numeral {
+  font-family: var(--font-latin);
+  font-style: italic;
+  font-size: 1.1em;
+  color: var(--vermilion);
+  flex-shrink: 0;
+  opacity: 0.8;
+}
+
+.section-heading::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold) 0%, transparent 100%);
+  transition: width 1.2s ease 0.2s;
+}
+
+.section-heading.revealed::after { width: 100%; }
+
+/* ============================================================
+   SECTION DIVIDERS — ornamental
+   ============================================================ */
+.ornament-divider {
+  text-align: center;
+  margin: 3em 0;
+  position: relative;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.ornament-divider.revealed { opacity: 1; }
+
+.ornament-divider::before,
+.ornament-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, var(--parchment-deep) 50%, transparent 100%);
+}
+
+.ornament-glyph {
+  color: var(--gold);
+  font-size: 1rem;
+  letter-spacing: 0.3em;
+  flex-shrink: 0;
+  font-family: var(--font-latin);
+}
+
+/* ============================================================
+   BODY PARAGRAPHS
+   ============================================================ */
+.codex-p {
+  margin-bottom: 1.4em;
+  text-align: justify;
+  text-indent: 2em;
+  color: var(--ink-soft);
+  font-weight: 300;
+  font-size: 17.5px;
+  line-height: 2;
+}
+
+.codex-p b,
+.codex-p strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ============================================================
+   GREEK TERM TOOLTIPS
+   ============================================================ */
+.greek-term {
+  color: var(--forest);
+  border-bottom: 1.5px solid var(--forest-light);
+  cursor: pointer;
+  position: relative;
+  font-style: italic;
+  font-family: var(--font-latin);
+  font-size: 1.05em;
+  transition: color 0.2s, border-color 0.2s;
+  display: inline-block;
+}
+
+.greek-term:hover,
+.greek-term:focus {
+  color: var(--forest-light);
+  border-bottom-color: var(--forest);
+  outline: none;
+}
+
+/* Tooltip card */
+.greek-tooltip {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(6px);
+  background: var(--ink);
+  color: var(--parchment-light);
+  border-radius: 4px;
+  padding: 12px 16px;
+  min-width: 220px;
+  max-width: 280px;
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  font-style: normal;
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.6;
+  box-shadow: 0 8px 24px rgba(28,18,8,0.4);
+}
+
+.greek-tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: var(--ink);
+}
+
+.greek-tooltip .tt-greek {
+  font-family: var(--font-latin);
+  font-style: italic;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gold-light);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.greek-tooltip .tt-chinese {
+  font-size: 13px;
+  color: var(--parchment);
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.greek-tooltip .tt-desc {
+  font-size: 12px;
+  color: var(--ink-ghost);
+  line-height: 1.55;
+}
+
+.greek-term:hover .greek-tooltip,
+.greek-term:focus .greek-tooltip,
+.greek-term.tooltip-open .greek-tooltip {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ============================================================
+   PULL QUOTES — hover enlargement with ink border
+   ============================================================ */
+.pull-quote {
+  margin: 2.5em 0;
+  padding: 24px 28px;
+  background: var(--gold-pale);
+  border-left: 3px solid var(--gold);
+  position: relative;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.pull-quote::before {
+  content: '\201C';
+  position: absolute;
+  top: -8px;
+  left: 16px;
+  font-family: var(--font-display);
+  font-size: 4rem;
+  color: var(--gold);
+  opacity: 0.3;
+  line-height: 1;
+}
+
+.pull-quote-text {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.15em;
+  color: var(--ink);
+  line-height: 1.7;
+  text-indent: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.pull-quote:hover,
+.pull-quote:focus-within {
+  transform: scale(1.02);
+  border-left-color: var(--vermilion);
+  box-shadow: 0 4px 24px rgba(139,58,27,0.12), -4px 0 0 var(--vermilion);
+  background: var(--vermilion-pale);
+}
+
+.pull-quote:hover .pull-quote-text {
+  color: var(--vermilion);
+}
+
+.pull-quote:hover::before {
+  color: var(--vermilion);
+  opacity: 0.2;
+}
+
+/* ============================================================
+   PRINCIPLE BLOCKS (for the 4 hermeneutical principles)
+   ============================================================ */
+.principle-block {
+  background: rgba(244, 235, 210, 0.6);
+  border: 1px solid var(--parchment-deep);
+  border-top: 3px solid var(--vermilion);
+  border-radius: 2px;
+  padding: 20px 24px;
+  margin: 1.5em 0;
+  position: relative;
+}
+
+.principle-block .principle-num {
+  font-family: var(--font-latin);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: var(--vermilion);
+  text-transform: uppercase;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.principle-block .principle-title {
+  font-family: var(--font-body);
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 1em;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.principle-block p {
+  text-indent: 0 !important;
+  margin-bottom: 0.8em;
+  font-size: 16.5px;
+  color: var(--ink-soft);
+}
+.principle-block p:last-child { margin-bottom: 0; }
+
+/* ============================================================
+   AUTHOR MENTIONS
+   ============================================================ */
+.author-name {
+  font-family: var(--font-latin);
+  font-style: italic;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1px dotted var(--ink-ghost);
+}
+
+/* ============================================================
+   SOLA SCRIPTURA special style
+   ============================================================ */
+.sola-scriptura {
+  font-family: var(--font-latin);
+  font-style: italic;
+  font-weight: 600;
+  color: var(--vermilion);
+  letter-spacing: 0.03em;
+}
+
+/* ============================================================
+   CLOSING INVITATION
+   ============================================================ */
+.closing-invitation {
+  margin-top: 3em;
+  padding: 32px 36px;
+  background: linear-gradient(135deg, rgba(184,134,11,0.06) 0%, rgba(139,58,27,0.06) 100%);
+  border: 1px solid var(--parchment-deep);
+  border-radius: 4px;
+  text-align: center;
+  position: relative;
+}
+
+.closing-invitation::before,
+.closing-invitation::after {
+  content: '❧';
+  color: var(--gold);
+  font-size: 1.2rem;
+  display: block;
+  margin: 0 auto 12px;
+  opacity: 0.6;
+}
+.closing-invitation::after {
+  margin: 12px auto 0;
+  transform: scaleX(-1);
+  display: block;
+}
+
+.closing-invitation p {
+  text-indent: 0 !important;
+  font-style: italic;
+  color: var(--ink-soft);
+  font-size: 1.05em;
+  line-height: 1.9;
+  margin-bottom: 0.8em;
+}
+.closing-invitation p:last-child { margin-bottom: 0; }
+
+.closing-call {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15em;
+  color: var(--vermilion);
+  margin-top: 1.2em;
+  display: block;
+}
+
+/* ============================================================
+   CHAPTER FOOTER
+   ============================================================ */
+.codex-footer {
+  margin-top: 80px;
+  padding-top: 28px;
+  border-top: 1px solid var(--parchment-deep);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-nav-btn {
+  font-family: var(--font-latin);
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  color: var(--vermilion);
+  text-decoration: none;
+  padding: 8px 18px;
+  border: 1px solid var(--parchment-deep);
+  border-radius: 2px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.footer-nav-btn:hover {
+  background: var(--vermilion-pale);
+  border-color: var(--vermilion);
+}
+
+.footer-colophon {
+  font-family: var(--font-latin);
+  font-style: italic;
+  font-size: 12px;
+  color: var(--ink-ghost);
+  letter-spacing: 0.05em;
+}
+
+/* ============================================================
+   BACK TO TOP
+   ============================================================ */
+#back-to-top {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  width: 44px;
+  height: 44px;
+  background: var(--vermilion);
+  color: var(--parchment-light);
+  border: none;
+  border-radius: 2px;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.25s, transform 0.25s, background 0.2s;
+  z-index: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(139,58,27,0.3);
+}
+#back-to-top.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+#back-to-top:hover { background: var(--vermilion-light); }
+
+/* ============================================================
+   FOOTNOTE STYLE
+   ============================================================ */
+.codex-footnote {
+  font-family: var(--font-latin);
+  font-size: 11px;
+  color: var(--ink-ghost);
+  border-top: 1px solid var(--parchment-deep);
+  margin-top: 4em;
+  padding-top: 12px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 900px) {
+  .section-nav { display: none; }
+  .codex-wrap { margin-left: 0; }
+  #back-btn { left: 16px; }
+  .codex-content { padding: 48px 28px 80px; }
+}
+
+@media (max-width: 600px) {
+  .codex-content { padding: 36px 18px 60px; }
+  body { font-size: 16px; }
+  .preface-title { font-size: 1.7rem; }
+  .section-heading { font-size: 1.15rem; }
+  .codex-p { font-size: 16px; }
+  .pull-quote-text { font-size: 1.05em; }
+  .codex-footer { flex-direction: column; align-items: flex-start; }
+  .opening-para::first-letter { font-size: 3.5em; }
+  .greek-tooltip { min-width: 180px; max-width: 240px; }
+}
+
+@media (max-width: 400px) {
+  .codex-content { padding: 28px 14px 50px; }
+}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .brush-line { animation: none; width: 64%; }
+  .book-label, .preface-eyebrow, .preface-title, .preface-ornament {
+    animation: none; opacity: 1;
+  }
+}
+
+/* ============================================================
+   SELECTION HIGHLIGHT
+   ============================================================ */
+::selection {
+  background: rgba(184,134,11,0.25);
+  color: var(--ink);
+}
+
+/* ============================================================
+   B2 — RIGHT CONCEPT PROGRESS PANEL
+   ============================================================ */
+.concept-panel {
+  position: fixed;
+  right: 0; top: 50%; transform: translateY(-50%);
+  width: 72px;
+  background: #271e10;
+  border-left: 1px solid rgba(184,134,11,0.2);
+  border-radius: 8px 0 0 8px;
+  padding: 16px 6px;
+  z-index: 400;
+  display: flex; flex-direction: column; align-items: center; gap: 0;
+}
+.concept-node {
+  border-radius: 4px; padding: 5px 4px; font-size: 8px; color: rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.05); text-align: center; line-height: 1.4;
+  width: 100%; cursor: pointer; transition: all 0.3s ease;
+  margin: 2px 0; border: none; font-family: var(--font-body);
+}
+.concept-node.read { color: #D4A820; background: rgba(212,168,32,0.15); }
+.concept-node.active { color: white; background: #8B3A1B; font-weight: 600; box-shadow: 0 0 10px rgba(139,58,27,0.5); }
+.concept-connector { width: 1px; height: 10px; background: rgba(184,134,11,0.2); margin: 0 auto; }
+.concept-connector.read { background: rgba(184,134,11,0.6); }
+
+/* ============================================================
+   B — PARAGRAPH MICRO-HIGHLIGHT
+   ============================================================ */
+[data-concept].concept-active {
+  background: rgba(139,58,27,0.05);
+  border-left: 2px solid rgba(139,58,27,0.22);
+  padding-left: 14px;
+  margin-left: -16px;
+  transition: background 0.5s ease, border-color 0.5s ease, padding 0.5s ease;
+  border-radius: 0 4px 4px 0;
+}
+[data-concept*="oikos"].concept-active,
+[data-concept*="koinonia"].concept-active {
+  border-left-color: rgba(184,134,11,0.35);
+  background: rgba(184,134,11,0.04);
+}
+[data-concept*="oikonomia"].concept-active,
+[data-concept*="divine-triangle"].concept-active {
+  border-left-color: rgba(74,103,65,0.35);
+  background: rgba(74,103,65,0.04);
+}
+
+/* ============================================================
+   C — KNOWLEDGE GRAPH FAB + MODAL
+   ============================================================ */
+#graph-fab {
+  position: fixed; bottom: 84px; right: 32px;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: #4A6741; color: white; border: none;
+  font-size: 18px; cursor: pointer; z-index: 600;
+  box-shadow: 0 4px 16px rgba(74,103,65,0.4);
+  transition: background 0.2s, transform 0.2s;
+  display: flex; align-items: center; justify-content: center;
+}
+#graph-fab:hover { background: #5D8053; transform: scale(1.08); }
+
+.graph-modal-overlay {
+  display: none; position: fixed; inset: 0;
+  background: rgba(10,7,3,0.88); z-index: 800;
+  align-items: center; justify-content: center;
+}
+.graph-modal-overlay.open { display: flex; }
+.graph-modal-card {
+  background: #1a1208; border: 1px solid rgba(184,134,11,0.3);
+  border-radius: 12px; padding: 0; width: 90%; max-width: 480px;
+  max-height: 80vh; overflow-y: auto;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.6);
+}
+.graph-modal-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 16px 20px; border-bottom: 1px solid rgba(184,134,11,0.15);
+  font-family: var(--font-latin); font-size: 12px; letter-spacing: 0.1em;
+  color: #B8860B; text-transform: uppercase; position: sticky; top: 0;
+  background: #1a1208;
+}
+.graph-modal-header button {
+  background: none; border: none; color: #6B5840; cursor: pointer; font-size: 16px;
+  padding: 2px 6px; border-radius: 3px; transition: color 0.2s;
+}
+.graph-modal-header button:hover { color: #F7F0DC; }
+.graph-modal-body { padding: 0; }
+.graph-concept-row {
+  display: flex; align-items: stretch; gap: 0; cursor: pointer;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  transition: background 0.15s;
+}
+.graph-concept-row:hover { background: rgba(255,255,255,0.04); }
+.gcr-bar { width: 3px; flex-shrink: 0; }
+.gcr-content { flex: 1; padding: 12px 16px; }
+.gcr-title { font-family: var(--font-body); font-size: 13px; color: #F7F0DC; font-weight: 600; margin-bottom: 4px; }
+.gcr-title em { font-family: var(--font-latin); font-style: italic; font-size: 12px; color: #9A8670; font-weight: 400; margin-left: 6px; }
+.gcr-links { font-size: 11px; color: #6B5840; line-height: 1.6; }
+.gcr-arrow { display: flex; align-items: center; padding: 0 14px; color: #6B5840; font-size: 14px; transition: color 0.15s; }
+.graph-concept-row:hover .gcr-arrow { color: #B8860B; }
+
+/* ============================================================
+   CONCEPT PULSE ANIMATION
+   ============================================================ */
+@keyframes conceptPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(139,58,27,0.4); }
+  50%  { box-shadow: 0 0 0 8px rgba(139,58,27,0.15); }
+  100% { box-shadow: 0 0 0 0 rgba(139,58,27,0); }
+}
+.concept-pulse { animation: conceptPulse 1.2s ease; }
+
+/* ============================================================
+   MOBILE CONCEPT CHIP
+   ============================================================ */
+.concept-chip {
+  display: inline-flex; align-items: center;
+  background: rgba(139,58,27,0.12); border: 1px solid rgba(139,58,27,0.3);
+  border-radius: 20px; padding: 2px 10px;
+  font-family: var(--font-latin); font-size: 11px; color: #8B3A1B; font-weight: 700;
+  transition: all 0.3s ease; white-space: nowrap;
+}
+
+/* ============================================================
+   DESKTOP LAYOUT — right panel offset
+   ============================================================ */
+@media (min-width: 900px) {
+  .codex-wrap { margin-right: 72px; }
+  .concept-panel { display: flex; }
+  #mobile-concept-chip { display: none !important; }
+}
+
+@media (max-width: 899px) {
+  .concept-panel { display: none; }
+}
+
+/* ============================================================
+   REDUCED MOTION — new animations
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  .concept-pulse { animation: none; }
+  [data-concept].concept-active { transition: none; }
+  .concept-node { transition: none; }
+  .concept-connector { transition: none; }
+}
+
+  </style>
+</head>
+<body>
+
+<!-- Reading progress -->
+<div id="progress-wrap">
+  <div id="progress-bar"></div>
+</div>
+
+<div id="reading-info">
+  <span id="mobile-concept-chip" class="concept-chip" style="display:none"></span>
+  <span id="reading-pct">0%</span>
+  <span id="reading-time-left"></span>
+</div>
+
+<!-- Back to index -->
+<a href="index.html" id="back-btn">返回目录</a>
+
+<!-- Section navigator -->
+<nav class="section-nav" aria-label="章节导航" id="section-nav">
+  <a class="nav-marker" href="#section-0" data-section="0">
+    <div class="nav-marker-dot"></div>
+    <div class="nav-marker-numeral">·</div>
+    <div class="nav-marker-label">开篇</div>
+  </a>
+  <a class="nav-marker" href="#section-1" data-section="1">
+    <div class="nav-marker-dot"></div>
+    <div class="nav-marker-numeral">I</div>
+    <div class="nav-marker-label">写作立场与神学溯源</div>
+  </a>
+  <a class="nav-marker" href="#section-2" data-section="2">
+    <div class="nav-marker-dot"></div>
+    <div class="nav-marker-numeral">II</div>
+    <div class="nav-marker-label">释经方法论的透明说明</div>
+  </a>
+  <a class="nav-marker" href="#section-3" data-section="3">
+    <div class="nav-marker-dot"></div>
+    <div class="nav-marker-numeral">III</div>
+    <div class="nav-marker-label">普世教会的范式错乱</div>
+  </a>
+  <a class="nav-marker" href="#section-4" data-section="4">
+    <div class="nav-marker-dot"></div>
+    <div class="nav-marker-numeral">IV</div>
+    <div class="nav-marker-label">缺乏本体论根基的危机</div>
+  </a>
+  <a class="nav-marker" href="#section-5" data-section="5">
+    <div class="nav-marker-dot"></div>
+    <div class="nav-marker-numeral">V</div>
+    <div class="nav-marker-label">本书的研究定位</div>
+  </a>
+  <a class="nav-marker" href="#section-6" data-section="6">
+    <div class="nav-marker-dot"></div>
+    <div class="nav-marker-numeral">VI</div>
+    <div class="nav-marker-label">关于写作方法的诚实交代</div>
+  </a>
+</nav>
+
+<!-- B2: Right Concept Progress Panel -->
+<aside class="concept-panel" aria-label="概念进度">
+  <button class="concept-node" onclick="jumpToSection('#section-1')" aria-label="唯独圣经">唯独<br>圣经</button>
+  <div class="concept-connector"></div>
+  <button class="concept-node" onclick="jumpToSection('#anchor-oikos')" aria-label="Oikos 家">Oikos<br>家</button>
+  <div class="concept-connector"></div>
+  <button class="concept-node" onclick="jumpToSection('#anchor-oikos')" aria-label="Koinonia 相交">Koinonia<br>相交</button>
+  <div class="concept-connector"></div>
+  <button class="concept-node" onclick="jumpToSection('#anchor-oikonomia')" aria-label="Oikonomia 治理">Oiko-<br>nomia</button>
+  <div class="concept-connector"></div>
+  <button class="concept-node" onclick="jumpToSection('#anchor-divine-triangle')" aria-label="神圣三角">神圣<br>三角</button>
+  <div class="concept-connector"></div>
+  <button class="concept-node" onclick="jumpToSection('#section-5')" aria-label="国度蓝图">国度<br>蓝图</button>
+</aside>
+
+<!-- Main codex content -->
+<div class="codex-wrap">
+<div class="codex-content">
+
+  <!-- ===== HEADER ===== -->
+  <header class="preface-header">
+    <span class="book-label">家教会的本体论革命</span>
+    <span class="preface-eyebrow">Preface · 前言</span>
+    <h1 class="preface-title">教会论本体的回归</h1>
+    <span class="brush-line"></span>
+    <span class="preface-ornament">◆ &nbsp; ◆ &nbsp; ◆</span>
+  </header>
+
+  <!-- ===== OPENING PARAGRAPH ===== -->
+  <section id="section-0">
+    <p class="codex-p opening-para reveal" id="opening-para">
+      本书的核心命题，根植于新约的普世启示——上帝在基督里所设立的教会，本是一个具备有机繁殖能力的活物，而不是一座层级森严、不断扩张的庞然机构。但今日的普世教会，不分东西、不论南北，正同时承受着一场漫长而深刻的本体论危机：教会论本身——也就是"教会究竟是什么"这一最根本的追问——在两千年的历史推进中被层层结构、礼仪与传统所遮蔽，几乎沦为既成体制的注脚。
+    </p>
+
+    <p class="codex-p reveal reveal-delay-1">
+      促使笔者动笔的迫切感，最初来自对当代中国教会处境的一份长久的、近距离的观察；但越是深入观察，越是发现中国教会今日所面对的，并非一个孤立的地方性困境，而是普世教会本体论缺失在一个特殊处境中的具体显现。一本书若没有处境，便容易沦为悬空的思辨；一本书若只有处境而没有启示的根基，又容易随风飘摇。本书试图把这两者结合起来——以圣经为终极尺度，以普世教会今日的真实景况为思考的现场，以中国教会的处境为引发探讨的契机与例证。
+    </p>
+  </section>
+
+  <!-- ===== DIVIDER ===== -->
+  <div class="ornament-divider reveal">
+    <span class="ornament-glyph">❧ &nbsp; ❧</span>
+  </div>
+
+  <!-- ===== SECTION I ===== -->
+  <section id="section-1">
+    <h2 class="section-heading reveal" data-section-heading="1">
+      <span class="section-numeral">I.</span>
+      <span>写作立场与神学溯源</span>
+    </h2>
+
+    <p class="codex-p reveal">
+      这本书不是一夜之间写成的。它是笔者多年神学学习、牧养实践、释经反思与一次次内心挣扎之后，缓慢沉淀下来的产物。
+    </p>
+
+    <p class="codex-p reveal" id="anchor-sola" data-concept="sola">
+      笔者早年在基要派神学院接受了相当严谨的训练。那段日子塑造了笔者一个最核心的信念——<span class="sola-scriptura">Sola Scriptura</span>（唯独圣经）不是一句口号，而是一种活的态度：愿意让圣经审判自己最珍视的传统，也愿意让圣经修正自己最熟悉的体系。与此同时，对大使命的负担和对释经学的着迷，把笔者一步步推向了圣经神学（Biblical Theology）的领域。这种思维方式上的转向带来一个深远的后果：笔者对教会论的思考，从此再也无法停留在静态的"教会是什么"的定义上，而是不断地追问"教会要去往哪里"——也就是说，教会论必须服务于上帝的国度蓝图，而不是反过来让国度服从于既有的教会形态。
+    </p>
+
+    <p class="codex-p reveal" data-concept="sola">
+      正是在这条路上，笔者深深地相信：上帝所设立的教会，其本质是简单的、朴素的、具备有机繁殖能力的活物，而不是结构复杂、层级繁多、需要靠不断扩张的组织资源才能维系的庞然机构。
+    </p>
+
+    <p class="codex-p reveal">
+      在这一探索的过程中，有几位作者的著作对笔者产生了关键的塑造作用。<span class="author-name">Frank Viola</span> 的"有机教会系列"和 <span class="author-name">Jeff Reed</span> 的"安提阿系列"神学思想，为笔者提供了重要的理论框架与圣经印证。但笔者从一开始就刻意避免让自己的视野只停留在"反建制"的阵营之内——单一的学者谱系容易制造盲点。因此，笔者也长期地、认真地阅读那些站在更主流神学位置上的教会论作者：<span class="author-name">Robert Banks</span> 的《保罗的群体观》（<em>Paul's Idea of Community</em>）让笔者看见保罗如何把"教会"理解为一个家庭式的相交群体；<span class="author-name">N. T. Wright</span> 的新约神学帮助笔者把握"上帝国"作为整个新约叙事的主轴；<span class="author-name">Gordon Fee</span> 的《哥林多前书注释》提供了细致的释经支撑；<span class="author-name">Ralph Winter</span> 的双重构架理论（Modality 与 Sodality）让笔者明白教会的"本体单元"与"差遣事工"不必混为一谈。
+    </p>
+
+    <p class="codex-p reveal">
+      除此之外，宣教学家 <span class="author-name">Lesslie Newbigin</span> 关于"教会作为差遣群体"的论述、<span class="author-name">Christopher Wright</span> 在《上帝的宣教》（<em>The Mission of God</em>）中对 Missio Dei 的系统建构、以及 <span class="author-name">Howard Snyder</span> 在《新酒袋的问题》（<em>The Problem of Wineskins</em>）中从主流福音派立场对教会形态的反思，都从不同角度坚固了笔者的判断。
+    </p>
+
+    <blockquote class="pull-quote reveal" tabindex="0">
+      <p class="pull-quote-text">家教会的观念并非现代人的发明，而是来自圣经的原始启示，是一直在那里、却被层层传统所遮蔽的"山上指示的样式"。</p>
+    </blockquote>
+
+    <p class="codex-p reveal" data-concept="sola">
+      笔者深知，本书对教会论提出的论述——特别是对"讲台中心制"和"圣职阶级"的批判——与传统系统神学中的教会论叙述差异极大，甚至在不少读者眼中近乎颠覆。但笔者并非企图标新立异。恰恰相反，笔者的内心比任何时候都更确信：家教会的观念并非现代人的发明，而是来自圣经的原始启示，是一直在那里、却被层层传统所遮蔽的"山上指示的样式"。
+    </p>
+
+    <p class="codex-p reveal" data-concept="sola">
+      电影《重审基督》（<em>The Case for Christ</em>）中有一句值得深思的台词："事实本来就在那里，只是你没有看见。"关于教会的本体论根基与治理机制，圣经的启示从未隐藏，它一直在那里，等待每一代人重新发现。本书对"山上指示的样式"的回归，绝非独创，而是延续了历代属灵前辈共同的呼唤。本书只是希望，在这场缓慢推进的本体论革命中再添上一块小小的砖石，与普世教会一同努力，为上帝宏大的国度蓝图预备一只配得起这国度的容器。
+    </p>
+  </section>
+
+  <!-- ===== DIVIDER ===== -->
+  <div class="ornament-divider reveal">
+    <span class="ornament-glyph">◆</span>
+  </div>
+
+  <!-- ===== SECTION II ===== -->
+  <section id="section-2">
+    <h2 class="section-heading reveal" data-section-heading="2">
+      <span class="section-numeral">II.</span>
+      <span>释经方法论的透明说明</span>
+    </h2>
+
+    <p class="codex-p reveal">
+      任何一本试图从圣经推导出"应当如何"的书，都欠读者一份关于方法的诚实交代。否则，所有的论证都可能变成一场看似严谨、实则随意的拼图游戏。下面是本书所持守的四条最基本的释经规则。这四条原则将贯穿全书的论证；后续各章在涉及相同的方法论问题时，将以简要的方式回指本节，不再逐次重复完整的说明。
+    </p>
+
+    <!-- Principle I -->
+    <div class="principle-block reveal" id="anchor-oikos" data-concept="oikos koinonia">
+      <span class="principle-num">Principle I · 第一原则</span>
+      <span class="principle-title">规范性与描述性的清晰区分</span>
+      <p>
+        本书在引用《使徒行传》和保罗书信时，反复区分两个层面：一是"描述性陈述"——记载初代教会"实际上是怎样做的"，例如在家中掰饼、人人参与聚会、彼此供应所需；二是"规范性主张"——从这些事例中能够正当地推导出"所有时代教会应当如何做"。
+      </p>
+      <p>
+        这两者不能混为一谈。把一切描述都当作规范，会产生律法主义；把一切描述都视为历史现象，会让整本《使徒行传》沦为教会历史注脚，而失去神学分量。本书的处理方式是：初代教会实践的<strong>本质原则</strong>——例如 <span class="greek-term" tabindex="0" data-term="oikos">Oikos<span class="greek-tooltip"><span class="tt-greek">Oikos</span><span class="tt-chinese">家 / 盟约家庭</span><span class="tt-desc">新约圣经中"家"的基本单元，指盟约性家庭群体，是教会有机生命的原型载体。</span></span></span> 作为生命单元的有机性，<span class="greek-term" tabindex="0" data-term="koinonia">Koinonia<span class="greek-tooltip"><span class="tt-greek">Koinonia</span><span class="tt-chinese">生命相交 / 团契共融</span><span class="tt-desc">超越组织层面的生命深度连接，圣灵所赐的共融，是教会作为活有机体的生命质地。</span></span></span> 作为生命相交的深度——具有跨时代的规范意义；而其具体<strong>形式</strong>——例如在何处聚会、何时聚会、聚会持续多久——则常常带有当时处境的印记，可以也应当随处境调整。
+      </p>
+      <p>
+        在这个框架下，家教会绝不是对初代教会形式的机械复制，而是在当代普世教会的处境之中——无论这处境是中国家庭教会的城市化转折、西方机构化教会的信任危机，抑或全球南方新兴教会的资源依赖——对新约教会本质原则的一次忠实回应。
+      </p>
+    </div>
+
+    <!-- Principle II -->
+    <div class="principle-block reveal" data-concept="oikos koinonia">
+      <span class="principle-num">Principle II · 第二原则</span>
+      <span class="principle-title">"上帝主权使用"不等于"上帝设计认可"</span>
+      <p>
+        这是本书反复强调、却常被误解的一个区分。上帝在历史上确实使用过机构化的教会成就过伟大的工作——保存了圣经正典，孕育了多次大复兴，培育了无数为主殉道的圣徒。这是历史的事实，本书完全不否认，也无意贬低。
+      </p>
+      <p>
+        但<strong>"上帝使用过"不等于"上帝设计如此"</strong>。上帝曾使用巴兰的驴向先知说话，这并不意味着驴成了先知职分的标准样式；上帝曾使用尼布甲尼撒成全祂对以色列的管教，这并不意味着巴比伦帝国是上帝国度的范本。同样，机构化教会在过去两千年中蒙上帝主权的使用，并不能反过来证明它就是新约教会的设计原型。这个区分一旦被忽略，就会滑入存在即合理的哲学迷思，并使对话陷入死结，即任何对机构化教会的反思都会被等同于对历史上一切美善之事的否定。
+      </p>
+    </div>
+
+    <!-- Principle III -->
+    <div class="principle-block reveal">
+      <span class="principle-num">Principle III · 第三原则</span>
+      <span class="principle-title">关于本书所引用的数据</span>
+      <p>
+        本书在某些段落会引用 <span class="author-name">George Barna</span> 等学者的调查数据。这些数据主要源自美国教会研究，反映的首先是美国基督教消费化的现象。需要坦白的是：Barna 的调查方法论本身在北美就有学术争议。因此本书在使用这些数据时，并不让它们承担"论证主干"的功能，而只是让它们扮演"现象佐证"的角色。即使读者完全不接受 Barna 的数字，本书的核心论证依然站立得稳——因为那论证的真正承重墙，从头到尾都是圣经本身。
+      </p>
+      <p>
+        中国处境与美国处境之间存在显著差异，这是无须争辩的常识。本书引用美国数据，意在说明"机构化教会的某些通病具有跨文化的普遍性"，而不是把美国经验直接套用到中国教会身上。
+      </p>
+    </div>
+
+    <!-- Principle IV -->
+    <div class="principle-block reveal">
+      <span class="principle-num">Principle IV · 第四原则</span>
+      <span class="principle-title">本书与机构化教会的关系</span>
+      <p>
+        必须在此把话说清楚：本书对机构化教会的批判，针对的是<strong>结构</strong>，而不是任何具体的牧者，更不是那些在体制中默默委身、甘心牺牲的传道人。事实上，本书的写作者自己就来自机构化教会的传统，对那些把一生献给讲台的前辈怀有真诚的敬意。我们要拆毁的，是某种异化的隔断墙；我们要诊断的，是某种结构性的病灶；我们绝不是要指控墙这一边的弟兄。
+      </p>
+    </div>
+
+    <blockquote class="pull-quote reveal" tabindex="0">
+      <p class="pull-quote-text">如果你正在机构化教会中事奉，并且在阅读本书的过程中感到某种不安——请不要急着把它当作被告发的羞愧。那种不安，更可能是圣灵借着圣经发出的一份温柔邀请，邀请我们一同回到"山上指示的样式"那里去。</p>
+    </blockquote>
+  </section>
+
+  <!-- ===== DIVIDER ===== -->
+  <div class="ornament-divider reveal">
+    <span class="ornament-glyph">❧ &nbsp; ❧</span>
+  </div>
+
+  <!-- ===== SECTION III ===== -->
+  <section id="section-3">
+    <h2 class="section-heading reveal" data-section-heading="3">
+      <span class="section-numeral">III.</span>
+      <span>普世教会的范式错乱——环境压力下的多重显现</span>
+    </h2>
+
+    <p class="codex-p reveal">
+      教会论本体的危机，从来不只是一个抽象的神学议题；它总是在具体的环境压力下露出真容。过去半个世纪以来，普世教会几乎在每一个文化板块上都经历了一次"范式露底"的时刻——外在压力把旧有的运作方式撕开一道口子，露出底下那套未曾自觉的神学。
+    </p>
+
+    <p class="codex-p reveal">
+      西方的世俗化浪潮与信任危机、全球南方的增长背后的资源空心化、中国城市教会的快速建制化与随后的被迫分散——这些看似各异的现象，指向同一个共同的轮廓：无论压力以怎样不同的形式临到，教会的反应模式惊人地一致——身体被推到了新的位置，神学却还停留在旧的格局里。
+    </p>
+
+    <blockquote class="pull-quote reveal" tabindex="0">
+      <p class="pull-quote-text">身体被推到了新的位置，神学却还停留在旧的格局里——这正是普世教会今日危机的真实写照。导言将对这三种处境作更完整的展开。</p>
+    </blockquote>
+  </section>
+
+  <!-- ===== DIVIDER ===== -->
+  <div class="ornament-divider reveal">
+    <span class="ornament-glyph">◆</span>
+  </div>
+
+  <!-- ===== SECTION IV ===== -->
+  <section id="section-4">
+    <h2 class="section-heading reveal" data-section-heading="4">
+      <span class="section-numeral">IV.</span>
+      <span>缺乏本体论根基的危机</span>
+    </h2>
+
+    <p class="codex-p reveal">
+      上一节所描述的范式错乱，其根本原因不在任何地区的特殊处境，而在于一个被普世教会长期忽视的共同缺口：教会论本身的本体论缺失。这一缺失是历史性的，而非地域性的；是结构性的，而非偶发性的。
+    </p>
+
+    <p class="codex-p reveal" id="anchor-oikonomia" data-concept="oikonomia">
+      过去一千七百年的教会论，并非没有回答"教会是什么"——从尼西亚信经的四大标志到改革宗的双重标志，传统中不乏深刻的本体论思考。但这些回答始终被限定在堂会与机构的范式之内，从未深入触及圣经中"家"（<span class="greek-term" tabindex="0" data-term="oikos">Oikos<span class="greek-tooltip"><span class="tt-greek">Oikos</span><span class="tt-chinese">家 / 盟约家庭</span><span class="tt-desc">新约圣经中"家"的基本单元，指盟约性家庭群体，是教会有机生命的原型载体。</span></span></span>）的原型。导言将展示这一盲区的历史轨迹，以及新约所启示的三角如何打开一个被遮蔽的本体论维度。
+    </p>
+
+    <!-- Divine Triangle highlight -->
+    <div class="principle-block reveal" id="anchor-divine-triangle" data-concept="divine-triangle">
+      <span class="principle-num">The Divine Triangle · 神圣三角</span>
+      <span class="principle-title">三个希腊词，三个最根本的问题</span>
+      <p style="text-align:center; text-indent:0; margin-bottom: 1.2em; display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+        <span style="text-align:center;">
+          <span class="greek-term" tabindex="0" data-term="oikos" style="font-size:1.2em;">Oikos<span class="greek-tooltip"><span class="tt-greek">Oikos</span><span class="tt-chinese">家 / 盟约家庭</span><span class="tt-desc">新约圣经中"家"的基本单元，指盟约性家庭群体，是教会有机生命的原型载体。</span></span></span><br>
+          <small style="font-family: var(--font-body); color: var(--ink-faded); font-size:12px;">教会是什么？</small>
+        </span>
+        <span style="color: var(--gold); font-size:1.5rem; align-self:center;">⬡</span>
+        <span style="text-align:center;">
+          <span class="greek-term" tabindex="0" data-term="koinonia" style="font-size:1.2em;">Koinonia<span class="greek-tooltip"><span class="tt-greek">Koinonia</span><span class="tt-chinese">生命相交 / 团契共融</span><span class="tt-desc">超越组织层面的生命深度连接，圣灵所赐的共融，是教会作为活有机体的生命质地。</span></span></span><br>
+          <small style="font-family: var(--font-body); color: var(--ink-faded); font-size:12px;">教会如何活？</small>
+        </span>
+        <span style="color: var(--gold); font-size:1.5rem; align-self:center;">⬡</span>
+        <span style="text-align:center;">
+          <span class="greek-term" tabindex="0" data-term="oikonomia" style="font-size:1.2em;">Oikonomia<span class="greek-tooltip"><span class="tt-greek">Oikonomia</span><span class="tt-chinese">神圣治理 / 家务管理</span><span class="tt-desc">源自"家"（oikos）与"管理"（nomos），指上帝对宇宙与教会的整体治理计划，即圣经所启示的"神圣经纶"。</span></span></span><br>
+          <small style="font-family: var(--font-body); color: var(--ink-faded); font-size:12px;">教会怎样运行？</small>
+        </span>
+      </p>
+      <p style="text-indent:0; font-size:15px; color: var(--ink-faded); font-style: italic; text-align: center;">
+        这三个问题的答案，从来不在任何一个地区的组织手册里，而在圣经的原始启示之中。
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== DIVIDER ===== -->
+  <div class="ornament-divider reveal">
+    <span class="ornament-glyph">❧ &nbsp; ❧</span>
+  </div>
+
+  <!-- ===== SECTION V ===== -->
+  <section id="section-5">
+    <h2 class="section-heading reveal" data-section-heading="5">
+      <span class="section-numeral">V.</span>
+      <span>本书的研究定位</span>
+    </h2>
+
+    <p class="codex-p reveal" id="anchor-kingdom" data-concept="kingdom">
+      本书正是回应这一场普世性的本体论危机，试图提供一套超越技术、直击本体论根基的完整神学架构。这套架构，笔者称之为"神圣三角"——由 <span class="greek-term" tabindex="0" data-term="oikos">Oikos<span class="greek-tooltip"><span class="tt-greek">Oikos</span><span class="tt-chinese">家 / 盟约家庭</span><span class="tt-desc">新约圣经中"家"的基本单元，指盟约性家庭群体，是教会有机生命的原型载体。</span></span></span>（家/盟约家庭）、<span class="greek-term" tabindex="0" data-term="koinonia">Koinonia<span class="greek-tooltip"><span class="tt-greek">Koinonia</span><span class="tt-chinese">生命相交 / 团契共融</span><span class="tt-desc">超越组织层面的生命深度连接，圣灵所赐的共融，是教会作为活有机体的生命质地。</span></span></span>（生命相交）与 <span class="greek-term" tabindex="0" data-term="oikonomia">Oikonomia<span class="greek-tooltip"><span class="tt-greek">Oikonomia</span><span class="tt-chinese">神圣治理 / 家务管理</span><span class="tt-desc">源自"家"（oikos）与"管理"（nomos），指上帝对宇宙与教会的整体治理计划，即圣经所启示的"神圣经纶"。</span></span></span>（神圣治理）三个希腊词所构成，分别回答"教会是什么""教会如何活""教会怎样运行"三个最根本的问题。
+    </p>
+
+    <p class="codex-p reveal" data-concept="kingdom">
+      导言将对这三个概念作完整的展开；读者目前只需记住：这三个问题的答案，从来不在任何一个地区的组织手册里，而在圣经的原始启示之中——也正因为如此，这套架构所诊断的病灶与所指向的回归之路，在原则上对普世教会同时有效，尽管它在每一个具体处境中的应用必然会带上那个处境的颜色。
+    </p>
+
+    <p class="codex-p reveal" data-concept="kingdom">
+      笔者深信，上帝藉着这个时代的种种震动——无论是西方教会的人口流失，全球南方教会的资源困境，还是中国教会的聚会形态转折——绝非要把祂遍布列国的子民逼入一个仓皇维系的寒冬，而是要呼召我们一同回归新约的常态，预备一个更健康、更有机、更具有繁衍能力的国度载体。这一份盼望，是本书全部锋芒的最终归宿，也是本书放眼普世却仍然带着具体处境关切的根本原因——因为属灵的呼召从来不是抽象的，它总是临到一个个有血有肉的群体。
+    </p>
+
+    <!-- Closing invitation -->
+    <div class="closing-invitation reveal">
+      <p>
+        本书向全球各地、各个传统、各种立场的弟兄姐妹敞开邀请：无论您身处北美的机构教会、欧洲的福音派余民、拉美的灵恩浪潮、非洲的宣教前线，还是中国的家庭教会现场；无论您是否完全认同本书的每一个结论，都请您带着圣经一同来审视。这种共同的审视本身，就是对"唯独圣经"原则最朴素的顺服。
+      </p>
+      <p>
+        若我们能在这一点上同心，那么本书所有的批判性话语，最终都将化为一种召集弟兄回家的呼唤——
+      </p>
+      <span class="closing-call">回到那"山上指示的样式"那里去。</span>
+    </div>
+  </section>
+
+  <!-- ===== DIVIDER ===== -->
+  <div class="ornament-divider reveal">
+    <span class="ornament-glyph">◆</span>
+  </div>
+
+  <!-- ===== SECTION VI ===== -->
+  <section id="section-6">
+    <h2 class="section-heading reveal" data-section-heading="6">
+      <span class="section-numeral">VI.</span>
+      <span>关于写作方法的诚实交代</span>
+    </h2>
+
+    <p class="codex-p reveal">
+      在交付本书之前，笔者还需向读者作一份关于写作方法的诚实交代——它与本书的神学论证无涉，却关乎一份当代写作伦理的基本透明度。
+    </p>
+
+    <p class="codex-p reveal">
+      本书写作过程中，笔者借助了 Gemini 与 Claude 等人工智能工具协助文字的整理与润色。笔者的长处在于神学分析与逻辑整合，而非汉语的文学雕琢；AI 工具使笔者得以将更多精力投入思想推进与论证严密，而将语言层面的打磨交给工具辅助完成。
+    </p>
+
+    <p class="codex-p reveal">
+      在此郑重声明：本书的所有神学立场、核心观点、释经判断及绝大多数例证与处境分析，皆出自笔者本人多年的思考、研究与牧养经验。人工智能仅是文字层面的协助者，绝非思想的提供者。本书的承重墙，始终是笔者对圣经的领悟、对普世教会处境的观察，以及对那"山上指示的样式"的渴慕。这一份责任，笔者亲自承担。
+    </p>
+
+    <p class="codex-p reveal">
+      也正因为部分段落经过人工智能协助润色，读者偶尔可能会在语感上察觉到某种轻微的"工具痕迹"——某些句式略显生硬，某些过渡稍欠自然，某些表达偶有刻板之处。对此，笔者恳请读者多加包涵，并把注意力始终聚焦于文字背后所要传达的那份属灵关切。文字的瑕疵无可避免，但若它能让真理多一分清晰、让弟兄姐妹多一分共鸣，便是这份协助所能达到的最佳目的。
+    </p>
+  </section>
+
+  <!-- ===== FINAL ORNAMENT ===== -->
+  <div class="ornament-divider reveal" style="margin-top: 3.5em;">
+    <span class="ornament-glyph" style="letter-spacing: 0.6em; font-size: 0.9rem;">✦ &nbsp; Finis &nbsp; ✦</span>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="codex-footer">
+    <a href="index.html" class="footer-nav-btn">
+      ← 返回目录
+    </a>
+    <span class="footer-colophon">前言 · 家教会的本体论革命</span>
+    <a href="keywords.html" class="footer-nav-btn">
+      关键术语简释 →
+    </a>
+  </footer>
+
+</div><!-- .codex-content -->
+</div><!-- .codex-wrap -->
+
+<!-- C: Knowledge Graph FAB -->
+<button id="graph-fab" onclick="toggleGraphModal()" aria-label="知识图谱">🕸</button>
+
+<!-- C: Knowledge Graph Modal -->
+<div id="graph-modal" class="graph-modal-overlay" role="dialog" aria-modal="true" aria-label="知识图谱">
+  <div class="graph-modal-card">
+    <div class="graph-modal-header">
+      <span>🕸 神圣三角 · 概念关系总览</span>
+      <button onclick="toggleGraphModal()" aria-label="关闭">✕</button>
+    </div>
+    <div class="graph-modal-body">
+      <div class="graph-concept-row" data-target="#section-1" onclick="jumpToSection('#section-1')">
+        <div class="gcr-bar" style="background:#8B3A1B"></div>
+        <div class="gcr-content">
+          <div class="gcr-title">唯独圣经 <em>Sola Scriptura</em></div>
+          <div class="gcr-links">→ 家教会原则 · 释经方法 · 规范性 vs 描述性</div>
+        </div>
+        <div class="gcr-arrow">→</div>
+      </div>
+      <div class="graph-concept-row" data-target="#anchor-oikos" onclick="jumpToSection('#anchor-oikos')">
+        <div class="gcr-bar" style="background:#8B3A1B"></div>
+        <div class="gcr-content">
+          <div class="gcr-title">Oikos 家 <em>盟约家庭</em></div>
+          <div class="gcr-links">→ Koinonia · Oikonomia · 山上指示的样式 · 有机繁殖</div>
+        </div>
+        <div class="gcr-arrow">→</div>
+      </div>
+      <div class="graph-concept-row" data-target="#section-2" onclick="jumpToSection('#section-2')">
+        <div class="gcr-bar" style="background:#B8860B"></div>
+        <div class="gcr-content">
+          <div class="gcr-title">Koinonia 生命相交</div>
+          <div class="gcr-links">→ Oikos · 国度蓝图 · 家教会实践</div>
+        </div>
+        <div class="gcr-arrow">→</div>
+      </div>
+      <div class="graph-concept-row" data-target="#anchor-oikonomia" onclick="jumpToSection('#anchor-oikonomia')">
+        <div class="gcr-bar" style="background:#4A6741"></div>
+        <div class="gcr-content">
+          <div class="gcr-title">Oikonomia 神圣治理</div>
+          <div class="gcr-links">→ Oikos · 唯独圣经 · 释经方法</div>
+        </div>
+        <div class="gcr-arrow">→</div>
+      </div>
+      <div class="graph-concept-row" data-target="#anchor-divine-triangle" onclick="jumpToSection('#anchor-divine-triangle')">
+        <div class="gcr-bar" style="background:#B8860B"></div>
+        <div class="gcr-content">
+          <div class="gcr-title">神圣三角 <em>Divine Triangle</em></div>
+          <div class="gcr-links">→ Oikos + Koinonia + Oikonomia</div>
+        </div>
+        <div class="gcr-arrow">→</div>
+      </div>
+      <div class="graph-concept-row" data-target="#section-5" onclick="jumpToSection('#section-5')">
+        <div class="gcr-bar" style="background:#4A6741"></div>
+        <div class="gcr-content">
+          <div class="gcr-title">国度蓝图 <em>Kingdom Vision</em></div>
+          <div class="gcr-links">→ Koinonia · 家教会 · 山上指示的样式</div>
+        </div>
+        <div class="gcr-arrow">→</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Back to top -->
+<button id="back-to-top" onclick="scrollToTop()" aria-label="回到顶部">↑</button>
+
+<script>
+(function() {
+  'use strict';
+
+  /* ============================================================
+     READING TIME CALCULATION
+     Chinese reading speed: ~300 chars/min
+     ============================================================ */
+  var CHARS_PER_MIN = 300;
+  var totalChars = 0;
+
+  function calcReadingTime() {
+    var textContent = document.querySelector('.codex-wrap').textContent || '';
+    // Count Chinese characters + some weight for latin
+    var chineseChars = (textContent.match(/[一-龥]/g) || []).length;
+    var latinWords = (textContent.match(/[a-zA-Z]+/g) || []).length;
+    totalChars = chineseChars + Math.round(latinWords * 2.5);
+    var mins = Math.ceil(totalChars / CHARS_PER_MIN);
+    var el = document.getElementById('reading-time-left');
+    if (el) el.textContent = '约 ' + mins + ' 分钟';
+  }
+
+  /* ============================================================
+     PROGRESS BAR + READING %
+     ============================================================ */
+  function updateProgress() {
+    var scrollTop = window.scrollY || document.documentElement.scrollTop;
+    var docH = document.documentElement.scrollHeight - window.innerHeight;
+    var pct = docH > 0 ? Math.min(100, (scrollTop / docH) * 100) : 0;
+    var bar = document.getElementById('progress-bar');
+    var pctEl = document.getElementById('reading-pct');
+    if (bar) bar.style.width = pct.toFixed(1) + '%';
+    if (pctEl) pctEl.textContent = Math.round(pct) + '%';
+  }
+
+  /* ============================================================
+     BACK TO TOP
+     ============================================================ */
+  function updateBackToTop() {
+    var btn = document.getElementById('back-to-top');
+    if (!btn) return;
+    if (window.scrollY > 400) btn.classList.add('visible');
+    else btn.classList.remove('visible');
+  }
+
+  window.scrollToTop = function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  /* ============================================================
+     INTERSECTION OBSERVER — scroll reveal
+     ============================================================ */
+  function initReveal() {
+    if (!window.IntersectionObserver) {
+      // Fallback: show everything immediately
+      document.querySelectorAll('.reveal').forEach(function(el) {
+        el.classList.add('revealed');
+      });
+      return;
+    }
+
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(function(el) {
+      observer.observe(el);
+    });
+  }
+
+  /* ============================================================
+     SECTION NAVIGATOR — active state
+     ============================================================ */
+  var sections = [];
+  var navMarkers = [];
+
+  function initSectionNav() {
+    sections = Array.from(document.querySelectorAll('section[id]'));
+    navMarkers = Array.from(document.querySelectorAll('.nav-marker'));
+  }
+
+  function updateSectionNav() {
+    if (!sections.length) return;
+    var scrollY = window.scrollY + window.innerHeight * 0.35;
+    var currentIdx = 0;
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i].getBoundingClientRect().top + window.scrollY <= scrollY) {
+        currentIdx = i;
+      }
+    }
+    navMarkers.forEach(function(m, idx) {
+      if (idx === currentIdx) m.classList.add('active');
+      else m.classList.remove('active');
+    });
+  }
+
+  /* ============================================================
+     GREEK TERM TOOLTIPS — keyboard + click
+     ============================================================ */
+  function initTooltips() {
+    document.querySelectorAll('.greek-term').forEach(function(term) {
+      // Click toggles on mobile
+      term.addEventListener('click', function(e) {
+        var isOpen = term.classList.contains('tooltip-open');
+        // Close all others
+        document.querySelectorAll('.greek-term.tooltip-open').forEach(function(t) {
+          t.classList.remove('tooltip-open');
+        });
+        if (!isOpen) {
+          term.classList.add('tooltip-open');
+          e.stopPropagation();
+        }
+      });
+    });
+
+    // Close tooltips on outside click
+    document.addEventListener('click', function() {
+      document.querySelectorAll('.greek-term.tooltip-open').forEach(function(t) {
+        t.classList.remove('tooltip-open');
+      });
+    });
+  }
+
+  /* ============================================================
+     C — KNOWLEDGE GRAPH MODAL
+     ============================================================ */
+  window.toggleGraphModal = function() {
+    var modal = document.getElementById('graph-modal');
+    modal.classList.toggle('open');
+  };
+
+  window.jumpToSection = function(targetId) {
+    // Close modal if open
+    var modal = document.getElementById('graph-modal');
+    if (modal && modal.classList.contains('open')) {
+      modal.classList.remove('open');
+    }
+    setTimeout(function() {
+      var el = document.querySelector(targetId);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        el.classList.add('concept-pulse');
+        setTimeout(function() { el.classList.remove('concept-pulse'); }, 1500);
+      }
+    }, 300);
+  };
+
+  /* ============================================================
+     B2 + B — CONCEPT OBSERVER
+     ============================================================ */
+  var CONCEPTS = [
+    { key: 'sola',            label: '唯独圣经',  anchor: '#anchor-sola',            nodeIdx: 0 },
+    { key: 'oikos',           label: 'Oikos 家',  anchor: '#anchor-oikos',           nodeIdx: 1 },
+    { key: 'koinonia',        label: 'Koinonia',  anchor: '#anchor-oikos',           nodeIdx: 2 },
+    { key: 'oikonomia',       label: 'Oikonomia', anchor: '#anchor-oikonomia',       nodeIdx: 3 },
+    { key: 'divine-triangle', label: '神圣三角',  anchor: '#anchor-divine-triangle', nodeIdx: 4 },
+    { key: 'kingdom',         label: '国度蓝图',  anchor: '#section-5',              nodeIdx: 5 },
+  ];
+
+  var activeConceptIdx = -1;
+
+  function activateConcept(idx) {
+    if (idx === activeConceptIdx) return;
+    activeConceptIdx = idx;
+
+    var nodes = document.querySelectorAll('.concept-node');
+    nodes.forEach(function(node, i) {
+      node.classList.remove('active', 'read');
+      if (i < idx) node.classList.add('read');
+      else if (i === idx) node.classList.add('active');
+    });
+
+    var connectors = document.querySelectorAll('.concept-connector');
+    connectors.forEach(function(c, i) {
+      c.classList.toggle('read', i < idx);
+    });
+
+    // Paragraph micro-highlight
+    var activeKey = idx >= 0 ? CONCEPTS[idx].key : null;
+    document.querySelectorAll('[data-concept]').forEach(function(el) {
+      var concepts = el.getAttribute('data-concept').split(' ');
+      if (activeKey && concepts.indexOf(activeKey) !== -1) {
+        el.classList.add('concept-active');
+      } else {
+        el.classList.remove('concept-active');
+      }
+    });
+
+    // Mobile chip
+    var chip = document.getElementById('mobile-concept-chip');
+    if (chip) {
+      if (idx >= 0) {
+        chip.textContent = CONCEPTS[idx].label;
+        chip.style.display = 'inline-flex';
+      } else {
+        chip.style.display = 'none';
+      }
+    }
+  }
+
+  function initConceptObserver() {
+    if (!window.IntersectionObserver) return;
+
+    // Build unique anchor list (oikos and koinonia share same anchor)
+    var seen = {};
+    var anchors = [];
+    CONCEPTS.forEach(function(c, i) {
+      var el = document.querySelector(c.anchor);
+      if (!el) return;
+      // For shared anchors, use the first concept index (oikos=1, koinonia=2 → use 1)
+      if (!seen[c.anchor]) {
+        seen[c.anchor] = true;
+        anchors.push({ el: el, idx: i });
+      }
+    });
+
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          var found = null;
+          for (var j = 0; j < anchors.length; j++) {
+            if (anchors[j].el === entry.target) { found = anchors[j]; break; }
+          }
+          if (found) activateConcept(found.idx);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '-20% 0px -60% 0px' });
+
+    anchors.forEach(function(a) { observer.observe(a.el); });
+  }
+
+  /* ============================================================
+     SMOOTH SCROLL for section nav links
+     ============================================================ */
+  function initNavLinks() {
+    document.querySelectorAll('.nav-marker').forEach(function(link) {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        var targetId = link.getAttribute('href');
+        var target = document.querySelector(targetId);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  }
+
+  /* ============================================================
+     SCROLL LISTENER
+     ============================================================ */
+  var ticking = false;
+  window.addEventListener('scroll', function() {
+    if (!ticking) {
+      requestAnimationFrame(function() {
+        updateProgress();
+        updateBackToTop();
+        updateSectionNav();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, { passive: true });
+
+  /* ============================================================
+     INIT
+     ============================================================ */
+  document.addEventListener('DOMContentLoaded', function() {
+    calcReadingTime();
+    updateProgress();
+    initReveal();
+    initSectionNav();
+    initNavLinks();
+    initTooltips();
+    updateSectionNav();
+    initConceptObserver();
+
+    // Close graph modal on overlay click (outside card)
+    var graphModal = document.getElementById('graph-modal');
+    if (graphModal) {
+      graphModal.addEventListener('click', function(e) {
+        if (e.target === graphModal) toggleGraphModal();
+      });
+    }
+
+    // Restore scroll position
+    try {
+      var key = 'preface_interactive_pos';
+      var saved = localStorage.getItem(key);
+      if (saved) window.scrollTo(0, parseInt(saved, 10));
+    } catch(e) {}
+  });
+
+  // Save scroll
+  window.addEventListener('scroll', function() {
+    try {
+      localStorage.setItem('preface_interactive_pos', window.scrollY);
+    } catch(e) {}
+  }, { passive: true });
+
+  window.addEventListener('resize', function() {
+    updateSectionNav();
+  });
+
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+﻿<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="uid">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>10_条条大路通罗马</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="盐野七生">盐野七生</dc:creator>
+    <dc:identifier id="uid">roman_10</dc:identifier>
+    <dc:language>zh</dc:language>
+  </metadata>
+  <manifest>
+    <item id="cover" media-type="application/xhtml+xml" href="Text/cover.xhtml"/>
+    <item id="contents" media-type="application/xhtml+xml" href="Text/contents.xhtml"/>
+<item id="chapter001" media-type="application/xhtml+xml" href="Text/chapter001.xhtml"/>
+    <item id="chapter002" media-type="application/xhtml+xml" href="Text/chapter002.xhtml"/>
+    <item id="chapter003" media-type="application/xhtml+xml" href="Text/chapter003.xhtml"/>
+    <item id="chapter004" media-type="application/xhtml+xml" href="Text/chapter004.xhtml"/>
+    <item id="chapter005" media-type="application/xhtml+xml" href="Text/chapter005.xhtml"/>
+    <item id="chapter006" media-type="application/xhtml+xml" href="Text/chapter006.xhtml"/>
+    <item id="chapter007" media-type="application/xhtml+xml" href="Text/chapter007.xhtml"/>
+    <item id="chapter008" media-type="application/xhtml+xml" href="Text/chapter008.xhtml"/>
+    <item id="chapter009" media-type="application/xhtml+xml" href="Text/chapter009.xhtml"/>
+    <item id="chapter010" media-type="application/xhtml+xml" href="Text/chapter010.xhtml"/>
+    <item id="chapter011" media-type="application/xhtml+xml" href="Text/chapter011.xhtml"/>
+    <item id="chapter012" media-type="application/xhtml+xml" href="Text/chapter012.xhtml"/>
+    <item id="chapter013" media-type="application/xhtml+xml" href="Text/chapter013.xhtml"/>
+    <item id="chapter014" media-type="application/xhtml+xml" href="Text/chapter014.xhtml"/>
+    <item id="chapter015" media-type="application/xhtml+xml" href="Text/chapter015.xhtml"/>
+    <item id="chapter016" media-type="application/xhtml+xml" href="Text/chapter016.xhtml"/>
+    <item id="chapter017" media-type="application/xhtml+xml" href="Text/chapter017.xhtml"/>
+    <item id="chapter018" media-type="application/xhtml+xml" href="Text/chapter018.xhtml"/>
+    <item id="contents" media-type="application/xhtml+xml" href="Text/contents.xhtml"/>
+    <item id="cover" media-type="application/xhtml+xml" href="Text/cover.xhtml"/>
+  </manifest>
+  <spine>
+    <itemref idref="cover"/>
+    <itemref idref="contents"/>
+<itemref idref="chapter001"/>
+    <itemref idref="chapter002"/>
+    <itemref idref="chapter003"/>
+    <itemref idref="chapter004"/>
+    <itemref idref="chapter005"/>
+    <itemref idref="chapter006"/>
+    <itemref idref="chapter007"/>
+    <itemref idref="chapter008"/>
+    <itemref idref="chapter009"/>
+    <itemref idref="chapter010"/>
+    <itemref idref="chapter011"/>
+    <itemref idref="chapter012"/>
+    <itemref idref="chapter013"/>
+    <itemref idref="chapter014"/>
+    <itemref idref="chapter015"/>
+    <itemref idref="chapter016"/>
+    <itemref idref="chapter017"/>
+    <itemref idref="chapter018"/>
+    <itemref idref="contents"/>
+    <itemref idref="cover"/>
+  </spine>
+</package>

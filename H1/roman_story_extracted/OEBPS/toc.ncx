@@ -1,0 +1,5469 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="4034526514" name="dtb:uid"/>
+<meta content="3" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>罗马人的故事：全15册（修订版）（日本传奇历史作家盐野七生代表作，重版再来！值得收藏的罗马史经典，写尽罗马人的光荣与梦想。读懂古罗马，才能读懂过去的欧洲和今天的世界！）</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>扉页</text>
+    </navLabel>
+    <content src="Text/part0000.xhtml"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>总目录</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>罗马人的故事01：罗马不是一天建成的</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml"/>
+      <navPoint id="np_4" playOrder="4">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0003.xhtml"/>
+      </navPoint>
+      <navPoint id="np_5" playOrder="5">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0004.xhtml"/>
+      </navPoint>
+      <navPoint id="np_6" playOrder="6">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0005.xhtml"/>
+      </navPoint>
+      <navPoint id="np_7" playOrder="7">
+      <navLabel>
+      <text>推荐序1 为什么是罗马？</text>
+      </navLabel>
+      <content src="Text/part0006.xhtml"/>
+      </navPoint>
+      <navPoint id="np_8" playOrder="8">
+      <navLabel>
+      <text>推荐序2 向往古罗马文明的精神特质</text>
+      </navLabel>
+      <content src="Text/part0007.xhtml"/>
+      </navPoint>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>给中国读者的序</text>
+      </navLabel>
+      <content src="Text/part0008.xhtml"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>致读者</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>序</text>
+      </navLabel>
+      <content src="Text/part0010.xhtml"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>第一章 罗马的诞生</text>
+      </navLabel>
+      <content src="Text/part0011.xhtml"/>
+        <navPoint id="np_13" playOrder="13">
+        <navLabel>
+        <text>逃亡者的传说</text>
+        </navLabel>
+        <content src="Text/part0011.xhtml#sigil_toc_id_1"/>
+        </navPoint>
+        <navPoint id="np_14" playOrder="14">
+        <navLabel>
+        <text>公元前8世纪的意大利</text>
+        </navLabel>
+        <content src="Text/part0012.xhtml"/>
+        </navPoint>
+        <navPoint id="np_15" playOrder="15">
+        <navLabel>
+        <text>伊特鲁里亚人</text>
+        </navLabel>
+        <content src="Text/part0013.xhtml"/>
+        </navPoint>
+        <navPoint id="np_16" playOrder="16">
+        <navLabel>
+        <text>在意大利的希腊人</text>
+        </navLabel>
+        <content src="Text/part0014.xhtml"/>
+        </navPoint>
+        <navPoint id="np_17" playOrder="17">
+        <navLabel>
+        <text>建国之王罗穆路斯</text>
+        </navLabel>
+        <content src="Text/part0015.xhtml"/>
+        </navPoint>
+        <navPoint id="np_18" playOrder="18">
+        <navLabel>
+        <text>第二代国王努马</text>
+        </navLabel>
+        <content src="Text/part0016.xhtml"/>
+        </navPoint>
+        <navPoint id="np_19" playOrder="19">
+        <navLabel>
+        <text>第三代国王托里斯·奥斯蒂吕斯</text>
+        </navLabel>
+        <content src="Text/part0017.xhtml"/>
+        </navPoint>
+        <navPoint id="np_20" playOrder="20">
+        <navLabel>
+        <text>第四代国王安库斯·马尔西乌斯</text>
+        </navLabel>
+        <content src="Text/part0018.xhtml"/>
+        </navPoint>
+        <navPoint id="np_21" playOrder="21">
+        <navLabel>
+        <text>第五代国王塔克文·普里斯库斯</text>
+        </navLabel>
+        <content src="Text/part0019.xhtml"/>
+        </navPoint>
+        <navPoint id="np_22" playOrder="22">
+        <navLabel>
+        <text>第六代国王塞尔维乌斯·图里乌斯</text>
+        </navLabel>
+        <content src="Text/part0020.xhtml"/>
+        </navPoint>
+        <navPoint id="np_23" playOrder="23">
+        <navLabel>
+        <text>最后一位国王“傲慢者塔克文”</text>
+        </navLabel>
+        <content src="Text/part0021.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_24" playOrder="24">
+      <navLabel>
+      <text>第二章 共和政体下的罗马</text>
+      </navLabel>
+      <content src="Text/part0022.xhtml"/>
+        <navPoint id="np_25" playOrder="25">
+        <navLabel>
+        <text>走向共和政体的罗马</text>
+        </navLabel>
+        <content src="Text/part0022.xhtml#sigil_toc_id_2"/>
+        </navPoint>
+        <navPoint id="np_26" playOrder="26">
+        <navLabel>
+        <text>出使希腊的考察团</text>
+        </navLabel>
+        <content src="Text/part0023.xhtml"/>
+        </navPoint>
+        <navPoint id="np_27" playOrder="27">
+        <navLabel>
+        <text>希腊文明</text>
+        </navLabel>
+        <content src="Text/part0024.xhtml"/>
+        </navPoint>
+        <navPoint id="np_28" playOrder="28">
+        <navLabel>
+        <text>雅典</text>
+        </navLabel>
+        <content src="Text/part0025.xhtml"/>
+        </navPoint>
+        <navPoint id="np_29" playOrder="29">
+        <navLabel>
+        <text>斯巴达</text>
+        </navLabel>
+        <content src="Text/part0026.xhtml"/>
+        </navPoint>
+        <navPoint id="np_30" playOrder="30">
+        <navLabel>
+        <text>波斯战争</text>
+        </navLabel>
+        <content src="Text/part0027.xhtml"/>
+        </navPoint>
+        <navPoint id="np_31" playOrder="31">
+        <navLabel>
+        <text>霸权国家雅典</text>
+        </navLabel>
+        <content src="Text/part0028.xhtml"/>
+        </navPoint>
+        <navPoint id="np_32" playOrder="32">
+        <navLabel>
+        <text>伯里克利时代</text>
+        </navLabel>
+        <content src="Text/part0029.xhtml"/>
+        </navPoint>
+        <navPoint id="np_33" playOrder="33">
+        <navLabel>
+        <text>了解希腊之后</text>
+        </navLabel>
+        <content src="Text/part0030.xhtml"/>
+        </navPoint>
+        <navPoint id="np_34" playOrder="34">
+        <navLabel>
+        <text>罗马贵族</text>
+        </navLabel>
+        <content src="Text/part0031.xhtml"/>
+        </navPoint>
+        <navPoint id="np_35" playOrder="35">
+        <navLabel>
+        <text>凯尔特人的入侵</text>
+        </navLabel>
+        <content src="Text/part0032.xhtml"/>
+        </navPoint>
+        <navPoint id="np_36" playOrder="36">
+        <navLabel>
+        <text>走向衰亡的希腊</text>
+        </navLabel>
+        <content src="Text/part0033.xhtml"/>
+        </navPoint>
+        <navPoint id="np_37" playOrder="37">
+        <navLabel>
+        <text>罗马重振</text>
+        </navLabel>
+        <content src="Text/part0034.xhtml"/>
+        </navPoint>
+        <navPoint id="np_38" playOrder="38">
+        <navLabel>
+        <text>政治改革</text>
+        </navLabel>
+        <content src="Text/part0035.xhtml"/>
+        </navPoint>
+        <navPoint id="np_39" playOrder="39">
+        <navLabel>
+        <text>罗马政体</text>
+        </navLabel>
+        <content src="Text/part0036.xhtml"/>
+        </navPoint>
+        <navPoint id="np_40" playOrder="40">
+        <navLabel>
+        <text>“政治建筑的杰作”</text>
+        </navLabel>
+        <content src="Text/part0037.xhtml"/>
+        </navPoint>
+        <navPoint id="np_41" playOrder="41">
+        <navLabel>
+        <text>罗马联盟</text>
+        </navLabel>
+        <content src="Text/part0038.xhtml"/>
+        </navPoint>
+        <navPoint id="np_42" playOrder="42">
+        <navLabel>
+        <text>道路建设</text>
+        </navLabel>
+        <content src="Text/part0039.xhtml"/>
+        </navPoint>
+        <navPoint id="np_43" playOrder="43">
+        <navLabel>
+        <text>公民权</text>
+        </navLabel>
+        <content src="Text/part0040.xhtml"/>
+        </navPoint>
+        <navPoint id="np_44" playOrder="44">
+        <navLabel>
+        <text>山岳民族萨莫奈人</text>
+        </navLabel>
+        <content src="Text/part0041.xhtml"/>
+        </navPoint>
+        <navPoint id="np_45" playOrder="45">
+        <navLabel>
+        <text>与意大利南部希腊殖民城邦的对决</text>
+        </navLabel>
+        <content src="Text/part0042.xhtml"/>
+        </navPoint>
+        <navPoint id="np_46" playOrder="46">
+        <navLabel>
+        <text>天才战术家皮洛士</text>
+        </navLabel>
+        <content src="Text/part0043.xhtml"/>
+        </navPoint>
+        <navPoint id="np_47" playOrder="47">
+        <navLabel>
+        <text>结语</text>
+        </navLabel>
+        <content src="Text/part0044.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_48" playOrder="48">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0045.xhtml"/>
+      </navPoint>
+      <navPoint id="np_49" playOrder="49">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0046.xhtml"/>
+      </navPoint>
+      <navPoint id="np_50" playOrder="50">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0047.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_51" playOrder="51">
+    <navLabel>
+    <text>罗马人的故事02：汉尼拨战记</text>
+    </navLabel>
+    <content src="Text/part0048.xhtml"/>
+      <navPoint id="np_52" playOrder="52">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0049.xhtml"/>
+      </navPoint>
+      <navPoint id="np_53" playOrder="53">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0050.xhtml"/>
+      </navPoint>
+      <navPoint id="np_54" playOrder="54">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0051.xhtml"/>
+      </navPoint>
+      <navPoint id="np_55" playOrder="55">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0052.xhtml"/>
+      </navPoint>
+      <navPoint id="np_56" playOrder="56">
+      <navLabel>
+      <text>致读者</text>
+      </navLabel>
+      <content src="Text/part0053.xhtml"/>
+      </navPoint>
+      <navPoint id="np_57" playOrder="57">
+      <navLabel>
+      <text>序</text>
+      </navLabel>
+      <content src="Text/part0054.xhtml"/>
+      </navPoint>
+      <navPoint id="np_58" playOrder="58">
+      <navLabel>
+      <text>第一章 第一次布匿战争（前264—前241）</text>
+      </navLabel>
+      <content src="Text/part0055.xhtml"/>
+      </navPoint>
+      <navPoint id="np_59" playOrder="59">
+      <navLabel>
+      <text>第二章 第一次布匿战争之后（前241—前219）</text>
+      </navLabel>
+      <content src="Text/part0056.xhtml"/>
+        <navPoint id="np_60" playOrder="60">
+        <navLabel>
+        <text>罗马军团</text>
+        </navLabel>
+        <content src="Text/part0057.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_61" playOrder="61">
+      <navLabel>
+      <text>第三章 第二次布匿战争初期（前219—前216）</text>
+      </navLabel>
+      <content src="Text/part0058.xhtml"/>
+        <navPoint id="np_62" playOrder="62">
+        <navLabel>
+        <text>第一次战役：提契诺战役</text>
+        </navLabel>
+        <content src="Text/part0059.xhtml"/>
+        </navPoint>
+        <navPoint id="np_63" playOrder="63">
+        <navLabel>
+        <text>第二次战役：特雷比亚战役</text>
+        </navLabel>
+        <content src="Text/part0060.xhtml"/>
+        </navPoint>
+        <navPoint id="np_64" playOrder="64">
+        <navLabel>
+        <text>第三次战役：特拉西梅诺战役</text>
+        </navLabel>
+        <content src="Text/part0061.xhtml"/>
+        </navPoint>
+        <navPoint id="np_65" playOrder="65">
+        <navLabel>
+        <text>第四次战役：坎尼会战</text>
+        </navLabel>
+        <content src="Text/part0062.xhtml"/>
+        </navPoint>
+        <navPoint id="np_66" playOrder="66">
+        <navLabel>
+        <text>亚历山大大帝和汉尼拔</text>
+        </navLabel>
+        <content src="Text/part0063.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_67" playOrder="67">
+      <navLabel>
+      <text>第四章 第二次布匿战争中前期（前215—前211）</text>
+      </navLabel>
+      <content src="Text/part0064.xhtml"/>
+        <navPoint id="np_68" playOrder="68">
+        <navLabel>
+        <text>西庇阿登场</text>
+        </navLabel>
+        <content src="Text/part0065.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_69" playOrder="69">
+      <navLabel>
+      <text>第五章 第二次布匿战争中后期（前210—前206）</text>
+      </navLabel>
+      <content src="Text/part0066.xhtml"/>
+        <navPoint id="np_70" playOrder="70">
+        <navLabel>
+        <text>第五次战役：维克拉战役</text>
+        </navLabel>
+        <content src="Text/part0067.xhtml"/>
+        </navPoint>
+        <navPoint id="np_71" playOrder="71">
+        <navLabel>
+        <text>第六次战役：梅陶罗战役</text>
+        </navLabel>
+        <content src="Text/part0068.xhtml"/>
+        </navPoint>
+        <navPoint id="np_72" playOrder="72">
+        <navLabel>
+        <text>第七次战役：伊利帕战役</text>
+        </navLabel>
+        <content src="Text/part0069.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_73" playOrder="73">
+      <navLabel>
+      <text>第六章 第二次布匿战争后期（前205—前201）</text>
+      </navLabel>
+      <content src="Text/part0070.xhtml"/>
+        <navPoint id="np_74" playOrder="74">
+        <navLabel>
+        <text>第八次战役——扎马会</text>
+        </navLabel>
+        <content src="Text/part0071.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_75" playOrder="75">
+      <navLabel>
+      <text>第七章 布匿战争以后（前200—前183）</text>
+      </navLabel>
+      <content src="Text/part0072.xhtml"/>
+        <navPoint id="np_76" playOrder="76">
+        <navLabel>
+        <text>希腊化诸王国</text>
+        </navLabel>
+        <content src="Text/part0073.xhtml"/>
+        </navPoint>
+        <navPoint id="np_77" playOrder="77">
+        <navLabel>
+        <text>审判西庇阿</text>
+        </navLabel>
+        <content src="Text/part0074.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_78" playOrder="78">
+      <navLabel>
+      <text>第八章 马其顿衰亡（前179—前167）</text>
+      </navLabel>
+      <content src="Text/part0075.xhtml"/>
+      </navPoint>
+      <navPoint id="np_79" playOrder="79">
+      <navLabel>
+      <text>第九章 迦太基衰亡（前149—前146）</text>
+      </navLabel>
+      <content src="Text/part0076.xhtml"/>
+        <navPoint id="np_80" playOrder="80">
+        <navLabel>
+        <text>迦太基沦陷</text>
+        </navLabel>
+        <content src="Text/part0077.xhtml"/>
+        </navPoint>
+        <navPoint id="np_81" playOrder="81">
+        <navLabel>
+        <text>“我们的海”</text>
+        </navLabel>
+        <content src="Text/part0078.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_82" playOrder="82">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0079.xhtml"/>
+      </navPoint>
+      <navPoint id="np_83" playOrder="83">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0080.xhtml"/>
+      </navPoint>
+      <navPoint id="np_84" playOrder="84">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0081.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_85" playOrder="85">
+    <navLabel>
+    <text>罗马人的故事03：胜者的迷思</text>
+    </navLabel>
+    <content src="Text/part0082.xhtml"/>
+      <navPoint id="np_86" playOrder="86">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0083.xhtml"/>
+      </navPoint>
+      <navPoint id="np_87" playOrder="87">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0084.xhtml"/>
+      </navPoint>
+      <navPoint id="np_88" playOrder="88">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0085.xhtml"/>
+      </navPoint>
+      <navPoint id="np_89" playOrder="89">
+      <navLabel>
+      <text>序</text>
+      </navLabel>
+      <content src="Text/part0086.xhtml"/>
+      </navPoint>
+      <navPoint id="np_90" playOrder="90">
+      <navLabel>
+      <text>第一章 格拉古兄弟时代（前133—前120）</text>
+      </navLabel>
+      <content src="Text/part0087.xhtml"/>
+      </navPoint>
+      <navPoint id="np_91" playOrder="91">
+      <navLabel>
+      <text>第二章 马略与苏拉时代（前120—前78）</text>
+      </navLabel>
+      <content src="Text/part0088.xhtml"/>
+      </navPoint>
+      <navPoint id="np_92" playOrder="92">
+      <navLabel>
+      <text>第三章 庞培时代（前78—前63）</text>
+      </navLabel>
+      <content src="Text/part0089.xhtml"/>
+      </navPoint>
+      <navPoint id="np_93" playOrder="93">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0090.xhtml"/>
+      </navPoint>
+      <navPoint id="np_94" playOrder="94">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0091.xhtml"/>
+      </navPoint>
+      <navPoint id="np_95" playOrder="95">
+      <navLabel>
+      <text>后世的历史书籍和研究著作</text>
+      </navLabel>
+      <content src="Text/part0092.xhtml"/>
+      </navPoint>
+      <navPoint id="np_96" playOrder="96">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0093.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_97" playOrder="97">
+    <navLabel>
+    <text>罗马人的故事04：恺撒时代（上）</text>
+    </navLabel>
+    <content src="Text/part0094.xhtml"/>
+      <navPoint id="np_98" playOrder="98">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0095.xhtml"/>
+      </navPoint>
+      <navPoint id="np_99" playOrder="99">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0096.xhtml"/>
+      </navPoint>
+      <navPoint id="np_100" playOrder="100">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0097.xhtml"/>
+      </navPoint>
+      <navPoint id="np_101" playOrder="101">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0098.xhtml"/>
+      </navPoint>
+      <navPoint id="np_102" playOrder="102">
+      <navLabel>
+      <text>序</text>
+      </navLabel>
+      <content src="Text/part0099.xhtml"/>
+      </navPoint>
+      <navPoint id="np_103" playOrder="103">
+      <navLabel>
+      <text>第一章 幼年时期（前100—前94，恺撒6岁之前）</text>
+      </navLabel>
+      <content src="Text/part0100.xhtml"/>
+        <navPoint id="np_104" playOrder="104">
+        <navLabel>
+        <text>恺撒的出生地</text>
+        </navLabel>
+        <content src="Text/part0100.xhtml#sigil_toc_id_1"/>
+        </navPoint>
+        <navPoint id="np_105" playOrder="105">
+        <navLabel>
+        <text>环境</text>
+        </navLabel>
+        <content src="Text/part0101.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_106" playOrder="106">
+      <navLabel>
+      <text>第二章 少年时期（前93—前84，恺撒7岁至16岁）</text>
+      </navLabel>
+      <content src="Text/part0102.xhtml"/>
+        <navPoint id="np_107" playOrder="107">
+        <navLabel>
+        <text>家庭教师</text>
+        </navLabel>
+        <content src="Text/part0102.xhtml#sigil_toc_id_2"/>
+        </navPoint>
+        <navPoint id="np_108" playOrder="108">
+        <navLabel>
+        <text>体育</text>
+        </navLabel>
+        <content src="Text/part0103.xhtml"/>
+        </navPoint>
+        <navPoint id="np_109" playOrder="109">
+        <navLabel>
+        <text>潜移默化</text>
+        </navLabel>
+        <content src="Text/part0104.xhtml"/>
+        </navPoint>
+        <navPoint id="np_110" playOrder="110">
+        <navLabel>
+        <text>结婚</text>
+        </navLabel>
+        <content src="Text/part0105.xhtml"/>
+        </navPoint>
+        <navPoint id="np_111" playOrder="111">
+        <navLabel>
+        <text>成人礼</text>
+        </navLabel>
+        <content src="Text/part0106.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_112" playOrder="112">
+      <navLabel>
+      <text>第三章 青年前期（前83—前70，恺撒17岁至30岁）</text>
+      </navLabel>
+      <content src="Text/part0107.xhtml"/>
+        <navPoint id="np_113" playOrder="113">
+        <navLabel>
+        <text>独裁者苏拉</text>
+        </navLabel>
+        <content src="Text/part0107.xhtml#sigil_toc_id_3"/>
+        </navPoint>
+        <navPoint id="np_114" playOrder="114">
+        <navLabel>
+        <text>逃亡之旅</text>
+        </navLabel>
+        <content src="Text/part0108.xhtml"/>
+        </navPoint>
+        <navPoint id="np_115" playOrder="115">
+        <navLabel>
+        <text>回到国内</text>
+        </navLabel>
+        <content src="Text/part0109.xhtml"/>
+        </navPoint>
+        <navPoint id="np_116" playOrder="116">
+        <navLabel>
+        <text>开设律师事务所</text>
+        </navLabel>
+        <content src="Text/part0110.xhtml"/>
+        </navPoint>
+        <navPoint id="np_117" playOrder="117">
+        <navLabel>
+        <text>远走国外</text>
+        </navLabel>
+        <content src="Text/part0111.xhtml"/>
+        </navPoint>
+        <navPoint id="np_118" playOrder="118">
+        <navLabel>
+        <text>海盗</text>
+        </navLabel>
+        <content src="Text/part0112.xhtml"/>
+        </navPoint>
+        <navPoint id="np_119" playOrder="119">
+        <navLabel>
+        <text>留学</text>
+        </navLabel>
+        <content src="Text/part0113.xhtml"/>
+        </navPoint>
+        <navPoint id="np_120" playOrder="120">
+        <navLabel>
+        <text>回到国内</text>
+        </navLabel>
+        <content src="Text/part0114.xhtml"/>
+        </navPoint>
+        <navPoint id="np_121" playOrder="121">
+        <navLabel>
+        <text>庞培和克拉苏</text>
+        </navLabel>
+        <content src="Text/part0115.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_122" playOrder="122">
+      <navLabel>
+      <text>第四章 青年后期（前69—前61，恺撒31岁至39岁）</text>
+      </navLabel>
+      <content src="Text/part0116.xhtml"/>
+        <navPoint id="np_123" playOrder="123">
+        <navLabel>
+        <text>起跑线</text>
+        </navLabel>
+        <content src="Text/part0116.xhtml#sigil_toc_id_4"/>
+        </navPoint>
+        <navPoint id="np_124" playOrder="124">
+        <navLabel>
+        <text>暗示</text>
+        </navLabel>
+        <content src="Text/part0117.xhtml"/>
+        </navPoint>
+        <navPoint id="np_125" playOrder="125">
+        <navLabel>
+        <text>庞培崛起</text>
+        </navLabel>
+        <content src="Text/part0118.xhtml"/>
+        </navPoint>
+        <navPoint id="np_126" playOrder="126">
+        <navLabel>
+        <text>出任按察官</text>
+        </navLabel>
+        <content src="Text/part0119.xhtml"/>
+        </navPoint>
+        <navPoint id="np_127" playOrder="127">
+        <navLabel>
+        <text>37岁，开始发力</text>
+        </navLabel>
+        <content src="Text/part0120.xhtml"/>
+        </navPoint>
+        <navPoint id="np_128" playOrder="128">
+        <navLabel>
+        <text>大祭司</text>
+        </navLabel>
+        <content src="Text/part0121.xhtml"/>
+        </navPoint>
+        <navPoint id="np_129" playOrder="129">
+        <navLabel>
+        <text>反元老院派第一步</text>
+        </navLabel>
+        <content src="Text/part0122.xhtml"/>
+        </navPoint>
+        <navPoint id="np_130" playOrder="130">
+        <navLabel>
+        <text>“喀提林阴谋”</text>
+        </navLabel>
+        <content src="Text/part0123.xhtml"/>
+        </navPoint>
+        <navPoint id="np_131" playOrder="131">
+        <navLabel>
+        <text>“伟大的庞培”</text>
+        </navLabel>
+        <content src="Text/part0124.xhtml"/>
+        </navPoint>
+        <navPoint id="np_132" playOrder="132">
+        <navLabel>
+        <text>丑闻</text>
+        </navLabel>
+        <content src="Text/part0125.xhtml"/>
+        </navPoint>
+        <navPoint id="np_133" playOrder="133">
+        <navLabel>
+        <text>恺撒和女人</text>
+        </navLabel>
+        <content src="Text/part0126.xhtml"/>
+        </navPoint>
+        <navPoint id="np_134" playOrder="134">
+        <navLabel>
+        <text>恺撒和金钱</text>
+        </navLabel>
+        <content src="Text/part0127.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_135" playOrder="135">
+      <navLabel>
+      <text>第五章 壮年前期（前60—前49年1月，恺撒40岁至50岁）</text>
+      </navLabel>
+      <content src="Text/part0128.xhtml"/>
+        <navPoint id="np_136" playOrder="136">
+        <navLabel>
+        <text>40岁，崛起</text>
+        </navLabel>
+        <content src="Text/part0128.xhtml#sigil_toc_id_5"/>
+        </navPoint>
+        <navPoint id="np_137" playOrder="137">
+        <navLabel>
+        <text>“三头政治”</text>
+        </navLabel>
+        <content src="Text/part0129.xhtml"/>
+        </navPoint>
+        <navPoint id="np_138" playOrder="138">
+        <navLabel>
+        <text>就任执政官</text>
+        </navLabel>
+        <content src="Text/part0130.xhtml"/>
+        </navPoint>
+        <navPoint id="np_139" playOrder="139">
+        <navLabel>
+        <text>《土地法》</text>
+        </navLabel>
+        <content src="Text/part0131.xhtml"/>
+        </navPoint>
+        <navPoint id="np_140" playOrder="140">
+        <navLabel>
+        <text>高卢行省总督</text>
+        </navLabel>
+        <content src="Text/part0132.xhtml"/>
+        </navPoint>
+        <navPoint id="np_141" playOrder="141">
+        <navLabel>
+        <text>亲信</text>
+        </navLabel>
+        <content src="Text/part0133.xhtml"/>
+        </navPoint>
+        <navPoint id="np_142" playOrder="142">
+        <navLabel>
+        <text>《高卢战记》</text>
+        </navLabel>
+        <content src="Text/part0134.xhtml"/>
+        </navPoint>
+        <navPoint id="np_143" playOrder="143">
+        <navLabel>
+        <text>高卢战争第一年（公元前58年，恺撒42岁）</text>
+        </navLabel>
+        <content src="Text/part0135.xhtml"/>
+        </navPoint>
+        <navPoint id="np_144" playOrder="144">
+        <navLabel>
+        <text>高卢战争第二年（公元前57年，恺撒43岁）</text>
+        </navLabel>
+        <content src="Text/part0136.xhtml"/>
+        </navPoint>
+        <navPoint id="np_145" playOrder="145">
+        <navLabel>
+        <text>高卢战争第三年（公元前56年，恺撒44岁）</text>
+        </navLabel>
+        <content src="Text/part0137.xhtml"/>
+        </navPoint>
+        <navPoint id="np_146" playOrder="146">
+        <navLabel>
+        <text>高卢战争第四年（公元前55年，恺撒45岁）</text>
+        </navLabel>
+        <content src="Text/part0138.xhtml"/>
+        </navPoint>
+        <navPoint id="np_147" playOrder="147">
+        <navLabel>
+        <text>高卢战争第五年（公元前54年，恺撒46岁）</text>
+        </navLabel>
+        <content src="Text/part0139.xhtml"/>
+        </navPoint>
+        <navPoint id="np_148" playOrder="148">
+        <navLabel>
+        <text>高卢战争第六年（公元前53年，恺撒47岁）</text>
+        </navLabel>
+        <content src="Text/part0140.xhtml"/>
+        </navPoint>
+        <navPoint id="np_149" playOrder="149">
+        <navLabel>
+        <text>高卢战争第七年（公元前52年，恺撒48岁）</text>
+        </navLabel>
+        <content src="Text/part0141.xhtml"/>
+        </navPoint>
+        <navPoint id="np_150" playOrder="150">
+        <navLabel>
+        <text>高卢战争第八年（公元前51年，恺撒49岁）</text>
+        </navLabel>
+        <content src="Text/part0142.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_151" playOrder="151">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0143.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_152" playOrder="152">
+    <navLabel>
+    <text>罗马人的故事05：凯撒时代（下）</text>
+    </navLabel>
+    <content src="Text/part0144.xhtml"/>
+      <navPoint id="np_153" playOrder="153">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0145.xhtml"/>
+      </navPoint>
+      <navPoint id="np_154" playOrder="154">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0146.xhtml"/>
+      </navPoint>
+      <navPoint id="np_155" playOrder="155">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0147.xhtml"/>
+      </navPoint>
+      <navPoint id="np_156" playOrder="156">
+      <navLabel>
+      <text>铜币故事</text>
+      </navLabel>
+      <content src="Text/part0148.xhtml"/>
+      </navPoint>
+      <navPoint id="np_157" playOrder="157">
+      <navLabel>
+      <text>序</text>
+      </navLabel>
+      <content src="Text/part0149.xhtml"/>
+      </navPoint>
+      <navPoint id="np_158" playOrder="158">
+      <navLabel>
+      <text>第一章 壮年后期（前49年1月—前44年3月，恺撒50岁至55岁）</text>
+      </navLabel>
+      <content src="Text/part0150.xhtml"/>
+        <navPoint id="np_159" playOrder="159">
+        <navLabel>
+        <text>渡过卢比孔河后</text>
+        </navLabel>
+        <content src="Text/part0150.xhtml#sigil_toc_id_3"/>
+        </navPoint>
+        <navPoint id="np_160" playOrder="160">
+        <navLabel>
+        <text>庞培逃离首都罗马</text>
+        </navLabel>
+        <content src="Text/part0151.xhtml"/>
+        </navPoint>
+        <navPoint id="np_161" playOrder="161">
+        <navLabel>
+        <text>科菲尼昂开城投降</text>
+        </navLabel>
+        <content src="Text/part0152.xhtml"/>
+        </navPoint>
+        <navPoint id="np_162" playOrder="162">
+        <navLabel>
+        <text>庞培放弃本国</text>
+        </navLabel>
+        <content src="Text/part0153.xhtml"/>
+        </navPoint>
+        <navPoint id="np_163" playOrder="163">
+        <navLabel>
+        <text>大战略</text>
+        </navLabel>
+        <content src="Text/part0154.xhtml"/>
+        </navPoint>
+        <navPoint id="np_164" playOrder="164">
+        <navLabel>
+        <text>西塞罗的对策</text>
+        </navLabel>
+        <content src="Text/part0155.xhtml"/>
+        </navPoint>
+        <navPoint id="np_165" playOrder="165">
+        <navLabel>
+        <text>首都罗马</text>
+        </navLabel>
+        <content src="Text/part0156.xhtml"/>
+        </navPoint>
+        <navPoint id="np_166" playOrder="166">
+        <navLabel>
+        <text>西进</text>
+        </navLabel>
+        <content src="Text/part0157.xhtml"/>
+        </navPoint>
+        <navPoint id="np_167" playOrder="167">
+        <navLabel>
+        <text>马赛战役</text>
+        </navLabel>
+        <content src="Text/part0158.xhtml"/>
+        </navPoint>
+        <navPoint id="np_168" playOrder="168">
+        <navLabel>
+        <text>西班牙战争</text>
+        </navLabel>
+        <content src="Text/part0159.xhtml"/>
+        </navPoint>
+        <navPoint id="np_169" playOrder="169">
+        <navLabel>
+        <text>逆转</text>
+        </navLabel>
+        <content src="Text/part0160.xhtml"/>
+        </navPoint>
+        <navPoint id="np_170" playOrder="170">
+        <navLabel>
+        <text>投降</text>
+        </navLabel>
+        <content src="Text/part0161.xhtml"/>
+        </navPoint>
+        <navPoint id="np_171" playOrder="171">
+        <navLabel>
+        <text>罢战</text>
+        </navLabel>
+        <content src="Text/part0162.xhtml"/>
+        </navPoint>
+        <navPoint id="np_172" playOrder="172">
+        <navLabel>
+        <text>北非战线</text>
+        </navLabel>
+        <content src="Text/part0163.xhtml"/>
+        </navPoint>
+        <navPoint id="np_173" playOrder="173">
+        <navLabel>
+        <text>恺撒出任执政官</text>
+        </navLabel>
+        <content src="Text/part0164.xhtml"/>
+        </navPoint>
+        <navPoint id="np_174" playOrder="174">
+        <navLabel>
+        <text>战斗力的比较</text>
+        </navLabel>
+        <content src="Text/part0165.xhtml"/>
+        </navPoint>
+        <navPoint id="np_175" playOrder="175">
+        <navLabel>
+        <text>进军希腊</text>
+        </navLabel>
+        <content src="Text/part0166.xhtml"/>
+        </navPoint>
+        <navPoint id="np_176" playOrder="176">
+        <navLabel>
+        <text>第二批军队终于来了</text>
+        </navLabel>
+        <content src="Text/part0167.xhtml"/>
+        </navPoint>
+        <navPoint id="np_177" playOrder="177">
+        <navLabel>
+        <text>会师</text>
+        </navLabel>
+        <content src="Text/part0168.xhtml"/>
+        </navPoint>
+        <navPoint id="np_178" playOrder="178">
+        <navLabel>
+        <text>都拉斯战役</text>
+        </navLabel>
+        <content src="Text/part0169.xhtml"/>
+        </navPoint>
+        <navPoint id="np_179" playOrder="179">
+        <navLabel>
+        <text>包围网</text>
+        </navLabel>
+        <content src="Text/part0170.xhtml"/>
+        </navPoint>
+        <navPoint id="np_180" playOrder="180">
+        <navLabel>
+        <text>激战</text>
+        </navLabel>
+        <content src="Text/part0171.xhtml"/>
+        </navPoint>
+        <navPoint id="np_181" playOrder="181">
+        <navLabel>
+        <text>撤退</text>
+        </navLabel>
+        <content src="Text/part0172.xhtml"/>
+        </navPoint>
+        <navPoint id="np_182" playOrder="182">
+        <navLabel>
+        <text>诱敌战</text>
+        </navLabel>
+        <content src="Text/part0173.xhtml"/>
+        </navPoint>
+        <navPoint id="np_183" playOrder="183">
+        <navLabel>
+        <text>走向决战</text>
+        </navLabel>
+        <content src="Text/part0174.xhtml"/>
+        </navPoint>
+        <navPoint id="np_184" playOrder="184">
+        <navLabel>
+        <text>法萨卢斯大决战</text>
+        </navLabel>
+        <content src="Text/part0175.xhtml"/>
+        </navPoint>
+        <navPoint id="np_185" playOrder="185">
+        <navLabel>
+        <text>公元前48年8月9日</text>
+        </navLabel>
+        <content src="Text/part0176.xhtml"/>
+        </navPoint>
+        <navPoint id="np_186" playOrder="186">
+        <navLabel>
+        <text>追击</text>
+        </navLabel>
+        <content src="Text/part0177.xhtml"/>
+        </navPoint>
+        <navPoint id="np_187" playOrder="187">
+        <navLabel>
+        <text>庞培之死</text>
+        </navLabel>
+        <content src="Text/part0178.xhtml"/>
+        </navPoint>
+        <navPoint id="np_188" playOrder="188">
+        <navLabel>
+        <text>克娄巴特拉</text>
+        </navLabel>
+        <content src="Text/part0179.xhtml"/>
+        </navPoint>
+        <navPoint id="np_189" playOrder="189">
+        <navLabel>
+        <text>亚历山大战役</text>
+        </navLabel>
+        <content src="Text/part0180.xhtml"/>
+        </navPoint>
+        <navPoint id="np_190" playOrder="190">
+        <navLabel>
+        <text>“我来，我见，我征服”</text>
+        </navLabel>
+        <content src="Text/part0181.xhtml"/>
+        </navPoint>
+        <navPoint id="np_191" playOrder="191">
+        <navLabel>
+        <text>恺撒和西塞罗</text>
+        </navLabel>
+        <content src="Text/part0182.xhtml"/>
+        </navPoint>
+        <navPoint id="np_192" playOrder="192">
+        <navLabel>
+        <text>政治家安东尼</text>
+        </navLabel>
+        <content src="Text/part0183.xhtml"/>
+        </navPoint>
+        <navPoint id="np_193" playOrder="193">
+        <navLabel>
+        <text>阿非利加战役</text>
+        </navLabel>
+        <content src="Text/part0184.xhtml"/>
+        </navPoint>
+        <navPoint id="np_194" playOrder="194">
+        <navLabel>
+        <text>塔普苏斯会战</text>
+        </navLabel>
+        <content src="Text/part0185.xhtml"/>
+        </navPoint>
+        <navPoint id="np_195" playOrder="195">
+        <navLabel>
+        <text>小加图</text>
+        </navLabel>
+        <content src="Text/part0186.xhtml"/>
+        </navPoint>
+        <navPoint id="np_196" playOrder="196">
+        <navLabel>
+        <text>凯旋仪式</text>
+        </navLabel>
+        <content src="Text/part0187.xhtml"/>
+        </navPoint>
+        <navPoint id="np_197" playOrder="197">
+        <navLabel>
+        <text>改造国家</text>
+        </navLabel>
+        <content src="Text/part0188.xhtml"/>
+        </navPoint>
+        <navPoint id="np_198" playOrder="198">
+        <navLabel>
+        <text>历法改革</text>
+        </navLabel>
+        <content src="Text/part0189.xhtml"/>
+        </navPoint>
+        <navPoint id="np_199" playOrder="199">
+        <navLabel>
+        <text>货币改革</text>
+        </navLabel>
+        <content src="Text/part0190.xhtml"/>
+        </navPoint>
+        <navPoint id="np_200" playOrder="200">
+        <navLabel>
+        <text>孟达会战</text>
+        </navLabel>
+        <content src="Text/part0191.xhtml"/>
+        </navPoint>
+        <navPoint id="np_201" playOrder="201">
+        <navLabel>
+        <text>遗嘱</text>
+        </navLabel>
+        <content src="Text/part0192.xhtml"/>
+        </navPoint>
+        <navPoint id="np_202" playOrder="202">
+        <navLabel>
+        <text>走向“帝制”</text>
+        </navLabel>
+        <content src="Text/part0193.xhtml"/>
+        </navPoint>
+        <navPoint id="np_203" playOrder="203">
+        <navLabel>
+        <text>公民权问题</text>
+        </navLabel>
+        <content src="Text/part0194.xhtml"/>
+        </navPoint>
+        <navPoint id="np_204" playOrder="204">
+        <navLabel>
+        <text>政治改革</text>
+        </navLabel>
+        <content src="Text/part0195.xhtml"/>
+        </navPoint>
+        <navPoint id="np_205" playOrder="205">
+        <navLabel>
+        <text>金融改革</text>
+        </navLabel>
+        <content src="Text/part0196.xhtml"/>
+        </navPoint>
+        <navPoint id="np_206" playOrder="206">
+        <navLabel>
+        <text>行政改革</text>
+        </navLabel>
+        <content src="Text/part0197.xhtml"/>
+        </navPoint>
+        <navPoint id="np_207" playOrder="207">
+        <navLabel>
+        <text>录用“解放奴隶”</text>
+        </navLabel>
+        <content src="Text/part0198.xhtml"/>
+        </navPoint>
+        <navPoint id="np_208" playOrder="208">
+        <navLabel>
+        <text>行省统治</text>
+        </navLabel>
+        <content src="Text/part0199.xhtml"/>
+        </navPoint>
+        <navPoint id="np_209" playOrder="209">
+        <navLabel>
+        <text>司法改革</text>
+        </navLabel>
+        <content src="Text/part0200.xhtml"/>
+        </navPoint>
+        <navPoint id="np_210" playOrder="210">
+        <navLabel>
+        <text>社会改革</text>
+        </navLabel>
+        <content src="Text/part0201.xhtml"/>
+        </navPoint>
+        <navPoint id="np_211" playOrder="211">
+        <navLabel>
+        <text>建设新罗马</text>
+        </navLabel>
+        <content src="Text/part0202.xhtml"/>
+        </navPoint>
+        <navPoint id="np_212" playOrder="212">
+        <navLabel>
+        <text>恺撒神殿</text>
+        </navLabel>
+        <content src="Text/part0203.xhtml"/>
+        </navPoint>
+        <navPoint id="np_213" playOrder="213">
+        <navLabel>
+        <text>教师和医生</text>
+        </navLabel>
+        <content src="Text/part0204.xhtml"/>
+        </navPoint>
+        <navPoint id="np_214" playOrder="214">
+        <navLabel>
+        <text>其他公共事业改革</text>
+        </navLabel>
+        <content src="Text/part0205.xhtml"/>
+        </navPoint>
+        <navPoint id="np_215" playOrder="215">
+        <navLabel>
+        <text>恺撒的特权</text>
+        </navLabel>
+        <content src="Text/part0206.xhtml"/>
+        </navPoint>
+        <navPoint id="np_216" playOrder="216">
+        <navLabel>
+        <text>不满的人们</text>
+        </navLabel>
+        <content src="Text/part0207.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_217" playOrder="217">
+      <navLabel>
+      <text>第二章 “3·15事件”（前44年3月15日—前42年10月）</text>
+      </navLabel>
+      <content src="Text/part0208.xhtml"/>
+        <navPoint id="np_218" playOrder="218">
+        <navLabel>
+        <text>3月15日</text>
+        </navLabel>
+        <content src="Text/part0209.xhtml"/>
+        </navPoint>
+        <navPoint id="np_219" playOrder="219">
+        <navLabel>
+        <text>3月16日</text>
+        </navLabel>
+        <content src="Text/part0210.xhtml"/>
+        </navPoint>
+        <navPoint id="np_220" playOrder="220">
+        <navLabel>
+        <text>公开遗嘱</text>
+        </navLabel>
+        <content src="Text/part0211.xhtml"/>
+        </navPoint>
+        <navPoint id="np_221" playOrder="221">
+        <navLabel>
+        <text>妥协</text>
+        </navLabel>
+        <content src="Text/part0212.xhtml"/>
+        </navPoint>
+        <navPoint id="np_222" playOrder="222">
+        <navLabel>
+        <text>火葬恺撒</text>
+        </navLabel>
+        <content src="Text/part0213.xhtml"/>
+        </navPoint>
+        <navPoint id="np_223" playOrder="223">
+        <navLabel>
+        <text>逃跑</text>
+        </navLabel>
+        <content src="Text/part0214.xhtml"/>
+        </navPoint>
+        <navPoint id="np_224" playOrder="224">
+        <navLabel>
+        <text>屋大维</text>
+        </navLabel>
+        <content src="Text/part0215.xhtml"/>
+        </navPoint>
+        <navPoint id="np_225" playOrder="225">
+        <navLabel>
+        <text>刺杀者</text>
+        </navLabel>
+        <content src="Text/part0216.xhtml"/>
+        </navPoint>
+        <navPoint id="np_226" playOrder="226">
+        <navLabel>
+        <text>逃往国外</text>
+        </navLabel>
+        <content src="Text/part0217.xhtml"/>
+        </navPoint>
+        <navPoint id="np_227" playOrder="227">
+        <navLabel>
+        <text>弹劾安东尼</text>
+        </navLabel>
+        <content src="Text/part0218.xhtml"/>
+        </navPoint>
+        <navPoint id="np_228" playOrder="228">
+        <navLabel>
+        <text>复仇</text>
+        </navLabel>
+        <content src="Text/part0219.xhtml"/>
+        </navPoint>
+        <navPoint id="np_229" playOrder="229">
+        <navLabel>
+        <text>“后三头政治”</text>
+        </navLabel>
+        <content src="Text/part0220.xhtml"/>
+        </navPoint>
+        <navPoint id="np_230" playOrder="230">
+        <navLabel>
+        <text>西塞罗之死</text>
+        </navLabel>
+        <content src="Text/part0221.xhtml"/>
+        </navPoint>
+        <navPoint id="np_231" playOrder="231">
+        <navLabel>
+        <text>“神君恺撒”</text>
+        </navLabel>
+        <content src="Text/part0222.xhtml"/>
+        </navPoint>
+        <navPoint id="np_232" playOrder="232">
+        <navLabel>
+        <text>布鲁图之死</text>
+        </navLabel>
+        <content src="Text/part0223.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_233" playOrder="233">
+      <navLabel>
+      <text>第三章 安东尼与克娄巴特拉结盟对付屋大维（前42—前30）</text>
+      </navLabel>
+      <content src="Text/part0224.xhtml"/>
+        <navPoint id="np_234" playOrder="234">
+        <navLabel>
+        <text>拔得头筹的安东尼</text>
+        </navLabel>
+        <content src="Text/part0225.xhtml"/>
+        </navPoint>
+        <navPoint id="np_235" playOrder="235">
+        <navLabel>
+        <text>克娄巴特拉</text>
+        </navLabel>
+        <content src="Text/part0226.xhtml"/>
+        </navPoint>
+        <navPoint id="np_236" playOrder="236">
+        <navLabel>
+        <text>《布林迪西协定》</text>
+        </navLabel>
+        <content src="Text/part0227.xhtml"/>
+        </navPoint>
+        <navPoint id="np_237" playOrder="237">
+        <navLabel>
+        <text>屋大维的恋爱</text>
+        </navLabel>
+        <content src="Text/part0228.xhtml"/>
+        </navPoint>
+        <navPoint id="np_238" playOrder="238">
+        <navLabel>
+        <text>安东尼与克娄巴特拉联姻</text>
+        </navLabel>
+        <content src="Text/part0229.xhtml"/>
+        </navPoint>
+        <navPoint id="np_239" playOrder="239">
+        <navLabel>
+        <text>远征帕提亚</text>
+        </navLabel>
+        <content src="Text/part0230.xhtml"/>
+        </navPoint>
+        <navPoint id="np_240" playOrder="240">
+        <navLabel>
+        <text>异国的凯旋仪式</text>
+        </navLabel>
+        <content src="Text/part0231.xhtml"/>
+        </navPoint>
+        <navPoint id="np_241" playOrder="241">
+        <navLabel>
+        <text>走向大决战</text>
+        </navLabel>
+        <content src="Text/part0232.xhtml"/>
+        </navPoint>
+        <navPoint id="np_242" playOrder="242">
+        <navLabel>
+        <text>大决战准备</text>
+        </navLabel>
+        <content src="Text/part0233.xhtml"/>
+        </navPoint>
+        <navPoint id="np_243" playOrder="243">
+        <navLabel>
+        <text>亚克兴角海战</text>
+        </navLabel>
+        <content src="Text/part0234.xhtml"/>
+        </navPoint>
+        <navPoint id="np_244" playOrder="244">
+        <navLabel>
+        <text>大决战落幕</text>
+        </navLabel>
+        <content src="Text/part0235.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_245" playOrder="245">
+      <navLabel>
+      <text>结语</text>
+      </navLabel>
+      <content src="Text/part0236.xhtml"/>
+      </navPoint>
+      <navPoint id="np_246" playOrder="246">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0237.xhtml"/>
+      </navPoint>
+      <navPoint id="np_247" playOrder="247">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0238.xhtml"/>
+      </navPoint>
+      <navPoint id="np_248" playOrder="248">
+      <navLabel>
+      <text>后世的历史书籍和研究著作</text>
+      </navLabel>
+      <content src="Text/part0239.xhtml"/>
+      </navPoint>
+      <navPoint id="np_249" playOrder="249">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0240.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_250" playOrder="250">
+    <navLabel>
+    <text>罗马人的故事06：罗马统治下的和平</text>
+    </navLabel>
+    <content src="Text/part0241.xhtml"/>
+      <navPoint id="np_251" playOrder="251">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0242.xhtml"/>
+      </navPoint>
+      <navPoint id="np_252" playOrder="252">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0243.xhtml"/>
+      </navPoint>
+      <navPoint id="np_253" playOrder="253">
+      <navLabel>
+      <text>铜币故事</text>
+      </navLabel>
+      <content src="Text/part0244.xhtml"/>
+      </navPoint>
+      <navPoint id="np_254" playOrder="254">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0245.xhtml"/>
+      </navPoint>
+      <navPoint id="np_255" playOrder="255">
+      <navLabel>
+      <text>致读者</text>
+      </navLabel>
+      <content src="Text/part0246.xhtml"/>
+      </navPoint>
+      <navPoint id="np_256" playOrder="256">
+      <navLabel>
+      <text>第一章 奥古斯都统治前期（公元前29—前19年，34—44岁）</text>
+      </navLabel>
+      <content src="Text/part0247.xhtml"/>
+        <navPoint id="np_257" playOrder="257">
+        <navLabel>
+        <text>年轻的最高统治者</text>
+        </navLabel>
+        <content src="Text/part0248.xhtml"/>
+        </navPoint>
+        <navPoint id="np_258" playOrder="258">
+        <navLabel>
+        <text>削减军备</text>
+        </navLabel>
+        <content src="Text/part0249.xhtml"/>
+        </navPoint>
+        <navPoint id="np_259" playOrder="259">
+        <navLabel>
+        <text>人口普查</text>
+        </navLabel>
+        <content src="Text/part0250.xhtml"/>
+        </navPoint>
+        <navPoint id="np_260" playOrder="260">
+        <navLabel>
+        <text>建造陵墓</text>
+        </navLabel>
+        <content src="Text/part0251.xhtml"/>
+        </navPoint>
+        <navPoint id="np_261" playOrder="261">
+        <navLabel>
+        <text>信息公开</text>
+        </navLabel>
+        <content src="Text/part0252.xhtml"/>
+        </navPoint>
+        <navPoint id="np_262" playOrder="262">
+        <navLabel>
+        <text>元老院的“裁员”</text>
+        </navLabel>
+        <content src="Text/part0253.xhtml"/>
+        </navPoint>
+        <navPoint id="np_263" playOrder="263">
+        <navLabel>
+        <text>恢复共和制宣言</text>
+        </navLabel>
+        <content src="Text/part0254.xhtml"/>
+        </navPoint>
+        <navPoint id="np_264" playOrder="264">
+        <navLabel>
+        <text>“奥古斯都”称号</text>
+        </navLabel>
+        <content src="Text/part0255.xhtml"/>
+        </navPoint>
+        <navPoint id="np_265" playOrder="265">
+        <navLabel>
+        <text>形象作战</text>
+        </navLabel>
+        <content src="Text/part0256.xhtml"/>
+        </navPoint>
+        <navPoint id="np_266" playOrder="266">
+        <navLabel>
+        <text>作家眼中的奥古斯都</text>
+        </navLabel>
+        <content src="Text/part0257.xhtml"/>
+        </navPoint>
+        <navPoint id="np_267" playOrder="267">
+        <navLabel>
+        <text>建立“内阁”</text>
+        </navLabel>
+        <content src="Text/part0258.xhtml"/>
+        </navPoint>
+        <navPoint id="np_268" playOrder="268">
+        <navLabel>
+        <text>行省统治的基本方针</text>
+        </navLabel>
+        <content src="Text/part0259.xhtml"/>
+        </navPoint>
+        <navPoint id="np_269" playOrder="269">
+        <navLabel>
+        <text>安全保障</text>
+        </navLabel>
+        <content src="Text/part0260.xhtml"/>
+        </navPoint>
+        <navPoint id="np_270" playOrder="270">
+        <navLabel>
+        <text>重整西方领地</text>
+        </navLabel>
+        <content src="Text/part0261.xhtml"/>
+        </navPoint>
+        <navPoint id="np_271" playOrder="271">
+        <navLabel>
+        <text>“国税局”的创立</text>
+        </navLabel>
+        <content src="Text/part0262.xhtml"/>
+        </navPoint>
+        <navPoint id="np_272" playOrder="272">
+        <navLabel>
+        <text>“幸运的阿拉伯人”</text>
+        </navLabel>
+        <content src="Text/part0263.xhtml"/>
+        </navPoint>
+        <navPoint id="np_273" playOrder="273">
+        <navLabel>
+        <text>护民官特权</text>
+        </navLabel>
+        <content src="Text/part0264.xhtml"/>
+        </navPoint>
+        <navPoint id="np_274" playOrder="274">
+        <navLabel>
+        <text>货币改革</text>
+        </navLabel>
+        <content src="Text/part0265.xhtml"/>
+        </navPoint>
+        <navPoint id="np_275" playOrder="275">
+        <navLabel>
+        <text>选举制度改革</text>
+        </navLabel>
+        <content src="Text/part0266.xhtml"/>
+        </navPoint>
+        <navPoint id="np_276" playOrder="276">
+        <navLabel>
+        <text>罗马时代的“通报侍从”</text>
+        </navLabel>
+        <content src="Text/part0267.xhtml"/>
+        </navPoint>
+        <navPoint id="np_277" playOrder="277">
+        <navLabel>
+        <text>对血缘的执着</text>
+        </navLabel>
+        <content src="Text/part0268.xhtml"/>
+        </navPoint>
+        <navPoint id="np_278" playOrder="278">
+        <navLabel>
+        <text>粮食安全保障体系</text>
+        </navLabel>
+        <content src="Text/part0269.xhtml"/>
+        </navPoint>
+        <navPoint id="np_279" playOrder="279">
+        <navLabel>
+        <text>重整东方领地</text>
+        </navLabel>
+        <content src="Text/part0270.xhtml"/>
+        </navPoint>
+        <navPoint id="np_280" playOrder="280">
+        <navLabel>
+        <text>犹太问题</text>
+        </navLabel>
+        <content src="Text/part0271.xhtml"/>
+        </navPoint>
+        <navPoint id="np_281" playOrder="281">
+        <navLabel>
+        <text>帕提亚问题</text>
+        </navLabel>
+        <content src="Text/part0272.xhtml"/>
+        </navPoint>
+        <navPoint id="np_282" playOrder="282">
+        <navLabel>
+        <text>埃及</text>
+        </navLabel>
+        <content src="Text/part0273.xhtml"/>
+        </navPoint>
+        <navPoint id="np_283" playOrder="283">
+        <navLabel>
+        <text>返回首都</text>
+        </navLabel>
+        <content src="Text/part0274.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_284" playOrder="284">
+      <navLabel>
+      <text>第二章 奥古斯都统治中期（公元前18—前6年，45—57岁）</text>
+      </navLabel>
+      <content src="Text/part0275.xhtml"/>
+        <navPoint id="np_285" playOrder="285">
+        <navLabel>
+        <text>“少子化对策”</text>
+        </navLabel>
+        <content src="Text/part0276.xhtml"/>
+        </navPoint>
+        <navPoint id="np_286" playOrder="286">
+        <navLabel>
+        <text>宗教</text>
+        </navLabel>
+        <content src="Text/part0277.xhtml"/>
+        </navPoint>
+        <navPoint id="np_287" playOrder="287">
+        <navLabel>
+        <text>阿尔卑斯</text>
+        </navLabel>
+        <content src="Text/part0278.xhtml"/>
+        </navPoint>
+        <navPoint id="np_288" playOrder="288">
+        <navLabel>
+        <text>多瑙河防线</text>
+        </navLabel>
+        <content src="Text/part0279.xhtml"/>
+        </navPoint>
+        <navPoint id="np_289" playOrder="289">
+        <navLabel>
+        <text>和平祭坛</text>
+        </navLabel>
+        <content src="Text/part0280.xhtml"/>
+        </navPoint>
+        <navPoint id="np_290" playOrder="290">
+        <navLabel>
+        <text>军事改革</text>
+        </navLabel>
+        <content src="Text/part0281.xhtml"/>
+        </navPoint>
+        <navPoint id="np_291" playOrder="291">
+        <navLabel>
+        <text>综合战略</text>
+        </navLabel>
+        <content src="Text/part0282.xhtml"/>
+        </navPoint>
+        <navPoint id="np_292" playOrder="292">
+        <navLabel>
+        <text>建立近卫军团</text>
+        </navLabel>
+        <content src="Text/part0283.xhtml"/>
+        </navPoint>
+        <navPoint id="np_293" playOrder="293">
+        <navLabel>
+        <text>税制改革</text>
+        </navLabel>
+        <content src="Text/part0284.xhtml"/>
+        </navPoint>
+        <navPoint id="np_294" playOrder="294">
+        <navLabel>
+        <text>阿格里帕</text>
+        </navLabel>
+        <content src="Text/part0285.xhtml"/>
+        </navPoint>
+        <navPoint id="np_295" playOrder="295">
+        <navLabel>
+        <text>梅塞纳斯</text>
+        </navLabel>
+        <content src="Text/part0286.xhtml"/>
+        </navPoint>
+        <navPoint id="np_296" playOrder="296">
+        <navLabel>
+        <text>日耳曼民族</text>
+        </navLabel>
+        <content src="Text/part0287.xhtml"/>
+        </navPoint>
+        <navPoint id="np_297" playOrder="297">
+        <navLabel>
+        <text>行政改革</text>
+        </navLabel>
+        <content src="Text/part0288.xhtml"/>
+        </navPoint>
+        <navPoint id="np_298" playOrder="298">
+        <navLabel>
+        <text>杜路苏斯之死</text>
+        </navLabel>
+        <content src="Text/part0289.xhtml"/>
+        </navPoint>
+        <navPoint id="np_299" playOrder="299">
+        <navLabel>
+        <text>提比略的引退</text>
+        </navLabel>
+        <content src="Text/part0290.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_300" playOrder="300">
+      <navLabel>
+      <text>第三章 奥古斯都统治后期（公元前5—公元14年，58—77岁）</text>
+      </navLabel>
+      <content src="Text/part0291.xhtml"/>
+        <navPoint id="np_301" playOrder="301">
+        <navLabel>
+        <text>祖父奥古斯都</text>
+        </navLabel>
+        <content src="Text/part0291.xhtml#sigil_toc_id_1"/>
+        </navPoint>
+        <navPoint id="np_302" playOrder="302">
+        <navLabel>
+        <text>女儿的丑闻</text>
+        </navLabel>
+        <content src="Text/part0292.xhtml"/>
+        </navPoint>
+        <navPoint id="np_303" playOrder="303">
+        <navLabel>
+        <text>“国父”</text>
+        </navLabel>
+        <content src="Text/part0293.xhtml"/>
+        </navPoint>
+        <navPoint id="np_304" playOrder="304">
+        <navLabel>
+        <text>东方问题</text>
+        </navLabel>
+        <content src="Text/part0294.xhtml"/>
+        </navPoint>
+        <navPoint id="np_305" playOrder="305">
+        <navLabel>
+        <text>提比略的回归</text>
+        </navLabel>
+        <content src="Text/part0295.xhtml"/>
+        </navPoint>
+        <navPoint id="np_306" playOrder="306">
+        <navLabel>
+        <text>叛乱</text>
+        </navLabel>
+        <content src="Text/part0296.xhtml"/>
+        </navPoint>
+        <navPoint id="np_307" playOrder="307">
+        <navLabel>
+        <text>家门不幸</text>
+        </navLabel>
+        <content src="Text/part0297.xhtml"/>
+        </navPoint>
+        <navPoint id="np_308" playOrder="308">
+        <navLabel>
+        <text>诗人奥维德</text>
+        </navLabel>
+        <content src="Text/part0298.xhtml"/>
+        </navPoint>
+        <navPoint id="np_309" playOrder="309">
+        <navLabel>
+        <text>“森林是日耳曼人的母亲”</text>
+        </navLabel>
+        <content src="Text/part0299.xhtml"/>
+        </navPoint>
+        <navPoint id="np_310" playOrder="310">
+        <navLabel>
+        <text>奥古斯都的离世</text>
+        </navLabel>
+        <content src="Text/part0300.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_311" playOrder="311">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0301.xhtml"/>
+      </navPoint>
+      <navPoint id="np_312" playOrder="312">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0302.xhtml"/>
+      </navPoint>
+      <navPoint id="np_313" playOrder="313">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0303.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_314" playOrder="314">
+    <navLabel>
+    <text>罗马人的故事07：臭名昭著的皇帝</text>
+    </navLabel>
+    <content src="Text/part0304.xhtml"/>
+      <navPoint id="np_315" playOrder="315">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0305.xhtml"/>
+      </navPoint>
+      <navPoint id="np_316" playOrder="316">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0306.xhtml"/>
+      </navPoint>
+      <navPoint id="np_317" playOrder="317">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0307.xhtml"/>
+      </navPoint>
+      <navPoint id="np_318" playOrder="318">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0308.xhtml"/>
+      </navPoint>
+      <navPoint id="np_319" playOrder="319">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0309.xhtml"/>
+      </navPoint>
+      <navPoint id="np_320" playOrder="320">
+      <navLabel>
+      <text>第一章 皇帝提比略（公元14年9月17日—37年3月16日在位）</text>
+      </navLabel>
+      <content src="Text/part0310.xhtml"/>
+        <navPoint id="np_321" playOrder="321">
+        <navLabel>
+        <text>卡普里岛</text>
+        </navLabel>
+        <content src="Text/part0311.xhtml"/>
+        </navPoint>
+        <navPoint id="np_322" playOrder="322">
+        <navLabel>
+        <text>皇帝继位</text>
+        </navLabel>
+        <content src="Text/part0312.xhtml"/>
+        </navPoint>
+        <navPoint id="np_323" playOrder="323">
+        <navLabel>
+        <text>军团哗变</text>
+        </navLabel>
+        <content src="Text/part0313.xhtml"/>
+        </navPoint>
+        <navPoint id="np_324" playOrder="324">
+        <navLabel>
+        <text>日耳曼尼库斯</text>
+        </navLabel>
+        <content src="Text/part0314.xhtml"/>
+        </navPoint>
+        <navPoint id="np_325" playOrder="325">
+        <navLabel>
+        <text>公共安全</text>
+        </navLabel>
+        <content src="Text/part0315.xhtml"/>
+        </navPoint>
+        <navPoint id="np_326" playOrder="326">
+        <navLabel>
+        <text>紧缩财政</text>
+        </navLabel>
+        <content src="Text/part0316.xhtml"/>
+        </navPoint>
+        <navPoint id="np_327" playOrder="327">
+        <navLabel>
+        <text>撤离日耳曼</text>
+        </navLabel>
+        <content src="Text/part0317.xhtml"/>
+        </navPoint>
+        <navPoint id="np_328" playOrder="328">
+        <navLabel>
+        <text>莱茵河防御体系</text>
+        </navLabel>
+        <content src="Text/part0318.xhtml"/>
+        </navPoint>
+        <navPoint id="np_329" playOrder="329">
+        <navLabel>
+        <text>东方问题</text>
+        </navLabel>
+        <content src="Text/part0319.xhtml"/>
+        </navPoint>
+        <navPoint id="np_330" playOrder="330">
+        <navLabel>
+        <text>日耳曼尼库斯的东方之行</text>
+        </navLabel>
+        <content src="Text/part0320.xhtml"/>
+        </navPoint>
+        <navPoint id="np_331" playOrder="331">
+        <navLabel>
+        <text>总督皮索</text>
+        </navLabel>
+        <content src="Text/part0321.xhtml"/>
+        </navPoint>
+        <navPoint id="np_332" playOrder="332">
+        <navLabel>
+        <text>多瑙河防御体系</text>
+        </navLabel>
+        <content src="Text/part0322.xhtml"/>
+        </navPoint>
+        <navPoint id="np_333" playOrder="333">
+        <navLabel>
+        <text>日耳曼尼库斯之死</text>
+        </navLabel>
+        <content src="Text/part0323.xhtml"/>
+        </navPoint>
+        <navPoint id="np_334" playOrder="334">
+        <navLabel>
+        <text>审判皮索</text>
+        </navLabel>
+        <content src="Text/part0324.xhtml"/>
+        </navPoint>
+        <navPoint id="np_335" playOrder="335">
+        <navLabel>
+        <text>阿格里皮娜</text>
+        </navLabel>
+        <content src="Text/part0325.xhtml"/>
+        </navPoint>
+        <navPoint id="np_336" playOrder="336">
+        <navLabel>
+        <text>沙漠游牧民族</text>
+        </navLabel>
+        <content src="Text/part0326.xhtml"/>
+        </navPoint>
+        <navPoint id="np_337" playOrder="337">
+        <navLabel>
+        <text>德鲁伊特教</text>
+        </navLabel>
+        <content src="Text/part0327.xhtml"/>
+        </navPoint>
+        <navPoint id="np_338" playOrder="338">
+        <navLabel>
+        <text>宗教观念</text>
+        </navLabel>
+        <content src="Text/part0328.xhtml"/>
+        </navPoint>
+        <navPoint id="np_339" playOrder="339">
+        <navLabel>
+        <text>灾害对策</text>
+        </navLabel>
+        <content src="Text/part0329.xhtml"/>
+        </navPoint>
+        <navPoint id="np_340" playOrder="340">
+        <navLabel>
+        <text>儿子之死</text>
+        </navLabel>
+        <content src="Text/part0330.xhtml"/>
+        </navPoint>
+        <navPoint id="np_341" playOrder="341">
+        <navLabel>
+        <text>安全防卫</text>
+        </navLabel>
+        <content src="Text/part0331.xhtml"/>
+        </navPoint>
+        <navPoint id="np_342" playOrder="342">
+        <navLabel>
+        <text>与家族的关系</text>
+        </navLabel>
+        <content src="Text/part0332.xhtml"/>
+        </navPoint>
+        <navPoint id="np_343" playOrder="343">
+        <navLabel>
+        <text>与元老院的关系</text>
+        </navLabel>
+        <content src="Text/part0333.xhtml"/>
+        </navPoint>
+        <navPoint id="np_344" playOrder="344">
+        <navLabel>
+        <text>隐居卡普里岛</text>
+        </navLabel>
+        <content src="Text/part0334.xhtml"/>
+        </navPoint>
+        <navPoint id="np_345" playOrder="345">
+        <navLabel>
+        <text>塞雅努斯</text>
+        </navLabel>
+        <content src="Text/part0335.xhtml"/>
+        </navPoint>
+        <navPoint id="np_346" playOrder="346">
+        <navLabel>
+        <text>肃清阿格里皮娜派系</text>
+        </navLabel>
+        <content src="Text/part0336.xhtml"/>
+        </navPoint>
+        <navPoint id="np_347" playOrder="347">
+        <navLabel>
+        <text>塞雅努斯倒台</text>
+        </navLabel>
+        <content src="Text/part0337.xhtml"/>
+        </navPoint>
+        <navPoint id="np_348" playOrder="348">
+        <navLabel>
+        <text>流言蜚语</text>
+        </navLabel>
+        <content src="Text/part0338.xhtml"/>
+        </navPoint>
+        <navPoint id="np_349" playOrder="349">
+        <navLabel>
+        <text>金融危机</text>
+        </navLabel>
+        <content src="Text/part0339.xhtml"/>
+        </navPoint>
+        <navPoint id="np_350" playOrder="350">
+        <navLabel>
+        <text>最后的日子</text>
+        </navLabel>
+        <content src="Text/part0340.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_351" playOrder="351">
+      <navLabel>
+      <text>第二章 皇帝卡利古拉（公元37年3月18日—41年1月24日在位）</text>
+      </navLabel>
+      <content src="Text/part0341.xhtml"/>
+        <navPoint id="np_352" playOrder="352">
+        <navLabel>
+        <text>年轻的新皇帝</text>
+        </navLabel>
+        <content src="Text/part0342.xhtml"/>
+        </navPoint>
+        <navPoint id="np_353" playOrder="353">
+        <navLabel>
+        <text>成长背景</text>
+        </navLabel>
+        <content src="Text/part0343.xhtml"/>
+        </navPoint>
+        <navPoint id="np_354" playOrder="354">
+        <navLabel>
+        <text>统治之初</text>
+        </navLabel>
+        <content src="Text/part0344.xhtml"/>
+        </navPoint>
+        <navPoint id="np_355" playOrder="355">
+        <navLabel>
+        <text>大病</text>
+        </navLabel>
+        <content src="Text/part0345.xhtml"/>
+        </navPoint>
+        <navPoint id="np_356" playOrder="356">
+        <navLabel>
+        <text>神格化</text>
+        </navLabel>
+        <content src="Text/part0346.xhtml"/>
+        </navPoint>
+        <navPoint id="np_357" playOrder="357">
+        <navLabel>
+        <text>娱乐</text>
+        </navLabel>
+        <content src="Text/part0347.xhtml"/>
+        </navPoint>
+        <navPoint id="np_358" playOrder="358">
+        <navLabel>
+        <text>筹款</text>
+        </navLabel>
+        <content src="Text/part0348.xhtml"/>
+        </navPoint>
+        <navPoint id="np_359" playOrder="359">
+        <navLabel>
+        <text>前往高卢</text>
+        </navLabel>
+        <content src="Text/part0349.xhtml"/>
+        </navPoint>
+        <navPoint id="np_360" playOrder="360">
+        <navLabel>
+        <text>罗马人与犹太人</text>
+        </navLabel>
+        <content src="Text/part0350.xhtml"/>
+        </navPoint>
+        <navPoint id="np_361" playOrder="361">
+        <navLabel>
+        <text>希腊人与犹太人</text>
+        </navLabel>
+        <content src="Text/part0351.xhtml"/>
+        </navPoint>
+        <navPoint id="np_362" playOrder="362">
+        <navLabel>
+        <text>提比略与犹太人</text>
+        </navLabel>
+        <content src="Text/part0352.xhtml"/>
+        </navPoint>
+        <navPoint id="np_363" playOrder="363">
+        <navLabel>
+        <text>卡利古拉与犹太人</text>
+        </navLabel>
+        <content src="Text/part0353.xhtml"/>
+        </navPoint>
+        <navPoint id="np_364" playOrder="364">
+        <navLabel>
+        <text>实力对决</text>
+        </navLabel>
+        <content src="Text/part0354.xhtml"/>
+        </navPoint>
+        <navPoint id="np_365" playOrder="365">
+        <navLabel>
+        <text>反卡利古拉行动</text>
+        </navLabel>
+        <content src="Text/part0355.xhtml"/>
+        </navPoint>
+        <navPoint id="np_366" playOrder="366">
+        <navLabel>
+        <text>遇害</text>
+        </navLabel>
+        <content src="Text/part0356.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_367" playOrder="367">
+      <navLabel>
+      <text>第三章 皇帝克劳狄乌斯（公元41年1月24日—54年10月13日在位）</text>
+      </navLabel>
+      <content src="Text/part0357.xhtml"/>
+        <navPoint id="np_368" playOrder="368">
+        <navLabel>
+        <text>意外继位</text>
+        </navLabel>
+        <content src="Text/part0358.xhtml"/>
+        </navPoint>
+        <navPoint id="np_369" playOrder="369">
+        <navLabel>
+        <text>历史学家皇帝</text>
+        </navLabel>
+        <content src="Text/part0359.xhtml"/>
+        </navPoint>
+        <navPoint id="np_370" playOrder="370">
+        <navLabel>
+        <text>执政之初</text>
+        </navLabel>
+        <content src="Text/part0360.xhtml"/>
+        </navPoint>
+        <navPoint id="np_371" playOrder="371">
+        <navLabel>
+        <text>重树威望</text>
+        </navLabel>
+        <content src="Text/part0361.xhtml"/>
+        </navPoint>
+        <navPoint id="np_372" playOrder="372">
+        <navLabel>
+        <text>北非</text>
+        </navLabel>
+        <content src="Text/part0362.xhtml"/>
+        </navPoint>
+        <navPoint id="np_373" playOrder="373">
+        <navLabel>
+        <text>犹太问题</text>
+        </navLabel>
+        <content src="Text/part0363.xhtml"/>
+        </navPoint>
+        <navPoint id="np_374" playOrder="374">
+        <navLabel>
+        <text>远征不列颠</text>
+        </navLabel>
+        <content src="Text/part0364.xhtml"/>
+        </navPoint>
+        <navPoint id="np_375" playOrder="375">
+        <navLabel>
+        <text>秘书官体系</text>
+        </navLabel>
+        <content src="Text/part0365.xhtml"/>
+        </navPoint>
+        <navPoint id="np_376" playOrder="376">
+        <navLabel>
+        <text>皇后梅莎里娜</text>
+        </navLabel>
+        <content src="Text/part0366.xhtml"/>
+        </navPoint>
+        <navPoint id="np_377" playOrder="377">
+        <navLabel>
+        <text>人口普查</text>
+        </navLabel>
+        <content src="Text/part0367.xhtml"/>
+        </navPoint>
+        <navPoint id="np_378" playOrder="378">
+        <navLabel>
+        <text>邮政系统</text>
+        </navLabel>
+        <content src="Text/part0368.xhtml"/>
+        </navPoint>
+        <navPoint id="np_379" playOrder="379">
+        <navLabel>
+        <text>克劳狄乌斯港</text>
+        </navLabel>
+        <content src="Text/part0369.xhtml"/>
+        </navPoint>
+        <navPoint id="np_380" playOrder="380">
+        <navLabel>
+        <text>自取灭亡的梅莎里娜</text>
+        </navLabel>
+        <content src="Text/part0370.xhtml"/>
+        </navPoint>
+        <navPoint id="np_381" playOrder="381">
+        <navLabel>
+        <text>开放国门</text>
+        </navLabel>
+        <content src="Text/part0371.xhtml"/>
+        </navPoint>
+        <navPoint id="np_382" playOrder="382">
+        <navLabel>
+        <text>奴隶解放限制法</text>
+        </navLabel>
+        <content src="Text/part0372.xhtml"/>
+        </navPoint>
+        <navPoint id="np_383" playOrder="383">
+        <navLabel>
+        <text>小阿格里皮娜的野心</text>
+        </navLabel>
+        <content src="Text/part0373.xhtml"/>
+        </navPoint>
+        <navPoint id="np_384" playOrder="384">
+        <navLabel>
+        <text>哲学家塞内加</text>
+        </navLabel>
+        <content src="Text/part0374.xhtml"/>
+        </navPoint>
+        <navPoint id="np_385" playOrder="385">
+        <navLabel>
+        <text>尼禄出场</text>
+        </navLabel>
+        <content src="Text/part0375.xhtml"/>
+        </navPoint>
+        <navPoint id="np_386" playOrder="386">
+        <navLabel>
+        <text>晚年的克劳狄乌斯</text>
+        </navLabel>
+        <content src="Text/part0376.xhtml"/>
+        </navPoint>
+        <navPoint id="np_387" playOrder="387">
+        <navLabel>
+        <text>克劳狄乌斯逝世</text>
+        </navLabel>
+        <content src="Text/part0377.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_388" playOrder="388">
+      <navLabel>
+      <text>第四章 皇帝尼禄（公元54年10月13日—68年6月9日在位）</text>
+      </navLabel>
+      <content src="Text/part0378.xhtml"/>
+        <navPoint id="np_389" playOrder="389">
+        <navLabel>
+        <text>少年皇帝</text>
+        </navLabel>
+        <content src="Text/part0379.xhtml"/>
+        </navPoint>
+        <navPoint id="np_390" playOrder="390">
+        <navLabel>
+        <text>强大的帕提亚王国</text>
+        </navLabel>
+        <content src="Text/part0380.xhtml"/>
+        </navPoint>
+        <navPoint id="np_391" playOrder="391">
+        <navLabel>
+        <text>起用科尔布罗</text>
+        </navLabel>
+        <content src="Text/part0381.xhtml"/>
+        </navPoint>
+        <navPoint id="np_392" playOrder="392">
+        <navLabel>
+        <text>反抗母亲</text>
+        </navLabel>
+        <content src="Text/part0382.xhtml"/>
+        </navPoint>
+        <navPoint id="np_393" playOrder="393">
+        <navLabel>
+        <text>统治之初</text>
+        </navLabel>
+        <content src="Text/part0383.xhtml"/>
+        </navPoint>
+        <navPoint id="np_394" playOrder="394">
+        <navLabel>
+        <text>经济政策</text>
+        </navLabel>
+        <content src="Text/part0384.xhtml"/>
+        </navPoint>
+        <navPoint id="np_395" playOrder="395">
+        <navLabel>
+        <text>亚美尼亚战线</text>
+        </navLabel>
+        <content src="Text/part0385.xhtml"/>
+        </navPoint>
+        <navPoint id="np_396" playOrder="396">
+        <navLabel>
+        <text>攻占亚美尼亚首都</text>
+        </navLabel>
+        <content src="Text/part0386.xhtml"/>
+        </navPoint>
+        <navPoint id="np_397" playOrder="397">
+        <navLabel>
+        <text>弑母</text>
+        </navLabel>
+        <content src="Text/part0387.xhtml"/>
+        </navPoint>
+        <navPoint id="np_398" playOrder="398">
+        <navLabel>
+        <text>罗马奥林匹亚赛会</text>
+        </navLabel>
+        <content src="Text/part0388.xhtml"/>
+        </navPoint>
+        <navPoint id="np_399" playOrder="399">
+        <navLabel>
+        <text>不列颠问题</text>
+        </navLabel>
+        <content src="Text/part0389.xhtml"/>
+        </navPoint>
+        <navPoint id="np_400" playOrder="400">
+        <navLabel>
+        <text>亚美尼亚—帕提亚问题</text>
+        </navLabel>
+        <content src="Text/part0390.xhtml"/>
+        </navPoint>
+        <navPoint id="np_401" playOrder="401">
+        <navLabel>
+        <text>塞内加下台</text>
+        </navLabel>
+        <content src="Text/part0391.xhtml"/>
+        </navPoint>
+        <navPoint id="np_402" playOrder="402">
+        <navLabel>
+        <text>罗马军队的投降</text>
+        </navLabel>
+        <content src="Text/part0392.xhtml"/>
+        </navPoint>
+        <navPoint id="np_403" playOrder="403">
+        <navLabel>
+        <text>当时的罗马</text>
+        </navLabel>
+        <content src="Text/part0393.xhtml"/>
+        </navPoint>
+        <navPoint id="np_404" playOrder="404">
+        <navLabel>
+        <text>外交战</text>
+        </navLabel>
+        <content src="Text/part0394.xhtml"/>
+        </navPoint>
+        <navPoint id="np_405" playOrder="405">
+        <navLabel>
+        <text>亚美尼亚问题的解决</text>
+        </navLabel>
+        <content src="Text/part0395.xhtml"/>
+        </navPoint>
+        <navPoint id="np_406" playOrder="406">
+        <navLabel>
+        <text>歌手首演</text>
+        </navLabel>
+        <content src="Text/part0396.xhtml"/>
+        </navPoint>
+        <navPoint id="np_407" playOrder="407">
+        <navLabel>
+        <text>罗马大火</text>
+        </navLabel>
+        <content src="Text/part0397.xhtml"/>
+        </navPoint>
+        <navPoint id="np_408" playOrder="408">
+        <navLabel>
+        <text>罗马的重建</text>
+        </navLabel>
+        <content src="Text/part0398.xhtml"/>
+        </navPoint>
+        <navPoint id="np_409" playOrder="409">
+        <navLabel>
+        <text>黄金宫殿</text>
+        </navLabel>
+        <content src="Text/part0399.xhtml"/>
+        </navPoint>
+        <navPoint id="np_410" playOrder="410">
+        <navLabel>
+        <text>迫害基督教徒</text>
+        </navLabel>
+        <content src="Text/part0400.xhtml"/>
+        </navPoint>
+        <navPoint id="np_411" playOrder="411">
+        <navLabel>
+        <text>唱歌的皇帝</text>
+        </navLabel>
+        <content src="Text/part0401.xhtml"/>
+        </navPoint>
+        <navPoint id="np_412" playOrder="412">
+        <navLabel>
+        <text>皮索的阴谋</text>
+        </navLabel>
+        <content src="Text/part0402.xhtml"/>
+        </navPoint>
+        <navPoint id="np_413" playOrder="413">
+        <navLabel>
+        <text>青年将领</text>
+        </navLabel>
+        <content src="Text/part0403.xhtml"/>
+        </navPoint>
+        <navPoint id="np_414" playOrder="414">
+        <navLabel>
+        <text>希腊之旅</text>
+        </navLabel>
+        <content src="Text/part0404.xhtml"/>
+        </navPoint>
+        <navPoint id="np_415" playOrder="415">
+        <navLabel>
+        <text>军团长之死</text>
+        </navLabel>
+        <content src="Text/part0405.xhtml"/>
+        </navPoint>
+        <navPoint id="np_416" playOrder="416">
+        <navLabel>
+        <text>凯旋仪式</text>
+        </navLabel>
+        <content src="Text/part0406.xhtml"/>
+        </navPoint>
+        <navPoint id="np_417" playOrder="417">
+        <navLabel>
+        <text>忧国</text>
+        </navLabel>
+        <content src="Text/part0407.xhtml"/>
+        </navPoint>
+        <navPoint id="np_418" playOrder="418">
+        <navLabel>
+        <text>崛起</text>
+        </navLabel>
+        <content src="Text/part0408.xhtml"/>
+        </navPoint>
+        <navPoint id="np_419" playOrder="419">
+        <navLabel>
+        <text>国家公敌</text>
+        </navLabel>
+        <content src="Text/part0409.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_420" playOrder="420">
+      <navLabel>
+      <text>后记</text>
+      </navLabel>
+      <content src="Text/part0410.xhtml"/>
+      </navPoint>
+      <navPoint id="np_421" playOrder="421">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0411.xhtml"/>
+      </navPoint>
+      <navPoint id="np_422" playOrder="422">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0412.xhtml"/>
+      </navPoint>
+      <navPoint id="np_423" playOrder="423">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0413.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_424" playOrder="424">
+    <navLabel>
+    <text>罗马人的故事08：危机与克服</text>
+    </navLabel>
+    <content src="Text/part0414.xhtml"/>
+      <navPoint id="np_425" playOrder="425">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0415.xhtml"/>
+      </navPoint>
+      <navPoint id="np_426" playOrder="426">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0416.xhtml"/>
+      </navPoint>
+      <navPoint id="np_427" playOrder="427">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0417.xhtml"/>
+      </navPoint>
+      <navPoint id="np_428" playOrder="428">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0418.xhtml"/>
+      </navPoint>
+      <navPoint id="np_429" playOrder="429">
+      <navLabel>
+      <text>序言</text>
+      </navLabel>
+      <content src="Text/part0419.xhtml"/>
+      </navPoint>
+      <navPoint id="np_430" playOrder="430">
+      <navLabel>
+      <text>第一章 皇帝加尔巴（68年6月18日—69年1月15日在位）</text>
+      </navLabel>
+      <content src="Text/part0420.xhtml"/>
+        <navPoint id="np_431" playOrder="431">
+        <navLabel>
+        <text>尼禄的死给罗马人带来的问题</text>
+        </navLabel>
+        <content src="Text/part0421.xhtml"/>
+        </navPoint>
+        <navPoint id="np_432" playOrder="432">
+        <navLabel>
+        <text>掌握人心的政策</text>
+        </navLabel>
+        <content src="Text/part0422.xhtml"/>
+        </navPoint>
+        <navPoint id="np_433" playOrder="433">
+        <navLabel>
+        <text>副手人选</text>
+        </navLabel>
+        <content src="Text/part0423.xhtml"/>
+        </navPoint>
+        <navPoint id="np_434" playOrder="434">
+        <navLabel>
+        <text>维特里乌斯称帝</text>
+        </navLabel>
+        <content src="Text/part0424.xhtml"/>
+        </navPoint>
+        <navPoint id="np_435" playOrder="435">
+        <navLabel>
+        <text>加尔巴遇害</text>
+        </navLabel>
+        <content src="Text/part0425.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_436" playOrder="436">
+      <navLabel>
+      <text>第二章 皇帝奥托（69年1月15日—69年4月15日在位）</text>
+      </navLabel>
+      <content src="Text/part0426.xhtml"/>
+        <navPoint id="np_437" playOrder="437">
+        <navLabel>
+        <text>奥托其人</text>
+        </navLabel>
+        <content src="Text/part0427.xhtml"/>
+        </navPoint>
+        <navPoint id="np_438" playOrder="438">
+        <navLabel>
+        <text>莱茵河军团对多瑙河军团</text>
+        </navLabel>
+        <content src="Text/part0428.xhtml"/>
+        </navPoint>
+        <navPoint id="np_439" playOrder="439">
+        <navLabel>
+        <text>走向武力冲突</text>
+        </navLabel>
+        <content src="Text/part0429.xhtml"/>
+        </navPoint>
+        <navPoint id="np_440" playOrder="440">
+        <navLabel>
+        <text>决战波河</text>
+        </navLabel>
+        <content src="Text/part0430.xhtml"/>
+        </navPoint>
+        <navPoint id="np_441" playOrder="441">
+        <navLabel>
+        <text>第一次贝特里亚库姆战役</text>
+        </navLabel>
+        <content src="Text/part0431.xhtml"/>
+        </navPoint>
+        <navPoint id="np_442" playOrder="442">
+        <navLabel>
+        <text>奥托自杀</text>
+        </navLabel>
+        <content src="Text/part0432.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_443" playOrder="443">
+      <navLabel>
+      <text>第三章 皇帝维特里乌斯（69年4月16日—69年12月20日在位）</text>
+      </navLabel>
+      <content src="Text/part0433.xhtml"/>
+        <navPoint id="np_444" playOrder="444">
+        <navLabel>
+        <text>对败者的处置</text>
+        </navLabel>
+        <content src="Text/part0434.xhtml"/>
+        </navPoint>
+        <navPoint id="np_445" playOrder="445">
+        <navLabel>
+        <text>叙利亚总督穆奇阿努斯</text>
+        </navLabel>
+        <content src="Text/part0435.xhtml"/>
+        </navPoint>
+        <navPoint id="np_446" playOrder="446">
+        <navLabel>
+        <text>埃及长官亚历山德罗斯</text>
+        </navLabel>
+        <content src="Text/part0436.xhtml"/>
+        </navPoint>
+        <navPoint id="np_447" playOrder="447">
+        <navLabel>
+        <text>韦斯帕芗称帝</text>
+        </navLabel>
+        <content src="Text/part0437.xhtml"/>
+        </navPoint>
+        <navPoint id="np_448" playOrder="448">
+        <navLabel>
+        <text>意大利本土的情势</text>
+        </navLabel>
+        <content src="Text/part0438.xhtml"/>
+        </navPoint>
+        <navPoint id="np_449" playOrder="449">
+        <navLabel>
+        <text>帝国东方的情势</text>
+        </navLabel>
+        <content src="Text/part0439.xhtml"/>
+        </navPoint>
+        <navPoint id="np_450" playOrder="450">
+        <navLabel>
+        <text>多瑙河军团</text>
+        </navLabel>
+        <content src="Text/part0440.xhtml"/>
+        </navPoint>
+        <navPoint id="np_451" playOrder="451">
+        <navLabel>
+        <text>第二次贝特里亚库姆战役</text>
+        </navLabel>
+        <content src="Text/part0441.xhtml"/>
+        </navPoint>
+        <navPoint id="np_452" playOrder="452">
+        <navLabel>
+        <text>维特里乌斯遇害</text>
+        </navLabel>
+        <content src="Text/part0442.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_453" playOrder="453">
+      <navLabel>
+      <text>第四章 帝国的边境</text>
+      </navLabel>
+      <content src="Text/part0443.xhtml"/>
+        <navPoint id="np_454" playOrder="454">
+        <navLabel>
+        <text>行省兵的叛乱</text>
+        </navLabel>
+        <content src="Text/part0444.xhtml"/>
+        </navPoint>
+        <navPoint id="np_455" playOrder="455">
+        <navLabel>
+        <text>尤里乌斯·奇维里斯</text>
+        </navLabel>
+        <content src="Text/part0445.xhtml"/>
+        </navPoint>
+        <navPoint id="np_456" playOrder="456">
+        <navLabel>
+        <text>被围攻的罗马士兵</text>
+        </navLabel>
+        <content src="Text/part0446.xhtml"/>
+        </navPoint>
+        <navPoint id="np_457" playOrder="457">
+        <navLabel>
+        <text>高卢帝国</text>
+        </navLabel>
+        <content src="Text/part0447.xhtml"/>
+        </navPoint>
+        <navPoint id="np_458" playOrder="458">
+        <navLabel>
+        <text>罗马有史以来最大的耻辱</text>
+        </navLabel>
+        <content src="Text/part0448.xhtml"/>
+        </navPoint>
+        <navPoint id="np_459" playOrder="459">
+        <navLabel>
+        <text>反攻开始</text>
+        </navLabel>
+        <content src="Text/part0449.xhtml"/>
+        </navPoint>
+        <navPoint id="np_460" playOrder="460">
+        <navLabel>
+        <text>胜利与宽容</text>
+        </navLabel>
+        <content src="Text/part0450.xhtml"/>
+        </navPoint>
+        <navPoint id="np_461" playOrder="461">
+        <navLabel>
+        <text>莱茵河军团重组</text>
+        </navLabel>
+        <content src="Text/part0451.xhtml"/>
+        </navPoint>
+        <navPoint id="np_462" playOrder="462">
+        <navLabel>
+        <text>犹太问题</text>
+        </navLabel>
+        <content src="Text/part0452.xhtml"/>
+        </navPoint>
+        <navPoint id="np_463" playOrder="463">
+        <navLabel>
+        <text>叛乱爆发</text>
+        </navLabel>
+        <content src="Text/part0453.xhtml"/>
+        </navPoint>
+        <navPoint id="np_464" playOrder="464">
+        <navLabel>
+        <text>犹太人约瑟夫斯</text>
+        </navLabel>
+        <content src="Text/part0454.xhtml"/>
+        </navPoint>
+        <navPoint id="np_465" playOrder="465">
+        <navLabel>
+        <text>犹太战争</text>
+        </navLabel>
+        <content src="Text/part0455.xhtml"/>
+        </navPoint>
+        <navPoint id="np_466" playOrder="466">
+        <navLabel>
+        <text>预言</text>
+        </navLabel>
+        <content src="Text/part0456.xhtml"/>
+        </navPoint>
+        <navPoint id="np_467" playOrder="467">
+        <navLabel>
+        <text>战争中断</text>
+        </navLabel>
+        <content src="Text/part0457.xhtml"/>
+        </navPoint>
+        <navPoint id="np_468" playOrder="468">
+        <navLabel>
+        <text>战争重开</text>
+        </navLabel>
+        <content src="Text/part0458.xhtml"/>
+        </navPoint>
+        <navPoint id="np_469" playOrder="469">
+        <navLabel>
+        <text>耶路撒冷陷落</text>
+        </navLabel>
+        <content src="Text/part0459.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_470" playOrder="470">
+      <navLabel>
+      <text>第五章 皇帝韦斯帕芗（69年12月21日—79年6月24日在位）</text>
+      </navLabel>
+      <content src="Text/part0460.xhtml"/>
+        <navPoint id="np_471" playOrder="471">
+        <navLabel>
+        <text>前往罗马</text>
+        </navLabel>
+        <content src="Text/part0461.xhtml"/>
+        </navPoint>
+        <navPoint id="np_472" playOrder="472">
+        <navLabel>
+        <text>帝国的重建</text>
+        </navLabel>
+        <content src="Text/part0462.xhtml"/>
+        </navPoint>
+        <navPoint id="np_473" playOrder="473">
+        <navLabel>
+        <text>韦斯帕芗其人</text>
+        </navLabel>
+        <content src="Text/part0463.xhtml"/>
+        </navPoint>
+        <navPoint id="np_474" playOrder="474">
+        <navLabel>
+        <text>《皇帝法》</text>
+        </navLabel>
+        <content src="Text/part0464.xhtml"/>
+        </navPoint>
+        <navPoint id="np_475" playOrder="475">
+        <navLabel>
+        <text>继承人问题</text>
+        </navLabel>
+        <content src="Text/part0465.xhtml"/>
+        </navPoint>
+        <navPoint id="np_476" playOrder="476">
+        <navLabel>
+        <text>针对元老院的对策</text>
+        </navLabel>
+        <content src="Text/part0466.xhtml"/>
+        </navPoint>
+        <navPoint id="np_477" playOrder="477">
+        <navLabel>
+        <text>人才录用</text>
+        </navLabel>
+        <content src="Text/part0467.xhtml"/>
+        </navPoint>
+        <navPoint id="np_478" playOrder="478">
+        <navLabel>
+        <text>针对骑士阶级和平民的对策</text>
+        </navLabel>
+        <content src="Text/part0468.xhtml"/>
+        </navPoint>
+        <navPoint id="np_479" playOrder="479">
+        <navLabel>
+        <text>犹太公主</text>
+        </navLabel>
+        <content src="Text/part0469.xhtml"/>
+        </navPoint>
+        <navPoint id="np_480" playOrder="480">
+        <navLabel>
+        <text>圆形竞技场</text>
+        </navLabel>
+        <content src="Text/part0470.xhtml"/>
+        </navPoint>
+        <navPoint id="np_481" playOrder="481">
+        <navLabel>
+        <text>财政重建</text>
+        </navLabel>
+        <content src="Text/part0471.xhtml"/>
+        </navPoint>
+        <navPoint id="np_482" playOrder="482">
+        <navLabel>
+        <text>“面包与马戏”</text>
+        </navLabel>
+        <content src="Text/part0472.xhtml"/>
+        </navPoint>
+        <navPoint id="np_483" playOrder="483">
+        <navLabel>
+        <text>教育与医疗</text>
+        </navLabel>
+        <content src="Text/part0473.xhtml"/>
+        </navPoint>
+        <navPoint id="np_484" playOrder="484">
+        <navLabel>
+        <text>寻求财源</text>
+        </navLabel>
+        <content src="Text/part0474.xhtml"/>
+        </navPoint>
+        <navPoint id="np_485" playOrder="485">
+        <navLabel>
+        <text>韦斯帕芗之死</text>
+        </navLabel>
+        <content src="Text/part0475.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_486" playOrder="486">
+      <navLabel>
+      <text>第六章 皇帝提图斯（79年6月24日—81年9月13日在位）</text>
+      </navLabel>
+      <content src="Text/part0476.xhtml"/>
+        <navPoint id="np_487" playOrder="487">
+        <navLabel>
+        <text>庞贝</text>
+        </navLabel>
+        <content src="Text/part0477.xhtml"/>
+        </navPoint>
+        <navPoint id="np_488" playOrder="488">
+        <navLabel>
+        <text>现场证人</text>
+        </navLabel>
+        <content src="Text/part0478.xhtml"/>
+        </navPoint>
+        <navPoint id="np_489" playOrder="489">
+        <navLabel>
+        <text>阵前指挥</text>
+        </navLabel>
+        <content src="Text/part0479.xhtml"/>
+        </navPoint>
+        <navPoint id="np_490" playOrder="490">
+        <navLabel>
+        <text>提图斯之死</text>
+        </navLabel>
+        <content src="Text/part0480.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_491" playOrder="491">
+      <navLabel>
+      <text>第七章 皇帝图密善（81年9月14日—96年9月18日在位）</text>
+      </navLabel>
+      <content src="Text/part0481.xhtml"/>
+        <navPoint id="np_492" playOrder="492">
+        <navLabel>
+        <text>“记录抹杀刑”</text>
+        </navLabel>
+        <content src="Text/part0482.xhtml"/>
+        </navPoint>
+        <navPoint id="np_493" playOrder="493">
+        <navLabel>
+        <text>图密善其人</text>
+        </navLabel>
+        <content src="Text/part0483.xhtml"/>
+        </navPoint>
+        <navPoint id="np_494" playOrder="494">
+        <navLabel>
+        <text>何谓罗马皇帝</text>
+        </navLabel>
+        <content src="Text/part0484.xhtml"/>
+        </navPoint>
+        <navPoint id="np_495" playOrder="495">
+        <navLabel>
+        <text>公共事业（一）</text>
+        </navLabel>
+        <content src="Text/part0485.xhtml"/>
+        </navPoint>
+        <navPoint id="np_496" playOrder="496">
+        <navLabel>
+        <text>提高军饷</text>
+        </navLabel>
+        <content src="Text/part0486.xhtml"/>
+        </navPoint>
+        <navPoint id="np_497" playOrder="497">
+        <navLabel>
+        <text>日耳曼长城</text>
+        </navLabel>
+        <content src="Text/part0487.xhtml"/>
+        </navPoint>
+        <navPoint id="np_498" playOrder="498">
+        <navLabel>
+        <text>加利蒂人</text>
+        </navLabel>
+        <content src="Text/part0488.xhtml"/>
+        </navPoint>
+        <navPoint id="np_499" playOrder="499">
+        <navLabel>
+        <text>内阁</text>
+        </navLabel>
+        <content src="Text/part0489.xhtml"/>
+        </navPoint>
+        <navPoint id="np_500" playOrder="500">
+        <navLabel>
+        <text>司法</text>
+        </navLabel>
+        <content src="Text/part0490.xhtml"/>
+        </navPoint>
+        <navPoint id="np_501" playOrder="501">
+        <navLabel>
+        <text>地方自治</text>
+        </navLabel>
+        <content src="Text/part0491.xhtml"/>
+        </navPoint>
+        <navPoint id="np_502" playOrder="502">
+        <navLabel>
+        <text>公共事业（二）</text>
+        </navLabel>
+        <content src="Text/part0492.xhtml"/>
+        </navPoint>
+        <navPoint id="np_503" playOrder="503">
+        <navLabel>
+        <text>举办夜间竞赛</text>
+        </navLabel>
+        <content src="Text/part0493.xhtml"/>
+        </navPoint>
+        <navPoint id="np_504" playOrder="504">
+        <navLabel>
+        <text>不列颠</text>
+        </navLabel>
+        <content src="Text/part0494.xhtml"/>
+        </navPoint>
+        <navPoint id="np_505" playOrder="505">
+        <navLabel>
+        <text>达契亚战争</text>
+        </navLabel>
+        <content src="Text/part0495.xhtml"/>
+        </navPoint>
+        <navPoint id="np_506" playOrder="506">
+        <navLabel>
+        <text>反图密善的动向</text>
+        </navLabel>
+        <content src="Text/part0496.xhtml"/>
+        </navPoint>
+        <navPoint id="np_507" playOrder="507">
+        <navLabel>
+        <text>幸运女神</text>
+        </navLabel>
+        <content src="Text/part0497.xhtml"/>
+        </navPoint>
+        <navPoint id="np_508" playOrder="508">
+        <navLabel>
+        <text>和平协定</text>
+        </navLabel>
+        <content src="Text/part0498.xhtml"/>
+        </navPoint>
+        <navPoint id="np_509" playOrder="509">
+        <navLabel>
+        <text>测量仪</text>
+        </navLabel>
+        <content src="Text/part0499.xhtml"/>
+        </navPoint>
+        <navPoint id="np_510" playOrder="510">
+        <navLabel>
+        <text>教育课程</text>
+        </navLabel>
+        <content src="Text/part0500.xhtml"/>
+        </navPoint>
+        <navPoint id="np_511" playOrder="511">
+        <navLabel>
+        <text>恐怖政治</text>
+        </navLabel>
+        <content src="Text/part0501.xhtml"/>
+        </navPoint>
+        <navPoint id="np_512" playOrder="512">
+        <navLabel>
+        <text>“Delator”</text>
+        </navLabel>
+        <content src="Text/part0502.xhtml"/>
+        </navPoint>
+        <navPoint id="np_513" playOrder="513">
+        <navLabel>
+        <text>“终身财务官”</text>
+        </navLabel>
+        <content src="Text/part0503.xhtml"/>
+        </navPoint>
+        <navPoint id="np_514" playOrder="514">
+        <navLabel>
+        <text>暗杀</text>
+        </navLabel>
+        <content src="Text/part0504.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_515" playOrder="515">
+      <navLabel>
+      <text>第八章 皇帝涅尔瓦（96年9月19日—98年1月27日在位）</text>
+      </navLabel>
+      <content src="Text/part0505.xhtml"/>
+        <navPoint id="np_516" playOrder="516">
+        <navLabel>
+        <text>过渡政权</text>
+        </navLabel>
+        <content src="Text/part0506.xhtml"/>
+        </navPoint>
+        <navPoint id="np_517" playOrder="517">
+        <navLabel>
+        <text>图拉真登场</text>
+        </navLabel>
+        <content src="Text/part0507.xhtml"/>
+        </navPoint>
+        <navPoint id="np_518" playOrder="518">
+        <navLabel>
+        <text>罗马的人事</text>
+        </navLabel>
+        <content src="Text/part0508.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_519" playOrder="519">
+      <navLabel>
+      <text>附录：一位罗马诗人的生与死</text>
+      </navLabel>
+      <content src="Text/part0509.xhtml"/>
+      </navPoint>
+      <navPoint id="np_520" playOrder="520">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0510.xhtml"/>
+      </navPoint>
+      <navPoint id="np_521" playOrder="521">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0511.xhtml"/>
+      </navPoint>
+      <navPoint id="np_522" playOrder="522">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0512.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_523" playOrder="523">
+    <navLabel>
+    <text>罗马人的故事09：贤君的世纪</text>
+    </navLabel>
+    <content src="Text/part0513.xhtml"/>
+      <navPoint id="np_524" playOrder="524">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0514.xhtml"/>
+      </navPoint>
+      <navPoint id="np_525" playOrder="525">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0515.xhtml"/>
+      </navPoint>
+      <navPoint id="np_526" playOrder="526">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0516.xhtml"/>
+      </navPoint>
+      <navPoint id="np_527" playOrder="527">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0517.xhtml"/>
+      </navPoint>
+      <navPoint id="np_528" playOrder="528">
+      <navLabel>
+      <text>致读者</text>
+      </navLabel>
+      <content src="Text/part0518.xhtml"/>
+      </navPoint>
+      <navPoint id="np_529" playOrder="529">
+      <navLabel>
+      <text>第一章 皇帝图拉真（98年1月27日—117年8月9日在位）</text>
+      </navLabel>
+      <content src="Text/part0519.xhtml"/>
+        <navPoint id="np_530" playOrder="530">
+        <navLabel>
+        <text>通向皇位之路</text>
+        </navLabel>
+        <content src="Text/part0520.xhtml"/>
+        </navPoint>
+        <navPoint id="np_531" playOrder="531">
+        <navLabel>
+        <text>胸怀大志</text>
+        </navLabel>
+        <content src="Text/part0521.xhtml"/>
+        </navPoint>
+        <navPoint id="np_532" playOrder="532">
+        <navLabel>
+        <text>回到首都</text>
+        </navLabel>
+        <content src="Text/part0522.xhtml"/>
+        </navPoint>
+        <navPoint id="np_533" playOrder="533">
+        <navLabel>
+        <text>古代罗马的“君主论”</text>
+        </navLabel>
+        <content src="Text/part0523.xhtml"/>
+        </navPoint>
+        <navPoint id="np_534" playOrder="534">
+        <navLabel>
+        <text>解决空洞化的对策</text>
+        </navLabel>
+        <content src="Text/part0524.xhtml"/>
+        </navPoint>
+        <navPoint id="np_535" playOrder="535">
+        <navLabel>
+        <text>育英基金</text>
+        </navLabel>
+        <content src="Text/part0525.xhtml"/>
+        </navPoint>
+        <navPoint id="np_536" playOrder="536">
+        <navLabel>
+        <text>达契亚问题</text>
+        </navLabel>
+        <content src="Text/part0526.xhtml"/>
+        </navPoint>
+        <navPoint id="np_537" playOrder="537">
+        <navLabel>
+        <text>第一次达契亚战争</text>
+        </navLabel>
+        <content src="Text/part0527.xhtml"/>
+        </navPoint>
+        <navPoint id="np_538" playOrder="538">
+        <navLabel>
+        <text>建筑师阿波罗多洛斯</text>
+        </navLabel>
+        <content src="Text/part0528.xhtml"/>
+        </navPoint>
+        <navPoint id="np_539" playOrder="539">
+        <navLabel>
+        <text>图拉真大桥</text>
+        </navLabel>
+        <content src="Text/part0529.xhtml"/>
+        </navPoint>
+        <navPoint id="np_540" playOrder="540">
+        <navLabel>
+        <text>从黑海到红海</text>
+        </navLabel>
+        <content src="Text/part0530.xhtml"/>
+        </navPoint>
+        <navPoint id="np_541" playOrder="541">
+        <navLabel>
+        <text>第二次达契亚战争</text>
+        </navLabel>
+        <content src="Text/part0531.xhtml"/>
+        </navPoint>
+        <navPoint id="np_542" playOrder="542">
+        <navLabel>
+        <text>凯旋</text>
+        </navLabel>
+        <content src="Text/part0532.xhtml"/>
+        </navPoint>
+        <navPoint id="np_543" playOrder="543">
+        <navLabel>
+        <text>战后处理</text>
+        </navLabel>
+        <content src="Text/part0533.xhtml"/>
+        </navPoint>
+        <navPoint id="np_544" playOrder="544">
+        <navLabel>
+        <text>公共建筑事业</text>
+        </navLabel>
+        <content src="Text/part0534.xhtml"/>
+        </navPoint>
+        <navPoint id="np_545" playOrder="545">
+        <navLabel>
+        <text>行省治理</text>
+        </navLabel>
+        <content src="Text/part0535.xhtml"/>
+        </navPoint>
+        <navPoint id="np_546" playOrder="546">
+        <navLabel>
+        <text>小普林尼</text>
+        </navLabel>
+        <content src="Text/part0536.xhtml"/>
+        </navPoint>
+        <navPoint id="np_547" playOrder="547">
+        <navLabel>
+        <text>图拉真的私生活</text>
+        </navLabel>
+        <content src="Text/part0537.xhtml"/>
+        </navPoint>
+        <navPoint id="np_548" playOrder="548">
+        <navLabel>
+        <text>帕提亚问题</text>
+        </navLabel>
+        <content src="Text/part0538.xhtml"/>
+        </navPoint>
+        <navPoint id="np_549" playOrder="549">
+        <navLabel>
+        <text>远征</text>
+        </navLabel>
+        <content src="Text/part0539.xhtml"/>
+        </navPoint>
+        <navPoint id="np_550" playOrder="550">
+        <navLabel>
+        <text>去世</text>
+        </navLabel>
+        <content src="Text/part0540.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_551" playOrder="551">
+      <navLabel>
+      <text>第二章 皇帝哈德良（117年8月9日—138年7月10日在位）</text>
+      </navLabel>
+      <content src="Text/part0541.xhtml"/>
+        <navPoint id="np_552" playOrder="552">
+        <navLabel>
+        <text>少年时代</text>
+        </navLabel>
+        <content src="Text/part0542.xhtml"/>
+        </navPoint>
+        <navPoint id="np_553" playOrder="553">
+        <navLabel>
+        <text>青年时代</text>
+        </navLabel>
+        <content src="Text/part0543.xhtml"/>
+        </navPoint>
+        <navPoint id="np_554" playOrder="554">
+        <navLabel>
+        <text>迈向皇帝之路</text>
+        </navLabel>
+        <content src="Text/part0544.xhtml"/>
+        </navPoint>
+        <navPoint id="np_555" playOrder="555">
+        <navLabel>
+        <text>一个年长自己的女人</text>
+        </navLabel>
+        <content src="Text/part0545.xhtml"/>
+        </navPoint>
+        <navPoint id="np_556" playOrder="556">
+        <navLabel>
+        <text>登基之谜</text>
+        </navLabel>
+        <content src="Text/part0546.xhtml"/>
+        </navPoint>
+        <navPoint id="np_557" playOrder="557">
+        <navLabel>
+        <text>身为皇帝的哈德良</text>
+        </navLabel>
+        <content src="Text/part0547.xhtml"/>
+        </navPoint>
+        <navPoint id="np_558" playOrder="558">
+        <navLabel>
+        <text>肃清</text>
+        </navLabel>
+        <content src="Text/part0548.xhtml"/>
+        </navPoint>
+        <navPoint id="np_559" playOrder="559">
+        <navLabel>
+        <text>挽回失地</text>
+        </navLabel>
+        <content src="Text/part0549.xhtml"/>
+        </navPoint>
+        <navPoint id="np_560" playOrder="560">
+        <navLabel>
+        <text>哈德良的“旅行”</text>
+        </navLabel>
+        <content src="Text/part0550.xhtml"/>
+        </navPoint>
+        <navPoint id="np_561" playOrder="561">
+        <navLabel>
+        <text>莱茵河</text>
+        </navLabel>
+        <content src="Text/part0551.xhtml"/>
+        </navPoint>
+        <navPoint id="np_562" playOrder="562">
+        <navLabel>
+        <text>重建</text>
+        </navLabel>
+        <content src="Text/part0552.xhtml"/>
+        </navPoint>
+        <navPoint id="np_563" playOrder="563">
+        <navLabel>
+        <text>不列颠</text>
+        </navLabel>
+        <content src="Text/part0553.xhtml"/>
+        </navPoint>
+        <navPoint id="np_564" playOrder="564">
+        <navLabel>
+        <text>西班牙</text>
+        </navLabel>
+        <content src="Text/part0554.xhtml"/>
+        </navPoint>
+        <navPoint id="np_565" playOrder="565">
+        <navLabel>
+        <text>地中海</text>
+        </navLabel>
+        <content src="Text/part0555.xhtml"/>
+        </navPoint>
+        <navPoint id="np_566" playOrder="566">
+        <navLabel>
+        <text>东方</text>
+        </navLabel>
+        <content src="Text/part0556.xhtml"/>
+        </navPoint>
+        <navPoint id="np_567" playOrder="567">
+        <navLabel>
+        <text>雅典</text>
+        </navLabel>
+        <content src="Text/part0557.xhtml"/>
+        </navPoint>
+        <navPoint id="np_568" playOrder="568">
+        <navLabel>
+        <text>北非</text>
+        </navLabel>
+        <content src="Text/part0558.xhtml"/>
+        </navPoint>
+        <navPoint id="np_569" playOrder="569">
+        <navLabel>
+        <text>《罗马法大全》</text>
+        </navLabel>
+        <content src="Text/part0559.xhtml"/>
+        </navPoint>
+        <navPoint id="np_570" playOrder="570">
+        <navLabel>
+        <text>维纳斯神殿</text>
+        </navLabel>
+        <content src="Text/part0560.xhtml"/>
+        </navPoint>
+        <navPoint id="np_571" playOrder="571">
+        <navLabel>
+        <text>万神殿</text>
+        </navLabel>
+        <content src="Text/part0561.xhtml"/>
+        </navPoint>
+        <navPoint id="np_572" playOrder="572">
+        <navLabel>
+        <text>哈德良别墅</text>
+        </navLabel>
+        <content src="Text/part0562.xhtml"/>
+        </navPoint>
+        <navPoint id="np_573" playOrder="573">
+        <navLabel>
+        <text>再次“旅行”</text>
+        </navLabel>
+        <content src="Text/part0563.xhtml"/>
+        </navPoint>
+        <navPoint id="np_574" playOrder="574">
+        <navLabel>
+        <text>罗马军团</text>
+        </navLabel>
+        <content src="Text/part0564.xhtml"/>
+        </navPoint>
+        <navPoint id="np_575" playOrder="575">
+        <navLabel>
+        <text>埃及</text>
+        </navLabel>
+        <content src="Text/part0565.xhtml"/>
+        </navPoint>
+        <navPoint id="np_576" playOrder="576">
+        <navLabel>
+        <text>美少年</text>
+        </navLabel>
+        <content src="Text/part0566.xhtml"/>
+        </navPoint>
+        <navPoint id="np_577" playOrder="577">
+        <navLabel>
+        <text>犹太叛乱</text>
+        </navLabel>
+        <content src="Text/part0567.xhtml"/>
+        </navPoint>
+        <navPoint id="np_578" playOrder="578">
+        <navLabel>
+        <text>犹太人的大流散</text>
+        </navLabel>
+        <content src="Text/part0568.xhtml"/>
+        </navPoint>
+        <navPoint id="np_579" playOrder="579">
+        <navLabel>
+        <text>罗马人和犹太人</text>
+        </navLabel>
+        <content src="Text/part0569.xhtml"/>
+        </navPoint>
+        <navPoint id="np_580" playOrder="580">
+        <navLabel>
+        <text>晚年</text>
+        </navLabel>
+        <content src="Text/part0570.xhtml"/>
+        </navPoint>
+        <navPoint id="np_581" playOrder="581">
+        <navLabel>
+        <text>继承人问题</text>
+        </navLabel>
+        <content src="Text/part0571.xhtml"/>
+        </navPoint>
+        <navPoint id="np_582" playOrder="582">
+        <navLabel>
+        <text>迎来死亡</text>
+        </navLabel>
+        <content src="Text/part0572.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_583" playOrder="583">
+      <navLabel>
+      <text>第三章 皇帝安敦尼·庇护（138年7月10日—161年3月7日在位）</text>
+      </navLabel>
+      <content src="Text/part0573.xhtml"/>
+        <navPoint id="np_584" playOrder="584">
+        <navLabel>
+        <text>幸福的时代</text>
+        </navLabel>
+        <content src="Text/part0574.xhtml"/>
+        </navPoint>
+        <navPoint id="np_585" playOrder="585">
+        <navLabel>
+        <text>人格高尚的人</text>
+        </navLabel>
+        <content src="Text/part0575.xhtml"/>
+        </navPoint>
+        <navPoint id="np_586" playOrder="586">
+        <navLabel>
+        <text>马可·奥勒留</text>
+        </navLabel>
+        <content src="Text/part0576.xhtml"/>
+        </navPoint>
+        <navPoint id="np_587" playOrder="587">
+        <navLabel>
+        <text>“国父”</text>
+        </navLabel>
+        <content src="Text/part0577.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_588" playOrder="588">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0578.xhtml"/>
+      </navPoint>
+      <navPoint id="np_589" playOrder="589">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0579.xhtml"/>
+      </navPoint>
+      <navPoint id="np_590" playOrder="590">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0580.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_591" playOrder="591">
+    <navLabel>
+    <text>罗马人的故事10：条条大路通罗马</text>
+    </navLabel>
+    <content src="Text/part0581.xhtml"/>
+      <navPoint id="np_592" playOrder="592">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0582.xhtml"/>
+      </navPoint>
+      <navPoint id="np_593" playOrder="593">
+      <navLabel>
+      <text>引言</text>
+      </navLabel>
+      <content src="Text/part0583.xhtml"/>
+      </navPoint>
+      <navPoint id="np_594" playOrder="594">
+      <navLabel>
+      <text>文前彩插</text>
+      </navLabel>
+      <content src="Text/part0584.xhtml"/>
+      </navPoint>
+      <navPoint id="np_595" playOrder="595">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0585.xhtml"/>
+      </navPoint>
+      <navPoint id="np_596" playOrder="596">
+      <navLabel>
+      <text>铜币故事</text>
+      </navLabel>
+      <content src="Text/part0586.xhtml"/>
+      </navPoint>
+      <navPoint id="np_597" playOrder="597">
+      <navLabel>
+      <text>序</text>
+      </navLabel>
+      <content src="Text/part0587.xhtml"/>
+      </navPoint>
+      <navPoint id="np_598" playOrder="598">
+      <navLabel>
+      <text>第一章 硬件基础设施</text>
+      </navLabel>
+      <content src="Text/part0588.xhtml"/>
+        <navPoint id="np_599" playOrder="599">
+        <navLabel>
+        <text>道路</text>
+        </navLabel>
+        <content src="Text/part0589.xhtml"/>
+        </navPoint>
+        <navPoint id="np_600" playOrder="600">
+        <navLabel>
+        <text>桥梁</text>
+        </navLabel>
+        <content src="Text/part0590.xhtml"/>
+        </navPoint>
+        <navPoint id="np_601" playOrder="601">
+        <navLabel>
+        <text>使用罗马大道的人</text>
+        </navLabel>
+        <content src="Text/part0591.xhtml"/>
+        </navPoint>
+        <navPoint id="np_602" playOrder="602">
+        <navLabel>
+        <text>水道</text>
+        </navLabel>
+        <content src="Text/part0592.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_603" playOrder="603">
+      <navLabel>
+      <text>第二章 软件基础设施</text>
+      </navLabel>
+      <content src="Text/part0593.xhtml"/>
+        <navPoint id="np_604" playOrder="604">
+        <navLabel>
+        <text>医疗</text>
+        </navLabel>
+        <content src="Text/part0594.xhtml"/>
+        </navPoint>
+        <navPoint id="np_605" playOrder="605">
+        <navLabel>
+        <text>教育</text>
+        </navLabel>
+        <content src="Text/part0595.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_606" playOrder="606">
+      <navLabel>
+      <text>结语</text>
+      </navLabel>
+      <content src="Text/part0596.xhtml"/>
+      </navPoint>
+      <navPoint id="np_607" playOrder="607">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0597.xhtml"/>
+      </navPoint>
+      <navPoint id="np_608" playOrder="608">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0598.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_609" playOrder="609">
+    <navLabel>
+    <text>罗马人的故事11：结局的开始</text>
+    </navLabel>
+    <content src="Text/part0599.xhtml"/>
+      <navPoint id="np_610" playOrder="610">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0600.xhtml"/>
+      </navPoint>
+      <navPoint id="np_611" playOrder="611">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0601.xhtml"/>
+      </navPoint>
+      <navPoint id="np_612" playOrder="612">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0602.xhtml"/>
+      </navPoint>
+      <navPoint id="np_613" playOrder="613">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0603.xhtml"/>
+      </navPoint>
+      <navPoint id="np_614" playOrder="614">
+      <navLabel>
+      <text>第一章 皇帝马可·奥勒留（161—180年在位）</text>
+      </navLabel>
+      <content src="Text/part0604.xhtml"/>
+        <navPoint id="np_615" playOrder="615">
+        <navLabel>
+        <text>序言</text>
+        </navLabel>
+        <content src="Text/part0605.xhtml"/>
+        </navPoint>
+        <navPoint id="np_616" playOrder="616">
+        <navLabel>
+        <text>成长时代</text>
+        </navLabel>
+        <content src="Text/part0606.xhtml"/>
+        </navPoint>
+        <navPoint id="np_617" playOrder="617">
+        <navLabel>
+        <text>身世</text>
+        </navLabel>
+        <content src="Text/part0607.xhtml"/>
+        </navPoint>
+        <navPoint id="np_618" playOrder="618">
+        <navLabel>
+        <text>成长</text>
+        </navLabel>
+        <content src="Text/part0608.xhtml"/>
+        </navPoint>
+        <navPoint id="np_619" playOrder="619">
+        <navLabel>
+        <text>少年时代</text>
+        </navLabel>
+        <content src="Text/part0609.xhtml"/>
+        </navPoint>
+        <navPoint id="np_620" playOrder="620">
+        <navLabel>
+        <text>成人礼</text>
+        </navLabel>
+        <content src="Text/part0610.xhtml"/>
+        </navPoint>
+        <navPoint id="np_621" playOrder="621">
+        <navLabel>
+        <text>帝王教育</text>
+        </navLabel>
+        <content src="Text/part0611.xhtml"/>
+        </navPoint>
+        <navPoint id="np_622" playOrder="622">
+        <navLabel>
+        <text>罗马人的哲学</text>
+        </navLabel>
+        <content src="Text/part0612.xhtml"/>
+        </navPoint>
+        <navPoint id="np_623" playOrder="623">
+        <navLabel>
+        <text>帝国的安全保障史</text>
+        </navLabel>
+        <content src="Text/part0613.xhtml"/>
+        </navPoint>
+        <navPoint id="np_624" playOrder="624">
+        <navLabel>
+        <text>下任皇帝马可</text>
+        </navLabel>
+        <content src="Text/part0614.xhtml"/>
+        </navPoint>
+        <navPoint id="np_625" playOrder="625">
+        <navLabel>
+        <text>罗马人的一天</text>
+        </navLabel>
+        <content src="Text/part0615.xhtml"/>
+        </navPoint>
+        <navPoint id="np_626" playOrder="626">
+        <navLabel>
+        <text>教师弗龙托</text>
+        </navLabel>
+        <content src="Text/part0616.xhtml"/>
+        </navPoint>
+        <navPoint id="np_627" playOrder="627">
+        <navLabel>
+        <text>结婚</text>
+        </navLabel>
+        <content src="Text/part0617.xhtml"/>
+        </navPoint>
+        <navPoint id="np_628" playOrder="628">
+        <navLabel>
+        <text>几点疑问</text>
+        </navLabel>
+        <content src="Text/part0618.xhtml"/>
+        </navPoint>
+        <navPoint id="np_629" playOrder="629">
+        <navLabel>
+        <text>皇帝马可·奥勒留</text>
+        </navLabel>
+        <content src="Text/part0619.xhtml"/>
+        </navPoint>
+        <navPoint id="np_630" playOrder="630">
+        <navLabel>
+        <text>两位皇帝</text>
+        </navLabel>
+        <content src="Text/part0620.xhtml"/>
+        </navPoint>
+        <navPoint id="np_631" playOrder="631">
+        <navLabel>
+        <text>皇帝路奇乌斯</text>
+        </navLabel>
+        <content src="Text/part0621.xhtml"/>
+        </navPoint>
+        <navPoint id="np_632" playOrder="632">
+        <navLabel>
+        <text>饥荒与洪水</text>
+        </navLabel>
+        <content src="Text/part0622.xhtml"/>
+        </navPoint>
+        <navPoint id="np_633" playOrder="633">
+        <navLabel>
+        <text>东方战云</text>
+        </navLabel>
+        <content src="Text/part0623.xhtml"/>
+        </navPoint>
+        <navPoint id="np_634" playOrder="634">
+        <navLabel>
+        <text>帕提亚战争</text>
+        </navLabel>
+        <content src="Text/part0624.xhtml"/>
+        </navPoint>
+        <navPoint id="np_635" playOrder="635">
+        <navLabel>
+        <text>御驾亲征</text>
+        </navLabel>
+        <content src="Text/part0625.xhtml"/>
+        </navPoint>
+        <navPoint id="np_636" playOrder="636">
+        <navLabel>
+        <text>反攻开始</text>
+        </navLabel>
+        <content src="Text/part0626.xhtml"/>
+        </navPoint>
+        <navPoint id="np_637" playOrder="637">
+        <navLabel>
+        <text>哲学家皇帝的政治</text>
+        </navLabel>
+        <content src="Text/part0627.xhtml"/>
+        </navPoint>
+        <navPoint id="np_638" playOrder="638">
+        <navLabel>
+        <text>瘟疫</text>
+        </navLabel>
+        <content src="Text/part0628.xhtml"/>
+        </navPoint>
+        <navPoint id="np_639" playOrder="639">
+        <navLabel>
+        <text>基督教徒</text>
+        </navLabel>
+        <content src="Text/part0629.xhtml"/>
+        </navPoint>
+        <navPoint id="np_640" playOrder="640">
+        <navLabel>
+        <text>日耳曼战争</text>
+        </navLabel>
+        <content src="Text/part0630.xhtml"/>
+        </navPoint>
+        <navPoint id="np_641" playOrder="641">
+        <navLabel>
+        <text>路奇乌斯之死</text>
+        </navLabel>
+        <content src="Text/part0631.xhtml"/>
+        </navPoint>
+        <navPoint id="np_642" playOrder="642">
+        <navLabel>
+        <text>战争开始</text>
+        </navLabel>
+        <content src="Text/part0632.xhtml"/>
+        </navPoint>
+        <navPoint id="np_643" playOrder="643">
+        <navLabel>
+        <text>“防线失守啦！”</text>
+        </navLabel>
+        <content src="Text/part0633.xhtml"/>
+        </navPoint>
+        <navPoint id="np_644" playOrder="644">
+        <navLabel>
+        <text>罗马人和蛮族</text>
+        </navLabel>
+        <content src="Text/part0634.xhtml"/>
+        </navPoint>
+        <navPoint id="np_645" playOrder="645">
+        <navLabel>
+        <text>时代的变化</text>
+        </navLabel>
+        <content src="Text/part0635.xhtml"/>
+        </navPoint>
+        <navPoint id="np_646" playOrder="646">
+        <navLabel>
+        <text>马可·奥勒留纪念柱</text>
+        </navLabel>
+        <content src="Text/part0636.xhtml"/>
+        </navPoint>
+        <navPoint id="np_647" playOrder="647">
+        <navLabel>
+        <text>多瑙河战线</text>
+        </navLabel>
+        <content src="Text/part0637.xhtml"/>
+        </navPoint>
+        <navPoint id="np_648" playOrder="648">
+        <navLabel>
+        <text>前线基地</text>
+        </navLabel>
+        <content src="Text/part0638.xhtml"/>
+        </navPoint>
+        <navPoint id="np_649" playOrder="649">
+        <navLabel>
+        <text>蛮族的多米诺现象</text>
+        </navLabel>
+        <content src="Text/part0639.xhtml"/>
+        </navPoint>
+        <navPoint id="np_650" playOrder="650">
+        <navLabel>
+        <text>叛乱</text>
+        </navLabel>
+        <content src="Text/part0640.xhtml"/>
+        </navPoint>
+        <navPoint id="np_651" playOrder="651">
+        <navLabel>
+        <text>将军卡西乌斯</text>
+        </navLabel>
+        <content src="Text/part0641.xhtml"/>
+        </navPoint>
+        <navPoint id="np_652" playOrder="652">
+        <navLabel>
+        <text>善后处理</text>
+        </navLabel>
+        <content src="Text/part0642.xhtml"/>
+        </navPoint>
+        <navPoint id="np_653" playOrder="653">
+        <navLabel>
+        <text>世袭确立</text>
+        </navLabel>
+        <content src="Text/part0643.xhtml"/>
+        </navPoint>
+        <navPoint id="np_654" playOrder="654">
+        <navLabel>
+        <text>第二次日耳曼战争</text>
+        </navLabel>
+        <content src="Text/part0644.xhtml"/>
+        </navPoint>
+        <navPoint id="np_655" playOrder="655">
+        <navLabel>
+        <text>逝世</text>
+        </navLabel>
+        <content src="Text/part0645.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_656" playOrder="656">
+      <navLabel>
+      <text>第二章 皇帝康茂德（180—192年在位）</text>
+      </navLabel>
+      <content src="Text/part0646.xhtml"/>
+        <navPoint id="np_657" playOrder="657">
+        <navLabel>
+        <text>电影与历史</text>
+        </navLabel>
+        <content src="Text/part0647.xhtml"/>
+        </navPoint>
+        <navPoint id="np_658" playOrder="658">
+        <navLabel>
+        <text>战争结束</text>
+        </navLabel>
+        <content src="Text/part0648.xhtml"/>
+        </navPoint>
+        <navPoint id="np_659" playOrder="659">
+        <navLabel>
+        <text>“60年的和平”</text>
+        </navLabel>
+        <content src="Text/part0649.xhtml"/>
+        </navPoint>
+        <navPoint id="np_660" playOrder="660">
+        <navLabel>
+        <text>康茂德其人</text>
+        </navLabel>
+        <content src="Text/part0650.xhtml"/>
+        </navPoint>
+        <navPoint id="np_661" playOrder="661">
+        <navLabel>
+        <text>姐姐露西拉</text>
+        </navLabel>
+        <content src="Text/part0651.xhtml"/>
+        </navPoint>
+        <navPoint id="np_662" playOrder="662">
+        <navLabel>
+        <text>阴谋</text>
+        </navLabel>
+        <content src="Text/part0652.xhtml"/>
+        </navPoint>
+        <navPoint id="np_663" playOrder="663">
+        <navLabel>
+        <text>开始的5年</text>
+        </navLabel>
+        <content src="Text/part0653.xhtml"/>
+        </navPoint>
+        <navPoint id="np_664" playOrder="664">
+        <navLabel>
+        <text>亲信政治</text>
+        </navLabel>
+        <content src="Text/part0654.xhtml"/>
+        </navPoint>
+        <navPoint id="np_665" playOrder="665">
+        <navLabel>
+        <text>“罗马的赫拉克勒斯”</text>
+        </navLabel>
+        <content src="Text/part0655.xhtml"/>
+        </navPoint>
+        <navPoint id="np_666" playOrder="666">
+        <navLabel>
+        <text>暗杀</text>
+        </navLabel>
+        <content src="Text/part0656.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_667" playOrder="667">
+      <navLabel>
+      <text>第三章 内乱时代（193—197年）</text>
+      </navLabel>
+      <content src="Text/part0657.xhtml"/>
+        <navPoint id="np_668" playOrder="668">
+        <navLabel>
+        <text>军团里的实力派</text>
+        </navLabel>
+        <content src="Text/part0658.xhtml"/>
+        </navPoint>
+        <navPoint id="np_669" playOrder="669">
+        <navLabel>
+        <text>皇帝柏提那克斯</text>
+        </navLabel>
+        <content src="Text/part0659.xhtml"/>
+        </navPoint>
+        <navPoint id="np_670" playOrder="670">
+        <navLabel>
+        <text>皇位争夺战的序幕</text>
+        </navLabel>
+        <content src="Text/part0660.xhtml"/>
+        </navPoint>
+        <navPoint id="np_671" playOrder="671">
+        <navLabel>
+        <text>进军罗马</text>
+        </navLabel>
+        <content src="Text/part0661.xhtml"/>
+        </navPoint>
+        <navPoint id="np_672" playOrder="672">
+        <navLabel>
+        <text>在首都</text>
+        </navLabel>
+        <content src="Text/part0662.xhtml"/>
+        </navPoint>
+        <navPoint id="np_673" playOrder="673">
+        <navLabel>
+        <text>对手亚尔比努斯</text>
+        </navLabel>
+        <content src="Text/part0663.xhtml"/>
+        </navPoint>
+        <navPoint id="np_674" playOrder="674">
+        <navLabel>
+        <text>又一个“实力派”</text>
+        </navLabel>
+        <content src="Text/part0664.xhtml"/>
+        </navPoint>
+        <navPoint id="np_675" playOrder="675">
+        <navLabel>
+        <text>伊索斯平原</text>
+        </navLabel>
+        <content src="Text/part0665.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_676" playOrder="676">
+      <navLabel>
+      <text>第四章 皇帝塞普提米乌斯·塞维鲁（193—211年在位）</text>
+      </navLabel>
+      <content src="Text/part0666.xhtml"/>
+        <navPoint id="np_677" playOrder="677">
+        <navLabel>
+        <text>军人皇帝</text>
+        </navLabel>
+        <content src="Text/part0667.xhtml"/>
+        </navPoint>
+        <navPoint id="np_678" playOrder="678">
+        <navLabel>
+        <text>意外的结局</text>
+        </navLabel>
+        <content src="Text/part0668.xhtml"/>
+        </navPoint>
+        <navPoint id="np_679" playOrder="679">
+        <navLabel>
+        <text>东征及其后果</text>
+        </navLabel>
+        <content src="Text/part0669.xhtml"/>
+        </navPoint>
+        <navPoint id="np_680" playOrder="680">
+        <navLabel>
+        <text>光耀门楣</text>
+        </navLabel>
+        <content src="Text/part0670.xhtml"/>
+        </navPoint>
+        <navPoint id="np_681" playOrder="681">
+        <navLabel>
+        <text>不列颠</text>
+        </navLabel>
+        <content src="Text/part0671.xhtml"/>
+        </navPoint>
+        <navPoint id="np_682" playOrder="682">
+        <navLabel>
+        <text>逝世</text>
+        </navLabel>
+        <content src="Text/part0672.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_683" playOrder="683">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0673.xhtml"/>
+      </navPoint>
+      <navPoint id="np_684" playOrder="684">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0674.xhtml"/>
+      </navPoint>
+      <navPoint id="np_685" playOrder="685">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0675.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_686" playOrder="686">
+    <navLabel>
+    <text>罗马人的故事12：迷途帝国</text>
+    </navLabel>
+    <content src="Text/part0676.xhtml"/>
+      <navPoint id="np_687" playOrder="687">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0677.xhtml"/>
+      </navPoint>
+      <navPoint id="np_688" playOrder="688">
+      <navLabel>
+      <text>铜币故事</text>
+      </navLabel>
+      <content src="Text/part0678.xhtml"/>
+      </navPoint>
+      <navPoint id="np_689" playOrder="689">
+      <navLabel>
+      <text>铜币故事</text>
+      </navLabel>
+      <content src="Text/part0679.xhtml"/>
+      </navPoint>
+      <navPoint id="np_690" playOrder="690">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0680.xhtml"/>
+      </navPoint>
+      <navPoint id="np_691" playOrder="691">
+      <navLabel>
+      <text>致读者</text>
+      </navLabel>
+      <content src="Text/part0681.xhtml"/>
+      </navPoint>
+      <navPoint id="np_692" playOrder="692">
+      <navLabel>
+      <text>第一部分 公元3世纪前期的罗马帝国</text>
+      </navLabel>
+      <content src="Text/part0682.xhtml"/>
+        <navPoint id="np_693" playOrder="693">
+        <navLabel>
+        <text>第一章 公元211—218年</text>
+        </navLabel>
+        <content src="Text/part0683.xhtml"/>
+        </navPoint>
+        <navPoint id="np_694" playOrder="694">
+        <navLabel>
+        <text>第二章 公元218—235年</text>
+        </navLabel>
+        <content src="Text/part0684.xhtml"/>
+        </navPoint>
+        <navPoint id="np_695" playOrder="695">
+        <navLabel>
+        <text>第三章 公元235—260年</text>
+        </navLabel>
+        <content src="Text/part0685.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_696" playOrder="696">
+      <navLabel>
+      <text>第二部分 公元3世纪后期的罗马帝国</text>
+      </navLabel>
+      <content src="Text/part0686.xhtml"/>
+        <navPoint id="np_697" playOrder="697">
+        <navLabel>
+        <text>第一章 公元260—270年</text>
+        </navLabel>
+        <content src="Text/part0686.xhtml#sigil_toc_id_1"/>
+        </navPoint>
+        <navPoint id="np_698" playOrder="698">
+        <navLabel>
+        <text>第二章 公元270—284年</text>
+        </navLabel>
+        <content src="Text/part0687.xhtml"/>
+        </navPoint>
+        <navPoint id="np_699" playOrder="699">
+        <navLabel>
+        <text>第三章 罗马帝国与基督教</text>
+        </navLabel>
+        <content src="Text/part0688.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_700" playOrder="700">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0689.xhtml"/>
+      </navPoint>
+      <navPoint id="np_701" playOrder="701">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0690.xhtml"/>
+      </navPoint>
+      <navPoint id="np_702" playOrder="702">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0691.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_703" playOrder="703">
+    <navLabel>
+    <text>罗马人的故事13：最后一搏</text>
+    </navLabel>
+    <content src="Text/part0692.xhtml"/>
+      <navPoint id="np_704" playOrder="704">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0693.xhtml"/>
+      </navPoint>
+      <navPoint id="np_705" playOrder="705">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0694.xhtml"/>
+      </navPoint>
+      <navPoint id="np_706" playOrder="706">
+      <navLabel>
+      <text>铜币故事</text>
+      </navLabel>
+      <content src="Text/part0695.xhtml"/>
+      </navPoint>
+      <navPoint id="np_707" playOrder="707">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0696.xhtml"/>
+      </navPoint>
+      <navPoint id="np_708" playOrder="708">
+      <navLabel>
+      <text>致读者</text>
+      </navLabel>
+      <content src="Text/part0697.xhtml"/>
+      </navPoint>
+      <navPoint id="np_709" playOrder="709">
+      <navLabel>
+      <text>第一章 戴克里先时代（284—305年）</text>
+      </navLabel>
+      <content src="Text/part0698.xhtml"/>
+        <navPoint id="np_710" playOrder="710">
+        <navLabel>
+        <text>走出迷雾</text>
+        </navLabel>
+        <content src="Text/part0699.xhtml"/>
+        </navPoint>
+        <navPoint id="np_711" playOrder="711">
+        <navLabel>
+        <text>“两帝共治制”</text>
+        </navLabel>
+        <content src="Text/part0700.xhtml"/>
+        </navPoint>
+        <navPoint id="np_712" playOrder="712">
+        <navLabel>
+        <text>“四帝共治制”</text>
+        </navLabel>
+        <content src="Text/part0701.xhtml"/>
+        </navPoint>
+        <navPoint id="np_713" playOrder="713">
+        <navLabel>
+        <text>与波斯的关系</text>
+        </navLabel>
+        <content src="Text/part0702.xhtml"/>
+        </navPoint>
+        <navPoint id="np_714" playOrder="714">
+        <navLabel>
+        <text>兵力倍增</text>
+        </navLabel>
+        <content src="Text/part0703.xhtml"/>
+        </navPoint>
+        <navPoint id="np_715" playOrder="715">
+        <navLabel>
+        <text>帝国改造</text>
+        </navLabel>
+        <content src="Text/part0704.xhtml"/>
+        </navPoint>
+        <navPoint id="np_716" playOrder="716">
+        <navLabel>
+        <text>官僚大国</text>
+        </navLabel>
+        <content src="Text/part0705.xhtml"/>
+        </navPoint>
+        <navPoint id="np_717" playOrder="717">
+        <navLabel>
+        <text>税收大国</text>
+        </navLabel>
+        <content src="Text/part0706.xhtml"/>
+        </navPoint>
+        <navPoint id="np_718" playOrder="718">
+        <navLabel>
+        <text>经济管制</text>
+        </navLabel>
+        <content src="Text/part0707.xhtml"/>
+        </navPoint>
+        <navPoint id="np_719" playOrder="719">
+        <navLabel>
+        <text>戴克里先与基督教</text>
+        </navLabel>
+        <content src="Text/part0708.xhtml"/>
+        </navPoint>
+        <navPoint id="np_720" playOrder="720">
+        <navLabel>
+        <text>戴克里先浴场</text>
+        </navLabel>
+        <content src="Text/part0709.xhtml"/>
+        </navPoint>
+        <navPoint id="np_721" playOrder="721">
+        <navLabel>
+        <text>退位</text>
+        </navLabel>
+        <content src="Text/part0710.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_722" playOrder="722">
+      <navLabel>
+      <text>第二章 君士坦丁时代（306—377年）</text>
+      </navLabel>
+      <content src="Text/part0711.xhtml"/>
+        <navPoint id="np_723" playOrder="723">
+        <navLabel>
+        <text>“四帝共治制”崩溃</text>
+        </navLabel>
+        <content src="Text/part0712.xhtml"/>
+        </navPoint>
+        <navPoint id="np_724" playOrder="724">
+        <navLabel>
+        <text>六位皇帝</text>
+        </navLabel>
+        <content src="Text/part0713.xhtml"/>
+        </navPoint>
+        <navPoint id="np_725" playOrder="725">
+        <navLabel>
+        <text>首脑会谈</text>
+        </navLabel>
+        <content src="Text/part0714.xhtml"/>
+        </navPoint>
+        <navPoint id="np_726" playOrder="726">
+        <navLabel>
+        <text>“国家公敌”马克森提乌斯</text>
+        </navLabel>
+        <content src="Text/part0715.xhtml"/>
+        </navPoint>
+        <navPoint id="np_727" playOrder="727">
+        <navLabel>
+        <text>决战</text>
+        </navLabel>
+        <content src="Text/part0716.xhtml"/>
+        </navPoint>
+        <navPoint id="np_728" playOrder="728">
+        <navLabel>
+        <text>创造历史的战役</text>
+        </navLabel>
+        <content src="Text/part0717.xhtml"/>
+        </navPoint>
+        <navPoint id="np_729" playOrder="729">
+        <navLabel>
+        <text>米里维桥战役</text>
+        </navLabel>
+        <content src="Text/part0718.xhtml"/>
+        </navPoint>
+        <navPoint id="np_730" playOrder="730">
+        <navLabel>
+        <text>拼凑的凯旋门</text>
+        </navLabel>
+        <content src="Text/part0719.xhtml"/>
+        </navPoint>
+        <navPoint id="np_731" playOrder="731">
+        <navLabel>
+        <text>承认基督教</text>
+        </navLabel>
+        <content src="Text/part0720.xhtml"/>
+        </navPoint>
+        <navPoint id="np_732" playOrder="732">
+        <navLabel>
+        <text>唯一的最高统治者</text>
+        </navLabel>
+        <content src="Text/part0721.xhtml"/>
+        </navPoint>
+        <navPoint id="np_733" playOrder="733">
+        <navLabel>
+        <text>建设新首都</text>
+        </navLabel>
+        <content src="Text/part0722.xhtml"/>
+        </navPoint>
+        <navPoint id="np_734" playOrder="734">
+        <navLabel>
+        <text>领导层的变化</text>
+        </navLabel>
+        <content src="Text/part0723.xhtml"/>
+        </navPoint>
+        <navPoint id="np_735" playOrder="735">
+        <navLabel>
+        <text>军队的变化</text>
+        </navLabel>
+        <content src="Text/part0724.xhtml"/>
+        </navPoint>
+        <navPoint id="np_736" playOrder="736">
+        <navLabel>
+        <text>贫富差距</text>
+        </navLabel>
+        <content src="Text/part0725.xhtml"/>
+        </navPoint>
+        <navPoint id="np_737" playOrder="737">
+        <navLabel>
+        <text>家庭悲剧</text>
+        </navLabel>
+        <content src="Text/part0726.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_738" playOrder="738">
+      <navLabel>
+      <text>第三章 君士坦丁和基督教徒</text>
+      </navLabel>
+      <content src="Text/part0727.xhtml"/>
+        <navPoint id="np_739" playOrder="739">
+        <navLabel>
+        <text>潜伏期</text>
+        </navLabel>
+        <content src="Text/part0728.xhtml"/>
+        </navPoint>
+        <navPoint id="np_740" playOrder="740">
+        <navLabel>
+        <text>浮出水面</text>
+        </navLabel>
+        <content src="Text/part0729.xhtml"/>
+        </navPoint>
+        <navPoint id="np_741" playOrder="741">
+        <navLabel>
+        <text>《米兰敕令》</text>
+        </navLabel>
+        <content src="Text/part0730.xhtml"/>
+        </navPoint>
+        <navPoint id="np_742" playOrder="742">
+        <navLabel>
+        <text>基督教扶持政策</text>
+        </navLabel>
+        <content src="Text/part0731.xhtml"/>
+        </navPoint>
+        <navPoint id="np_743" playOrder="743">
+        <navLabel>
+        <text>尼西亚公会议</text>
+        </navLabel>
+        <content src="Text/part0732.xhtml"/>
+        </navPoint>
+        <navPoint id="np_744" playOrder="744">
+        <navLabel>
+        <text>统治工具</text>
+        </navLabel>
+        <content src="Text/part0733.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_745" playOrder="745">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0734.xhtml"/>
+      </navPoint>
+      <navPoint id="np_746" playOrder="746">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0735.xhtml"/>
+      </navPoint>
+      <navPoint id="np_747" playOrder="747">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0736.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_748" playOrder="748">
+    <navLabel>
+    <text>罗马人的故事14：基督的胜利</text>
+    </navLabel>
+    <content src="Text/part0737.xhtml"/>
+      <navPoint id="np_749" playOrder="749">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0738.xhtml"/>
+      </navPoint>
+      <navPoint id="np_750" playOrder="750">
+      <navLabel>
+      <text>银币故事</text>
+      </navLabel>
+      <content src="Text/part0739.xhtml"/>
+      </navPoint>
+      <navPoint id="np_751" playOrder="751">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0740.xhtml"/>
+      </navPoint>
+      <navPoint id="np_752" playOrder="752">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0741.xhtml"/>
+      </navPoint>
+      <navPoint id="np_753" playOrder="753">
+      <navLabel>
+      <text>致读者</text>
+      </navLabel>
+      <content src="Text/part0742.xhtml"/>
+      </navPoint>
+      <navPoint id="np_754" playOrder="754">
+      <navLabel>
+      <text>第一章 皇帝君士坦提乌斯（337—361年在位）</text>
+      </navLabel>
+      <content src="Text/part0743.xhtml"/>
+        <navPoint id="np_755" playOrder="755">
+        <navLabel>
+        <text>铲除异己</text>
+        </navLabel>
+        <content src="Text/part0744.xhtml"/>
+        </navPoint>
+        <navPoint id="np_756" playOrder="756">
+        <navLabel>
+        <text>帝国三分</text>
+        </navLabel>
+        <content src="Text/part0745.xhtml"/>
+        </navPoint>
+        <navPoint id="np_757" playOrder="757">
+        <navLabel>
+        <text>一人退场</text>
+        </navLabel>
+        <content src="Text/part0746.xhtml"/>
+        </navPoint>
+        <navPoint id="np_758" playOrder="758">
+        <navLabel>
+        <text>第二个人的退场</text>
+        </navLabel>
+        <content src="Text/part0747.xhtml"/>
+        </navPoint>
+        <navPoint id="np_759" playOrder="759">
+        <navLabel>
+        <text>副帝加卢斯</text>
+        </navLabel>
+        <content src="Text/part0748.xhtml"/>
+        </navPoint>
+        <navPoint id="np_760" playOrder="760">
+        <navLabel>
+        <text>叛将马格嫩提乌斯</text>
+        </navLabel>
+        <content src="Text/part0749.xhtml"/>
+        </navPoint>
+        <navPoint id="np_761" playOrder="761">
+        <navLabel>
+        <text>兄弟之间</text>
+        </navLabel>
+        <content src="Text/part0750.xhtml"/>
+        </navPoint>
+        <navPoint id="np_762" playOrder="762">
+        <navLabel>
+        <text>处死副帝</text>
+        </navLabel>
+        <content src="Text/part0751.xhtml"/>
+        </navPoint>
+        <navPoint id="np_763" playOrder="763">
+        <navLabel>
+        <text>尤里安成为副帝</text>
+        </navLabel>
+        <content src="Text/part0752.xhtml"/>
+        </navPoint>
+        <navPoint id="np_764" playOrder="764">
+        <navLabel>
+        <text>君士坦提乌斯与基督教</text>
+        </navLabel>
+        <content src="Text/part0753.xhtml"/>
+        </navPoint>
+        <navPoint id="np_765" playOrder="765">
+        <navLabel>
+        <text>瞄准目标</text>
+        </navLabel>
+        <content src="Text/part0754.xhtml"/>
+        </navPoint>
+        <navPoint id="np_766" playOrder="766">
+        <navLabel>
+        <text>高卢的尤里安</text>
+        </navLabel>
+        <content src="Text/part0755.xhtml"/>
+        </navPoint>
+        <navPoint id="np_767" playOrder="767">
+        <navLabel>
+        <text>积极作战</text>
+        </navLabel>
+        <content src="Text/part0756.xhtml"/>
+        </navPoint>
+        <navPoint id="np_768" playOrder="768">
+        <navLabel>
+        <text>日耳曼民族</text>
+        </navLabel>
+        <content src="Text/part0757.xhtml"/>
+        </navPoint>
+        <navPoint id="np_769" playOrder="769">
+        <navLabel>
+        <text>斯特拉斯堡大捷</text>
+        </navLabel>
+        <content src="Text/part0758.xhtml"/>
+        </navPoint>
+        <navPoint id="np_770" playOrder="770">
+        <navLabel>
+        <text>罗马最后的凯旋仪式</text>
+        </navLabel>
+        <content src="Text/part0759.xhtml"/>
+        </navPoint>
+        <navPoint id="np_771" playOrder="771">
+        <navLabel>
+        <text>高卢的复兴</text>
+        </navLabel>
+        <content src="Text/part0760.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_772" playOrder="772">
+      <navLabel>
+      <text>第二章 皇帝尤里安（361—363年在位）</text>
+      </navLabel>
+      <content src="Text/part0761.xhtml"/>
+        <navPoint id="np_773" playOrder="773">
+        <navLabel>
+        <text>古代的东方</text>
+        </navLabel>
+        <content src="Text/part0762.xhtml"/>
+        </navPoint>
+        <navPoint id="np_774" playOrder="774">
+        <navLabel>
+        <text>波斯萨珊王朝</text>
+        </navLabel>
+        <content src="Text/part0763.xhtml"/>
+        </navPoint>
+        <navPoint id="np_775" playOrder="775">
+        <navLabel>
+        <text>阿米达攻防战</text>
+        </navLabel>
+        <content src="Text/part0764.xhtml"/>
+        </navPoint>
+        <navPoint id="np_776" playOrder="776">
+        <navLabel>
+        <text>尤里安奋起</text>
+        </navLabel>
+        <content src="Text/part0765.xhtml"/>
+        </navPoint>
+        <navPoint id="np_777" playOrder="777">
+        <navLabel>
+        <text>准备内战</text>
+        </navLabel>
+        <content src="Text/part0766.xhtml"/>
+        </navPoint>
+        <navPoint id="np_778" playOrder="778">
+        <navLabel>
+        <text>裁员大战</text>
+        </navLabel>
+        <content src="Text/part0767.xhtml"/>
+        </navPoint>
+        <navPoint id="np_779" playOrder="779">
+        <navLabel>
+        <text>“叛教者”尤里安</text>
+        </navLabel>
+        <content src="Text/part0768.xhtml"/>
+        </navPoint>
+        <navPoint id="np_780" playOrder="780">
+        <navLabel>
+        <text>向基督教宣战的诏书</text>
+        </navLabel>
+        <content src="Text/part0769.xhtml"/>
+        </navPoint>
+        <navPoint id="np_781" playOrder="781">
+        <navLabel>
+        <text>安提阿</text>
+        </navLabel>
+        <content src="Text/part0770.xhtml"/>
+        </navPoint>
+        <navPoint id="np_782" playOrder="782">
+        <navLabel>
+        <text>波斯战争</text>
+        </navLabel>
+        <content src="Text/part0771.xhtml"/>
+        </navPoint>
+        <navPoint id="np_783" playOrder="783">
+        <navLabel>
+        <text>波斯首都泰西封</text>
+        </navLabel>
+        <content src="Text/part0772.xhtml"/>
+        </navPoint>
+        <navPoint id="np_784" playOrder="784">
+        <navLabel>
+        <text>北上底格里斯河</text>
+        </navLabel>
+        <content src="Text/part0773.xhtml"/>
+        </navPoint>
+        <navPoint id="np_785" playOrder="785">
+        <navLabel>
+        <text>英年早逝</text>
+        </navLabel>
+        <content src="Text/part0774.xhtml"/>
+        </navPoint>
+        <navPoint id="np_786" playOrder="786">
+        <navLabel>
+        <text>尤里安之后</text>
+        </navLabel>
+        <content src="Text/part0775.xhtml"/>
+        </navPoint>
+        <navPoint id="np_787" playOrder="787">
+        <navLabel>
+        <text>缔结和约</text>
+        </navLabel>
+        <content src="Text/part0776.xhtml"/>
+        </navPoint>
+        <navPoint id="np_788" playOrder="788">
+        <navLabel>
+        <text>尤里安皇帝的生与死</text>
+        </navLabel>
+        <content src="Text/part0777.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_789" playOrder="789">
+      <navLabel>
+      <text>第三章 安波罗修主教（374—397年在任）</text>
+      </navLabel>
+      <content src="Text/part0778.xhtml"/>
+        <navPoint id="np_790" playOrder="790">
+        <navLabel>
+        <text>蛮族出身的皇帝</text>
+        </navLabel>
+        <content src="Text/part0779.xhtml"/>
+        </navPoint>
+        <navPoint id="np_791" playOrder="791">
+        <navLabel>
+        <text>匈人登场</text>
+        </navLabel>
+        <content src="Text/part0780.xhtml"/>
+        </navPoint>
+        <navPoint id="np_792" playOrder="792">
+        <navLabel>
+        <text>哈德良堡战役大败</text>
+        </navLabel>
+        <content src="Text/part0781.xhtml"/>
+        </navPoint>
+        <navPoint id="np_793" playOrder="793">
+        <navLabel>
+        <text>狄奥多西皇帝</text>
+        </navLabel>
+        <content src="Text/part0782.xhtml"/>
+        </navPoint>
+        <navPoint id="np_794" playOrder="794">
+        <navLabel>
+        <text>公认蛮族迁移</text>
+        </navLabel>
+        <content src="Text/part0783.xhtml"/>
+        </navPoint>
+        <navPoint id="np_795" playOrder="795">
+        <navLabel>
+        <text>亲基督教路线的恢复</text>
+        </navLabel>
+        <content src="Text/part0784.xhtml"/>
+        </navPoint>
+        <navPoint id="np_796" playOrder="796">
+        <navLabel>
+        <text>“异教”和“异端”</text>
+        </navLabel>
+        <content src="Text/part0785.xhtml"/>
+        </navPoint>
+        <navPoint id="np_797" playOrder="797">
+        <navLabel>
+        <text>排斥“异端”</text>
+        </navLabel>
+        <content src="Text/part0786.xhtml"/>
+        </navPoint>
+        <navPoint id="np_798" playOrder="798">
+        <navLabel>
+        <text>排斥“异教”</text>
+        </navLabel>
+        <content src="Text/part0787.xhtml"/>
+        </navPoint>
+        <navPoint id="np_799" playOrder="799">
+        <navLabel>
+        <text>论战</text>
+        </navLabel>
+        <content src="Text/part0788.xhtml"/>
+        </navPoint>
+        <navPoint id="np_800" playOrder="800">
+        <navLabel>
+        <text>基督（对异教）的胜利</text>
+        </navLabel>
+        <content src="Text/part0789.xhtml"/>
+        </navPoint>
+        <navPoint id="np_801" playOrder="801">
+        <navLabel>
+        <text>基督教成为罗马国教</text>
+        </navLabel>
+        <content src="Text/part0790.xhtml"/>
+        </navPoint>
+        <navPoint id="np_802" playOrder="802">
+        <navLabel>
+        <text>基督（对皇帝）的胜利</text>
+        </navLabel>
+        <content src="Text/part0791.xhtml"/>
+        </navPoint>
+        <navPoint id="np_803" playOrder="803">
+        <navLabel>
+        <text>帝国东西分裂</text>
+        </navLabel>
+        <content src="Text/part0792.xhtml"/>
+        </navPoint>
+        <navPoint id="np_804" playOrder="804">
+        <navLabel>
+        <text>大事年表</text>
+        </navLabel>
+        <content src="Text/part0793.xhtml"/>
+        </navPoint>
+        <navPoint id="np_805" playOrder="805">
+        <navLabel>
+        <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part0794.xhtml"/>
+        </navPoint>
+        <navPoint id="np_806" playOrder="806">
+        <navLabel>
+        <text>图片版权</text>
+        </navLabel>
+        <content src="Text/part0795.xhtml"/>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_807" playOrder="807">
+    <navLabel>
+    <text>罗马人的故事15：罗马世界的终曲</text>
+    </navLabel>
+    <content src="Text/part0796.xhtml"/>
+      <navPoint id="np_808" playOrder="808">
+      <navLabel>
+      <text>目录</text>
+      </navLabel>
+      <content src="Text/part0797.xhtml"/>
+      </navPoint>
+      <navPoint id="np_809" playOrder="809">
+      <navLabel>
+      <text>文前插图</text>
+      </navLabel>
+      <content src="Text/part0798.xhtml"/>
+      </navPoint>
+      <navPoint id="np_810" playOrder="810">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0799.xhtml"/>
+      </navPoint>
+      <navPoint id="np_811" playOrder="811">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0800.xhtml"/>
+      </navPoint>
+      <navPoint id="np_812" playOrder="812">
+      <navLabel>
+      <text>金币故事</text>
+      </navLabel>
+      <content src="Text/part0801.xhtml"/>
+      </navPoint>
+      <navPoint id="np_813" playOrder="813">
+      <navLabel>
+      <text>前言</text>
+      </navLabel>
+      <content src="Text/part0802.xhtml"/>
+      </navPoint>
+      <navPoint id="np_814" playOrder="814">
+      <navLabel>
+      <text>第一章 最后的罗马人（395—410年）</text>
+      </navLabel>
+      <content src="Text/part0803.xhtml"/>
+        <navPoint id="np_815" playOrder="815">
+        <navLabel>
+        <text>东西分裂</text>
+        </navLabel>
+        <content src="Text/part0804.xhtml"/>
+        </navPoint>
+        <navPoint id="np_816" playOrder="816">
+        <navLabel>
+        <text>罗马人与蛮族</text>
+        </navLabel>
+        <content src="Text/part0805.xhtml"/>
+        </navPoint>
+        <navPoint id="np_817" playOrder="817">
+        <navLabel>
+        <text>斯提利科将军</text>
+        </navLabel>
+        <content src="Text/part0806.xhtml"/>
+        </navPoint>
+        <navPoint id="np_818" playOrder="818">
+        <navLabel>
+        <text>监护人</text>
+        </navLabel>
+        <content src="Text/part0807.xhtml"/>
+        </navPoint>
+        <navPoint id="np_819" playOrder="819">
+        <navLabel>
+        <text>“现场见证人”</text>
+        </navLabel>
+        <content src="Text/part0808.xhtml"/>
+        </navPoint>
+        <navPoint id="np_820" playOrder="820">
+        <navLabel>
+        <text>西哥特人</text>
+        </navLabel>
+        <content src="Text/part0809.xhtml"/>
+        </navPoint>
+        <navPoint id="np_821" playOrder="821">
+        <navLabel>
+        <text>阿拉里克</text>
+        </navLabel>
+        <content src="Text/part0810.xhtml"/>
+        </navPoint>
+        <navPoint id="np_822" playOrder="822">
+        <navLabel>
+        <text>地中海为“内海”的时代</text>
+        </navLabel>
+        <content src="Text/part0811.xhtml"/>
+        </navPoint>
+        <navPoint id="np_823" playOrder="823">
+        <navLabel>
+        <text>非洲叛乱</text>
+        </navLabel>
+        <content src="Text/part0812.xhtml"/>
+        </navPoint>
+        <navPoint id="np_824" playOrder="824">
+        <navLabel>
+        <text>从农民到农奴</text>
+        </navLabel>
+        <content src="Text/part0813.xhtml"/>
+        </navPoint>
+        <navPoint id="np_825" playOrder="825">
+        <navLabel>
+        <text>非生产性人群的增加</text>
+        </navLabel>
+        <content src="Text/part0814.xhtml"/>
+        </navPoint>
+        <navPoint id="np_826" playOrder="826">
+        <navLabel>
+        <text>公德心的衰退</text>
+        </navLabel>
+        <content src="Text/part0815.xhtml"/>
+        </navPoint>
+        <navPoint id="np_827" playOrder="827">
+        <navLabel>
+        <text>再度入侵</text>
+        </navLabel>
+        <content src="Text/part0816.xhtml"/>
+        </navPoint>
+        <navPoint id="np_828" playOrder="828">
+        <navLabel>
+        <text>到意大利去</text>
+        </navLabel>
+        <content src="Text/part0817.xhtml"/>
+        </navPoint>
+        <navPoint id="np_829" playOrder="829">
+        <navLabel>
+        <text>决战</text>
+        </navLabel>
+        <content src="Text/part0818.xhtml"/>
+        </navPoint>
+        <navPoint id="np_830" playOrder="830">
+        <navLabel>
+        <text>抛弃高卢</text>
+        </navLabel>
+        <content src="Text/part0819.xhtml"/>
+        </navPoint>
+        <navPoint id="np_831" playOrder="831">
+        <navLabel>
+        <text>凯旋仪式</text>
+        </navLabel>
+        <content src="Text/part0820.xhtml"/>
+        </navPoint>
+        <navPoint id="np_832" playOrder="832">
+        <navLabel>
+        <text>迁都拉文纳</text>
+        </navLabel>
+        <content src="Text/part0821.xhtml"/>
+        </navPoint>
+        <navPoint id="np_833" playOrder="833">
+        <navLabel>
+        <text>巨浪袭来</text>
+        </navLabel>
+        <content src="Text/part0822.xhtml"/>
+        </navPoint>
+        <navPoint id="np_834" playOrder="834">
+        <navLabel>
+        <text>迎战</text>
+        </navLabel>
+        <content src="Text/part0823.xhtml"/>
+        </navPoint>
+        <navPoint id="np_835" playOrder="835">
+        <navLabel>
+        <text>罗马帝国的实战能力</text>
+        </navLabel>
+        <content src="Text/part0824.xhtml"/>
+        </navPoint>
+        <navPoint id="np_836" playOrder="836">
+        <navLabel>
+        <text>菲耶索莱战役</text>
+        </navLabel>
+        <content src="Text/part0825.xhtml"/>
+        </navPoint>
+        <navPoint id="np_837" playOrder="837">
+        <navLabel>
+        <text>高卢的现实</text>
+        </navLabel>
+        <content src="Text/part0826.xhtml"/>
+        </navPoint>
+        <navPoint id="np_838" playOrder="838">
+        <navLabel>
+        <text>以毒攻毒</text>
+        </navLabel>
+        <content src="Text/part0827.xhtml"/>
+        </navPoint>
+        <navPoint id="np_839" playOrder="839">
+        <navLabel>
+        <text>孤立</text>
+        </navLabel>
+        <content src="Text/part0828.xhtml"/>
+        </navPoint>
+        <navPoint id="np_840" playOrder="840">
+        <navLabel>
+        <text>计谋</text>
+        </navLabel>
+        <content src="Text/part0829.xhtml"/>
+        </navPoint>
+        <navPoint id="np_841" playOrder="841">
+        <navLabel>
+        <text>底线</text>
+        </navLabel>
+        <content src="Text/part0830.xhtml"/>
+        </navPoint>
+        <navPoint id="np_842" playOrder="842">
+        <navLabel>
+        <text>死亡</text>
+        </navLabel>
+        <content src="Text/part0831.xhtml"/>
+        </navPoint>
+        <navPoint id="np_843" playOrder="843">
+        <navLabel>
+        <text>空白</text>
+        </navLabel>
+        <content src="Text/part0832.xhtml"/>
+        </navPoint>
+        <navPoint id="np_844" playOrder="844">
+        <navLabel>
+        <text>恐吓（一）</text>
+        </navLabel>
+        <content src="Text/part0833.xhtml"/>
+        </navPoint>
+        <navPoint id="np_845" playOrder="845">
+        <navLabel>
+        <text>恐吓（二）</text>
+        </navLabel>
+        <content src="Text/part0834.xhtml"/>
+        </navPoint>
+        <navPoint id="np_846" playOrder="846">
+        <navLabel>
+        <text>“罗马浩劫”</text>
+        </navLabel>
+        <content src="Text/part0835.xhtml"/>
+        </navPoint>
+        <navPoint id="np_847" playOrder="847">
+        <navLabel>
+        <text>离开罗马的人们</text>
+        </navLabel>
+        <content src="Text/part0836.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_848" playOrder="848">
+      <navLabel>
+      <text>第二章 罗马帝国的灭亡（410—476年）</text>
+      </navLabel>
+      <content src="Text/part0837.xhtml"/>
+        <navPoint id="np_849" playOrder="849">
+        <navLabel>
+        <text>霸权国家的职责</text>
+        </navLabel>
+        <content src="Text/part0838.xhtml"/>
+        </navPoint>
+        <navPoint id="np_850" playOrder="850">
+        <navLabel>
+        <text>不断发展的蛮族化</text>
+        </navLabel>
+        <content src="Text/part0839.xhtml"/>
+        </navPoint>
+        <navPoint id="np_851" playOrder="851">
+        <navLabel>
+        <text>“三分之一体制”</text>
+        </navLabel>
+        <content src="Text/part0840.xhtml"/>
+        </navPoint>
+        <navPoint id="np_852" playOrder="852">
+        <navLabel>
+        <text>东罗马帝国</text>
+        </navLabel>
+        <content src="Text/part0841.xhtml"/>
+        </navPoint>
+        <navPoint id="np_853" playOrder="853">
+        <navLabel>
+        <text>女人与权力</text>
+        </navLabel>
+        <content src="Text/part0842.xhtml"/>
+        </navPoint>
+        <navPoint id="np_854" playOrder="854">
+        <navLabel>
+        <text>大元帅们</text>
+        </navLabel>
+        <content src="Text/part0843.xhtml"/>
+        </navPoint>
+        <navPoint id="np_855" playOrder="855">
+        <navLabel>
+        <text>“大元帅”波尼法提乌斯</text>
+        </navLabel>
+        <content src="Text/part0844.xhtml"/>
+        </navPoint>
+        <navPoint id="np_856" playOrder="856">
+        <navLabel>
+        <text>汪达尔人</text>
+        </navLabel>
+        <content src="Text/part0845.xhtml"/>
+        </navPoint>
+        <navPoint id="np_857" playOrder="857">
+        <navLabel>
+        <text>圣奥古斯丁</text>
+        </navLabel>
+        <content src="Text/part0846.xhtml"/>
+        </navPoint>
+        <navPoint id="np_858" playOrder="858">
+        <navLabel>
+        <text>“联军总司令”埃提乌斯</text>
+        </navLabel>
+        <content src="Text/part0847.xhtml"/>
+        </navPoint>
+        <navPoint id="np_859" playOrder="859">
+        <navLabel>
+        <text>瓦解</text>
+        </navLabel>
+        <content src="Text/part0848.xhtml"/>
+        </navPoint>
+        <navPoint id="np_860" playOrder="860">
+        <navLabel>
+        <text>匈人</text>
+        </navLabel>
+        <content src="Text/part0849.xhtml"/>
+        </navPoint>
+        <navPoint id="np_861" playOrder="861">
+        <navLabel>
+        <text>阿提拉</text>
+        </navLabel>
+        <content src="Text/part0850.xhtml"/>
+        </navPoint>
+        <navPoint id="np_862" playOrder="862">
+        <navLabel>
+        <text>香槟会战</text>
+        </navLabel>
+        <content src="Text/part0851.xhtml"/>
+        </navPoint>
+        <navPoint id="np_863" playOrder="863">
+        <navLabel>
+        <text>威尼斯诞生</text>
+        </navLabel>
+        <content src="Text/part0852.xhtml"/>
+        </navPoint>
+        <navPoint id="np_864" playOrder="864">
+        <navLabel>
+        <text>自毁</text>
+        </navLabel>
+        <content src="Text/part0853.xhtml"/>
+        </navPoint>
+        <navPoint id="np_865" playOrder="865">
+        <navLabel>
+        <text>第二次“罗马浩劫”</text>
+        </navLabel>
+        <content src="Text/part0854.xhtml"/>
+        </navPoint>
+        <navPoint id="np_866" playOrder="866">
+        <navLabel>
+        <text>最后20年</text>
+        </navLabel>
+        <content src="Text/part0855.xhtml"/>
+        </navPoint>
+        <navPoint id="np_867" playOrder="867">
+        <navLabel>
+        <text>东西罗马帝国最后的并肩战斗</text>
+        </navLabel>
+        <content src="Text/part0856.xhtml"/>
+        </navPoint>
+        <navPoint id="np_868" playOrder="868">
+        <navLabel>
+        <text>罗马帝国的灭亡</text>
+        </navLabel>
+        <content src="Text/part0857.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_869" playOrder="869">
+      <navLabel>
+      <text>第三章 “后帝国”时代（476年— ）</text>
+      </navLabel>
+      <content src="Text/part0858.xhtml"/>
+        <navPoint id="np_870" playOrder="870">
+        <navLabel>
+        <text>奥多亚克</text>
+        </navLabel>
+        <content src="Text/part0859.xhtml"/>
+        </navPoint>
+        <navPoint id="np_871" playOrder="871">
+        <navLabel>
+        <text>共存路线</text>
+        </navLabel>
+        <content src="Text/part0860.xhtml"/>
+        </navPoint>
+        <navPoint id="np_872" playOrder="872">
+        <navLabel>
+        <text>“后帝国”时代的不列颠</text>
+        </navLabel>
+        <content src="Text/part0861.xhtml"/>
+        </navPoint>
+        <navPoint id="np_873" playOrder="873">
+        <navLabel>
+        <text>“后帝国”时代的高卢</text>
+        </navLabel>
+        <content src="Text/part0862.xhtml"/>
+        </navPoint>
+        <navPoint id="np_874" playOrder="874">
+        <navLabel>
+        <text>“后帝国”时代的西班牙</text>
+        </navLabel>
+        <content src="Text/part0863.xhtml"/>
+        </navPoint>
+        <navPoint id="np_875" playOrder="875">
+        <navLabel>
+        <text>“后帝国”时代的北非</text>
+        </navLabel>
+        <content src="Text/part0864.xhtml"/>
+        </navPoint>
+        <navPoint id="np_876" playOrder="876">
+        <navLabel>
+        <text>“蛮族统治下的和平”</text>
+        </navLabel>
+        <content src="Text/part0865.xhtml"/>
+        </navPoint>
+        <navPoint id="np_877" playOrder="877">
+        <navLabel>
+        <text>分栖共存</text>
+        </navLabel>
+        <content src="Text/part0866.xhtml"/>
+        </navPoint>
+        <navPoint id="np_878" playOrder="878">
+        <navLabel>
+        <text>狄奥多里克</text>
+        </navLabel>
+        <content src="Text/part0867.xhtml"/>
+        </navPoint>
+        <navPoint id="np_879" playOrder="879">
+        <navLabel>
+        <text>进攻意大利</text>
+        </navLabel>
+        <content src="Text/part0868.xhtml"/>
+        </navPoint>
+        <navPoint id="np_880" playOrder="880">
+        <navLabel>
+        <text>东哥特王国</text>
+        </navLabel>
+        <content src="Text/part0869.xhtml"/>
+        </navPoint>
+        <navPoint id="np_881" playOrder="881">
+        <navLabel>
+        <text>利用败者</text>
+        </navLabel>
+        <content src="Text/part0870.xhtml"/>
+        </navPoint>
+        <navPoint id="np_882" playOrder="882">
+        <navLabel>
+        <text>忠臣卡西多里乌斯</text>
+        </navLabel>
+        <content src="Text/part0871.xhtml"/>
+        </navPoint>
+        <navPoint id="np_883" playOrder="883">
+        <navLabel>
+        <text>“东边”的长手</text>
+        </navLabel>
+        <content src="Text/part0872.xhtml"/>
+        </navPoint>
+        <navPoint id="np_884" playOrder="884">
+        <navLabel>
+        <text>“蛮族统治下的和平”的终结</text>
+        </navLabel>
+        <content src="Text/part0873.xhtml"/>
+        </navPoint>
+        <navPoint id="np_885" playOrder="885">
+        <navLabel>
+        <text>学园</text>
+        </navLabel>
+        <content src="Text/part0874.xhtml"/>
+        </navPoint>
+        <navPoint id="np_886" playOrder="886">
+        <navLabel>
+        <text>修道院</text>
+        </navLabel>
+        <content src="Text/part0875.xhtml"/>
+        </navPoint>
+        <navPoint id="np_887" playOrder="887">
+        <navLabel>
+        <text>查士丁尼大帝</text>
+        </navLabel>
+        <content src="Text/part0876.xhtml"/>
+        </navPoint>
+        <navPoint id="np_888" playOrder="888">
+        <navLabel>
+        <text>《罗马法典》</text>
+        </navLabel>
+        <content src="Text/part0877.xhtml"/>
+        </navPoint>
+        <navPoint id="np_889" playOrder="889">
+        <navLabel>
+        <text>圣战思想</text>
+        </navLabel>
+        <content src="Text/part0878.xhtml"/>
+        </navPoint>
+        <navPoint id="np_890" playOrder="890">
+        <navLabel>
+        <text>贝利撒留将军</text>
+        </navLabel>
+        <content src="Text/part0879.xhtml"/>
+        </navPoint>
+        <navPoint id="np_891" playOrder="891">
+        <navLabel>
+        <text>进攻阿非利加</text>
+        </navLabel>
+        <content src="Text/part0880.xhtml"/>
+        </navPoint>
+        <navPoint id="np_892" playOrder="892">
+        <navLabel>
+        <text>汪达尔王国的覆灭</text>
+        </navLabel>
+        <content src="Text/part0881.xhtml"/>
+        </navPoint>
+        <navPoint id="np_893" playOrder="893">
+        <navLabel>
+        <text>进攻意大利</text>
+        </navLabel>
+        <content src="Text/part0882.xhtml"/>
+        </navPoint>
+        <navPoint id="np_894" playOrder="894">
+        <navLabel>
+        <text>哥特战争</text>
+        </navLabel>
+        <content src="Text/part0883.xhtml"/>
+        </navPoint>
+        <navPoint id="np_895" playOrder="895">
+        <navLabel>
+        <text>罗马攻防战</text>
+        </navLabel>
+        <content src="Text/part0884.xhtml"/>
+        </navPoint>
+        <navPoint id="np_896" playOrder="896">
+        <navLabel>
+        <text>纳尔塞斯将军</text>
+        </navLabel>
+        <content src="Text/part0885.xhtml"/>
+        </navPoint>
+        <navPoint id="np_897" playOrder="897">
+        <navLabel>
+        <text>拉文纳陷落</text>
+        </navLabel>
+        <content src="Text/part0886.xhtml"/>
+        </navPoint>
+        <navPoint id="np_898" playOrder="898">
+        <navLabel>
+        <text>战端再开</text>
+        </navLabel>
+        <content src="Text/part0887.xhtml"/>
+        </navPoint>
+        <navPoint id="np_899" playOrder="899">
+        <navLabel>
+        <text>战争结束</text>
+        </navLabel>
+        <content src="Text/part0888.xhtml"/>
+        </navPoint>
+        <navPoint id="np_900" playOrder="900">
+        <navLabel>
+        <text>意大利之死</text>
+        </navLabel>
+        <content src="Text/part0889.xhtml"/>
+        </navPoint>
+        <navPoint id="np_901" playOrder="901">
+        <navLabel>
+        <text>贝利撒留之死</text>
+        </navLabel>
+        <content src="Text/part0890.xhtml"/>
+        </navPoint>
+        <navPoint id="np_902" playOrder="902">
+        <navLabel>
+        <text>查士丁尼之死</text>
+        </navLabel>
+        <content src="Text/part0891.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_903" playOrder="903">
+      <navLabel>
+      <text>结语</text>
+      </navLabel>
+      <content src="Text/part0892.xhtml"/>
+      </navPoint>
+      <navPoint id="np_904" playOrder="904">
+      <navLabel>
+      <text>附录一 罗马人用以自律的“基本道德”一览表</text>
+      </navLabel>
+      <content src="Text/part0893.xhtml"/>
+      </navPoint>
+      <navPoint id="np_905" playOrder="905">
+      <navLabel>
+      <text>附录二 拜占庭帝国（东罗马帝国）的盛衰（395—1453）</text>
+      </navLabel>
+      <content src="Text/part0894.xhtml"/>
+      </navPoint>
+      <navPoint id="np_906" playOrder="906">
+      <navLabel>
+      <text>大事年表</text>
+      </navLabel>
+      <content src="Text/part0895.xhtml"/>
+      </navPoint>
+      <navPoint id="np_907" playOrder="907">
+      <navLabel>
+      <text>参考文献</text>
+      </navLabel>
+      <content src="Text/part0896.xhtml"/>
+      </navPoint>
+      <navPoint id="np_908" playOrder="908">
+      <navLabel>
+      <text>图片版权</text>
+      </navLabel>
+      <content src="Text/part0897.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_909" playOrder="909">
+    <navLabel>
+    <text>版权页</text>
+    </navLabel>
+    <content src="Text/part0898.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>

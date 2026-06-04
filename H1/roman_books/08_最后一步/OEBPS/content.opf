@@ -1,0 +1,219 @@
+﻿<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="uid">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>08_最后一步</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="盐野七生">盐野七生</dc:creator>
+    <dc:identifier id="uid">roman_08</dc:identifier>
+    <dc:language>zh</dc:language>
+  </metadata>
+  <manifest>
+    <item id="cover" media-type="application/xhtml+xml" href="Text/cover.xhtml"/>
+    <item id="contents" media-type="application/xhtml+xml" href="Text/contents.xhtml"/>
+<item id="chapter001" media-type="application/xhtml+xml" href="Text/chapter001.xhtml"/>
+    <item id="chapter002" media-type="application/xhtml+xml" href="Text/chapter002.xhtml"/>
+    <item id="chapter003" media-type="application/xhtml+xml" href="Text/chapter003.xhtml"/>
+    <item id="chapter004" media-type="application/xhtml+xml" href="Text/chapter004.xhtml"/>
+    <item id="chapter005" media-type="application/xhtml+xml" href="Text/chapter005.xhtml"/>
+    <item id="chapter006" media-type="application/xhtml+xml" href="Text/chapter006.xhtml"/>
+    <item id="chapter007" media-type="application/xhtml+xml" href="Text/chapter007.xhtml"/>
+    <item id="chapter008" media-type="application/xhtml+xml" href="Text/chapter008.xhtml"/>
+    <item id="chapter009" media-type="application/xhtml+xml" href="Text/chapter009.xhtml"/>
+    <item id="chapter010" media-type="application/xhtml+xml" href="Text/chapter010.xhtml"/>
+    <item id="chapter011" media-type="application/xhtml+xml" href="Text/chapter011.xhtml"/>
+    <item id="chapter012" media-type="application/xhtml+xml" href="Text/chapter012.xhtml"/>
+    <item id="chapter013" media-type="application/xhtml+xml" href="Text/chapter013.xhtml"/>
+    <item id="chapter014" media-type="application/xhtml+xml" href="Text/chapter014.xhtml"/>
+    <item id="chapter015" media-type="application/xhtml+xml" href="Text/chapter015.xhtml"/>
+    <item id="chapter016" media-type="application/xhtml+xml" href="Text/chapter016.xhtml"/>
+    <item id="chapter017" media-type="application/xhtml+xml" href="Text/chapter017.xhtml"/>
+    <item id="chapter018" media-type="application/xhtml+xml" href="Text/chapter018.xhtml"/>
+    <item id="chapter019" media-type="application/xhtml+xml" href="Text/chapter019.xhtml"/>
+    <item id="chapter020" media-type="application/xhtml+xml" href="Text/chapter020.xhtml"/>
+    <item id="chapter021" media-type="application/xhtml+xml" href="Text/chapter021.xhtml"/>
+    <item id="chapter022" media-type="application/xhtml+xml" href="Text/chapter022.xhtml"/>
+    <item id="chapter023" media-type="application/xhtml+xml" href="Text/chapter023.xhtml"/>
+    <item id="chapter024" media-type="application/xhtml+xml" href="Text/chapter024.xhtml"/>
+    <item id="chapter025" media-type="application/xhtml+xml" href="Text/chapter025.xhtml"/>
+    <item id="chapter026" media-type="application/xhtml+xml" href="Text/chapter026.xhtml"/>
+    <item id="chapter027" media-type="application/xhtml+xml" href="Text/chapter027.xhtml"/>
+    <item id="chapter028" media-type="application/xhtml+xml" href="Text/chapter028.xhtml"/>
+    <item id="chapter029" media-type="application/xhtml+xml" href="Text/chapter029.xhtml"/>
+    <item id="chapter030" media-type="application/xhtml+xml" href="Text/chapter030.xhtml"/>
+    <item id="chapter031" media-type="application/xhtml+xml" href="Text/chapter031.xhtml"/>
+    <item id="chapter032" media-type="application/xhtml+xml" href="Text/chapter032.xhtml"/>
+    <item id="chapter033" media-type="application/xhtml+xml" href="Text/chapter033.xhtml"/>
+    <item id="chapter034" media-type="application/xhtml+xml" href="Text/chapter034.xhtml"/>
+    <item id="chapter035" media-type="application/xhtml+xml" href="Text/chapter035.xhtml"/>
+    <item id="chapter036" media-type="application/xhtml+xml" href="Text/chapter036.xhtml"/>
+    <item id="chapter037" media-type="application/xhtml+xml" href="Text/chapter037.xhtml"/>
+    <item id="chapter038" media-type="application/xhtml+xml" href="Text/chapter038.xhtml"/>
+    <item id="chapter039" media-type="application/xhtml+xml" href="Text/chapter039.xhtml"/>
+    <item id="chapter040" media-type="application/xhtml+xml" href="Text/chapter040.xhtml"/>
+    <item id="chapter041" media-type="application/xhtml+xml" href="Text/chapter041.xhtml"/>
+    <item id="chapter042" media-type="application/xhtml+xml" href="Text/chapter042.xhtml"/>
+    <item id="chapter043" media-type="application/xhtml+xml" href="Text/chapter043.xhtml"/>
+    <item id="chapter044" media-type="application/xhtml+xml" href="Text/chapter044.xhtml"/>
+    <item id="chapter045" media-type="application/xhtml+xml" href="Text/chapter045.xhtml"/>
+    <item id="chapter046" media-type="application/xhtml+xml" href="Text/chapter046.xhtml"/>
+    <item id="chapter047" media-type="application/xhtml+xml" href="Text/chapter047.xhtml"/>
+    <item id="chapter048" media-type="application/xhtml+xml" href="Text/chapter048.xhtml"/>
+    <item id="chapter049" media-type="application/xhtml+xml" href="Text/chapter049.xhtml"/>
+    <item id="chapter050" media-type="application/xhtml+xml" href="Text/chapter050.xhtml"/>
+    <item id="chapter051" media-type="application/xhtml+xml" href="Text/chapter051.xhtml"/>
+    <item id="chapter052" media-type="application/xhtml+xml" href="Text/chapter052.xhtml"/>
+    <item id="chapter053" media-type="application/xhtml+xml" href="Text/chapter053.xhtml"/>
+    <item id="chapter054" media-type="application/xhtml+xml" href="Text/chapter054.xhtml"/>
+    <item id="chapter055" media-type="application/xhtml+xml" href="Text/chapter055.xhtml"/>
+    <item id="chapter056" media-type="application/xhtml+xml" href="Text/chapter056.xhtml"/>
+    <item id="chapter057" media-type="application/xhtml+xml" href="Text/chapter057.xhtml"/>
+    <item id="chapter058" media-type="application/xhtml+xml" href="Text/chapter058.xhtml"/>
+    <item id="chapter059" media-type="application/xhtml+xml" href="Text/chapter059.xhtml"/>
+    <item id="chapter060" media-type="application/xhtml+xml" href="Text/chapter060.xhtml"/>
+    <item id="chapter061" media-type="application/xhtml+xml" href="Text/chapter061.xhtml"/>
+    <item id="chapter062" media-type="application/xhtml+xml" href="Text/chapter062.xhtml"/>
+    <item id="chapter063" media-type="application/xhtml+xml" href="Text/chapter063.xhtml"/>
+    <item id="chapter064" media-type="application/xhtml+xml" href="Text/chapter064.xhtml"/>
+    <item id="chapter065" media-type="application/xhtml+xml" href="Text/chapter065.xhtml"/>
+    <item id="chapter066" media-type="application/xhtml+xml" href="Text/chapter066.xhtml"/>
+    <item id="chapter067" media-type="application/xhtml+xml" href="Text/chapter067.xhtml"/>
+    <item id="chapter068" media-type="application/xhtml+xml" href="Text/chapter068.xhtml"/>
+    <item id="chapter069" media-type="application/xhtml+xml" href="Text/chapter069.xhtml"/>
+    <item id="chapter070" media-type="application/xhtml+xml" href="Text/chapter070.xhtml"/>
+    <item id="chapter071" media-type="application/xhtml+xml" href="Text/chapter071.xhtml"/>
+    <item id="chapter072" media-type="application/xhtml+xml" href="Text/chapter072.xhtml"/>
+    <item id="chapter073" media-type="application/xhtml+xml" href="Text/chapter073.xhtml"/>
+    <item id="chapter074" media-type="application/xhtml+xml" href="Text/chapter074.xhtml"/>
+    <item id="chapter075" media-type="application/xhtml+xml" href="Text/chapter075.xhtml"/>
+    <item id="chapter076" media-type="application/xhtml+xml" href="Text/chapter076.xhtml"/>
+    <item id="chapter077" media-type="application/xhtml+xml" href="Text/chapter077.xhtml"/>
+    <item id="chapter078" media-type="application/xhtml+xml" href="Text/chapter078.xhtml"/>
+    <item id="chapter079" media-type="application/xhtml+xml" href="Text/chapter079.xhtml"/>
+    <item id="chapter080" media-type="application/xhtml+xml" href="Text/chapter080.xhtml"/>
+    <item id="chapter081" media-type="application/xhtml+xml" href="Text/chapter081.xhtml"/>
+    <item id="chapter082" media-type="application/xhtml+xml" href="Text/chapter082.xhtml"/>
+    <item id="chapter083" media-type="application/xhtml+xml" href="Text/chapter083.xhtml"/>
+    <item id="chapter084" media-type="application/xhtml+xml" href="Text/chapter084.xhtml"/>
+    <item id="chapter085" media-type="application/xhtml+xml" href="Text/chapter085.xhtml"/>
+    <item id="chapter086" media-type="application/xhtml+xml" href="Text/chapter086.xhtml"/>
+    <item id="chapter087" media-type="application/xhtml+xml" href="Text/chapter087.xhtml"/>
+    <item id="chapter088" media-type="application/xhtml+xml" href="Text/chapter088.xhtml"/>
+    <item id="chapter089" media-type="application/xhtml+xml" href="Text/chapter089.xhtml"/>
+    <item id="chapter090" media-type="application/xhtml+xml" href="Text/chapter090.xhtml"/>
+    <item id="chapter091" media-type="application/xhtml+xml" href="Text/chapter091.xhtml"/>
+    <item id="chapter092" media-type="application/xhtml+xml" href="Text/chapter092.xhtml"/>
+    <item id="chapter093" media-type="application/xhtml+xml" href="Text/chapter093.xhtml"/>
+    <item id="chapter094" media-type="application/xhtml+xml" href="Text/chapter094.xhtml"/>
+    <item id="chapter095" media-type="application/xhtml+xml" href="Text/chapter095.xhtml"/>
+    <item id="chapter096" media-type="application/xhtml+xml" href="Text/chapter096.xhtml"/>
+    <item id="chapter097" media-type="application/xhtml+xml" href="Text/chapter097.xhtml"/>
+    <item id="chapter098" media-type="application/xhtml+xml" href="Text/chapter098.xhtml"/>
+    <item id="chapter099" media-type="application/xhtml+xml" href="Text/chapter099.xhtml"/>
+    <item id="contents" media-type="application/xhtml+xml" href="Text/contents.xhtml"/>
+    <item id="cover" media-type="application/xhtml+xml" href="Text/cover.xhtml"/>
+  </manifest>
+  <spine>
+    <itemref idref="cover"/>
+    <itemref idref="contents"/>
+<itemref idref="chapter001"/>
+    <itemref idref="chapter002"/>
+    <itemref idref="chapter003"/>
+    <itemref idref="chapter004"/>
+    <itemref idref="chapter005"/>
+    <itemref idref="chapter006"/>
+    <itemref idref="chapter007"/>
+    <itemref idref="chapter008"/>
+    <itemref idref="chapter009"/>
+    <itemref idref="chapter010"/>
+    <itemref idref="chapter011"/>
+    <itemref idref="chapter012"/>
+    <itemref idref="chapter013"/>
+    <itemref idref="chapter014"/>
+    <itemref idref="chapter015"/>
+    <itemref idref="chapter016"/>
+    <itemref idref="chapter017"/>
+    <itemref idref="chapter018"/>
+    <itemref idref="chapter019"/>
+    <itemref idref="chapter020"/>
+    <itemref idref="chapter021"/>
+    <itemref idref="chapter022"/>
+    <itemref idref="chapter023"/>
+    <itemref idref="chapter024"/>
+    <itemref idref="chapter025"/>
+    <itemref idref="chapter026"/>
+    <itemref idref="chapter027"/>
+    <itemref idref="chapter028"/>
+    <itemref idref="chapter029"/>
+    <itemref idref="chapter030"/>
+    <itemref idref="chapter031"/>
+    <itemref idref="chapter032"/>
+    <itemref idref="chapter033"/>
+    <itemref idref="chapter034"/>
+    <itemref idref="chapter035"/>
+    <itemref idref="chapter036"/>
+    <itemref idref="chapter037"/>
+    <itemref idref="chapter038"/>
+    <itemref idref="chapter039"/>
+    <itemref idref="chapter040"/>
+    <itemref idref="chapter041"/>
+    <itemref idref="chapter042"/>
+    <itemref idref="chapter043"/>
+    <itemref idref="chapter044"/>
+    <itemref idref="chapter045"/>
+    <itemref idref="chapter046"/>
+    <itemref idref="chapter047"/>
+    <itemref idref="chapter048"/>
+    <itemref idref="chapter049"/>
+    <itemref idref="chapter050"/>
+    <itemref idref="chapter051"/>
+    <itemref idref="chapter052"/>
+    <itemref idref="chapter053"/>
+    <itemref idref="chapter054"/>
+    <itemref idref="chapter055"/>
+    <itemref idref="chapter056"/>
+    <itemref idref="chapter057"/>
+    <itemref idref="chapter058"/>
+    <itemref idref="chapter059"/>
+    <itemref idref="chapter060"/>
+    <itemref idref="chapter061"/>
+    <itemref idref="chapter062"/>
+    <itemref idref="chapter063"/>
+    <itemref idref="chapter064"/>
+    <itemref idref="chapter065"/>
+    <itemref idref="chapter066"/>
+    <itemref idref="chapter067"/>
+    <itemref idref="chapter068"/>
+    <itemref idref="chapter069"/>
+    <itemref idref="chapter070"/>
+    <itemref idref="chapter071"/>
+    <itemref idref="chapter072"/>
+    <itemref idref="chapter073"/>
+    <itemref idref="chapter074"/>
+    <itemref idref="chapter075"/>
+    <itemref idref="chapter076"/>
+    <itemref idref="chapter077"/>
+    <itemref idref="chapter078"/>
+    <itemref idref="chapter079"/>
+    <itemref idref="chapter080"/>
+    <itemref idref="chapter081"/>
+    <itemref idref="chapter082"/>
+    <itemref idref="chapter083"/>
+    <itemref idref="chapter084"/>
+    <itemref idref="chapter085"/>
+    <itemref idref="chapter086"/>
+    <itemref idref="chapter087"/>
+    <itemref idref="chapter088"/>
+    <itemref idref="chapter089"/>
+    <itemref idref="chapter090"/>
+    <itemref idref="chapter091"/>
+    <itemref idref="chapter092"/>
+    <itemref idref="chapter093"/>
+    <itemref idref="chapter094"/>
+    <itemref idref="chapter095"/>
+    <itemref idref="chapter096"/>
+    <itemref idref="chapter097"/>
+    <itemref idref="chapter098"/>
+    <itemref idref="chapter099"/>
+    <itemref idref="contents"/>
+    <itemref idref="cover"/>
+  </spine>
+</package>
